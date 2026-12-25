@@ -1,0 +1,1723 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+      content="Day 01 complete HTML5 learning guide covering HTML fundamentals and document structure.">
+
+    <meta name="author" content="HTML Learning Journey">
+
+    <title>Day 01 - Complete HTML Fundamentals</title>
+  </head>
+
+  <body>
+
+    <!-- ========================================== -->
+    <!-- DAY 01: HTML FUNDAMENTALS & DOCUMENT STRUCTURE -->
+    <!-- ========================================== -->
+
+    <header>
+      <h1>Day 01: Complete HTML Fundamentals</h1>
+
+      <p>
+        A complete beginner-to-strong-foundation learning guide
+        for HTML5.
+      </p>
+
+      <p>
+        Learning Focus: HTML Only.
+        No CSS and No JavaScript.
+      </p>
+
+      <hr>
+
+      <nav aria-label="Main navigation">
+        <h2>Table of Contents</h2>
+
+        <ol>
+          <li><a href="#introduction">Introduction to HTML</a></li>
+          <li><a href="#history">History of HTML</a></li>
+          <li><a href="#html5">HTML5 and Living Standard</a></li>
+          <li><a href="#tags-elements-attributes">Tags, Elements and Attributes</a></li>
+          <li><a href="#opening-closing">Opening and Closing Tags</a></li>
+          <li><a href="#void-elements">Void Elements</a></li>
+          <li><a href="#nesting">HTML Nesting</a></li>
+          <li><a href="#relationships">Parent, Child and Sibling</a></li>
+          <li><a href="#block-inline">Block and Inline Elements</a></li>
+          <li><a href="#comments">HTML Comments</a></li>
+          <li><a href="#entities">HTML Entities</a></li>
+          <li><a href="#whitespace">Whitespace in HTML</a></li>
+          <li><a href="#case-conventions">Case Sensitivity and Conventions</a></li>
+          <li><a href="#global-attributes">Global Attributes</a></li>
+          <li><a href="#document-structure">Document Structure</a></li>
+          <li><a href="#doctype">DOCTYPE Declaration</a></li>
+          <li><a href="#html-root">HTML Root Element</a></li>
+          <li><a href="#head-element">Head Element</a></li>
+          <li><a href="#metadata">Metadata</a></li>
+          <li><a href="#title-element">Title Element</a></li>
+          <li><a href="#body-element">Body Element</a></li>
+          <li><a href="#browser-rendering">Browser Rendering and DOM</a></li>
+          <li><a href="#practical">Practical Exercises</a></li>
+          <li><a href="#quiz">Knowledge Check</a></li>
+        </ol>
+      </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+      <!-- ========================================== -->
+      <!-- CHAPTER 01: HTML FUNDAMENTALS -->
+      <!-- ========================================== -->
+
+      <section id="introduction">
+
+        <h2>1. Introduction to HTML</h2>
+
+        <h3>What is HTML?</h3>
+
+        <p>
+          HTML stands for HyperText Markup Language.
+          It is the standard markup language used to create
+          and structure content on web pages.
+        </p>
+
+        <h3>What does HTML do?</h3>
+
+        <ul>
+          <li>Creates headings and paragraphs.</li>
+          <li>Organizes text and content.</li>
+          <li>Creates hyperlinks.</li>
+          <li>Displays images.</li>
+          <li>Creates lists and tables.</li>
+          <li>Builds forms and input fields.</li>
+          <li>Embeds audio and video.</li>
+          <li>Defines the semantic structure of a webpage.</li>
+        </ul>
+
+        <h3>Is HTML a Programming Language?</h3>
+
+        <p>
+          No. HTML is a markup language, not a programming
+          language. It describes the structure and meaning
+          of web content.
+        </p>
+
+      </section>
+
+      <hr>
+
+      <section id="history">
+
+        <h2>2. History of HTML</h2>
+
+        <p>
+          HTML was originally developed by Tim Berners-Lee
+          around 1990 as part of the development of the World
+          Wide Web.
+        </p>
+
+        <h3>Important Milestones</h3>
+
+        <ul>
+          <li>HTML: Early web markup language.</li>
+          <li>HTML 2.0: Standardized in 1995.</li>
+          <li>HTML 3.2: Published in 1997.</li>
+          <li>HTML 4.01: Published in 1999.</li>
+          <li>XHTML 1.0: Published in 2000.</li>
+          <li>HTML5: Published as a W3C Recommendation in 2014.</li>
+          <li>Modern HTML: Maintained as a Living Standard.</li>
+        </ul>
+
+        <p>
+          Modern HTML evolves continuously instead of relying
+          only on a fixed version number.
+        </p>
+
+      </section>
+
+      <hr>
+
+      <section id="html5">
+
+        <h2>3. HTML5 and Living Standard</h2>
+
+        <p>
+          HTML5 introduced important improvements to web
+          document structure, multimedia, forms and semantic
+          elements.
+        </p>
+
+        <h3>Examples of HTML5 Features</h3>
+
+        <ul>
+          <li>Semantic elements.</li>
+          <li>Audio and video elements.</li>
+          <li>Improved form input types.</li>
+          <li>Canvas element.</li>
+          <li>New structural elements.</li>
+        </ul>
+
+        <p>
+          Today, HTML is maintained through the WHATWG HTML
+          Living Standard.
+        </p>
+
+        <p>
+          Official documentation:
+          <a href="https://html.spec.whatwg.org/" target="_blank" rel="noopener noreferrer">
+            WHATWG HTML Standard
+          </a>
+        </p>
+
+      </section>
+
+      <hr>
+
+      <section id="tags-elements-attributes">
+
+        <h2>4. HTML Tags, Elements and Attributes</h2>
+
+        <h3>What is a Tag?</h3>
+
+        <p>
+          A tag is markup written inside angle brackets.
+        </p>
+
+        <pre><code>&lt;p&gt;</code></pre>
+
+        <h3>What is an Element?</h3>
+
+        <p>
+          An HTML element generally consists of an opening
+          tag, content and a closing tag.
+        </p>
+
+        <pre><code>&lt;p&gt;Hello World&lt;/p&gt;</code></pre>
+
+        <h3>What is an Attribute?</h3>
+
+        <p>
+          Attributes provide additional information or
+          configuration for HTML elements.
+        </p>
+
+        <pre><code>&lt;a href="https://example.com"&gt;
+    Visit Example
+&lt;/a&gt;</code></pre>
+
+        <h3>Understanding the Example</h3>
+
+        <ul>
+          <li>a = Element name.</li>
+          <li>href = Attribute name.</li>
+          <li>https://example.com = Attribute value.</li>
+          <li>Visit Example = Text content.</li>
+        </ul>
+
+        <h3>Another Attribute Example</h3>
+
+        <pre><code>&lt;img
+    src="photo.jpg"
+    alt="A beautiful landscape"
+    width="400"
+    height="300"
+&gt;</code></pre>
+
+      </section>
+
+      <hr>
+
+      <section id="opening-closing">
+
+        <h2>5. Opening and Closing Tags</h2>
+
+        <h3>Opening Tag</h3>
+
+        <pre><code>&lt;h1&gt;</code></pre>
+
+        <h3>Closing Tag</h3>
+
+        <pre><code>&lt;/h1&gt;</code></pre>
+
+        <h3>Complete Element</h3>
+
+        <pre><code>&lt;h1&gt;Welcome to HTML&lt;/h1&gt;</code></pre>
+
+        <h3>Multiple Elements</h3>
+
+        <pre><code>&lt;h1&gt;My Website&lt;/h1&gt;
+&lt;p&gt;Welcome to my website.&lt;/p&gt;
+&lt;p&gt;I am learning HTML.&lt;/p&gt;</code></pre>
+
+      </section>
+
+      <hr>
+
+      <section id="void-elements">
+
+        <h2>6. Void Elements</h2>
+
+        <p>
+          Void elements cannot contain child content and
+          do not have closing tags.
+        </p>
+
+        <h3>Important Void Elements</h3>
+
+        <ul>
+          <li>&lt;area&gt;</li>
+          <li>&lt;base&gt;</li>
+          <li>&lt;br&gt;</li>
+          <li>&lt;col&gt;</li>
+          <li>&lt;embed&gt;</li>
+          <li>&lt;hr&gt;</li>
+          <li>&lt;img&gt;</li>
+          <li>&lt;input&gt;</li>
+          <li>&lt;link&gt;</li>
+          <li>&lt;meta&gt;</li>
+          <li>&lt;param&gt; (obsolete)</li>
+          <li>&lt;source&gt;</li>
+          <li>&lt;track&gt;</li>
+          <li>&lt;wbr&gt;</li>
+        </ul>
+
+        <h3>Examples</h3>
+
+        <pre><code>&lt;br&gt;
+
+&lt;hr&gt;
+
+&lt;img src="image.jpg" alt="Sample image"&gt;
+
+&lt;input type="text" name="username"&gt;
+
+&lt;meta charset="UTF-8"&gt;</code></pre>
+
+        <p>
+          Note: In HTML, a trailing slash is optional for
+          void elements. It does not create an XML-style
+          self-closing element.
+        </p>
+
+      </section>
+
+      <hr>
+
+      <section id="nesting">
+
+        <h2>7. HTML Nesting</h2>
+
+        <p>
+          Nesting means placing one HTML element inside
+          another element.
+        </p>
+
+        <h3>Correct Nesting</h3>
+
+        <pre><code>&lt;div&gt;
+    &lt;h2&gt;About Me&lt;/h2&gt;
+    &lt;p&gt;I am learning HTML.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+
+        <h3>Another Example</h3>
+
+        <pre><code>&lt;p&gt;
+    This is a paragraph with
+    &lt;strong&gt;important text&lt;/strong&gt;.
+&lt;/p&gt;</code></pre>
+
+        <p>
+          Always close nested elements in the correct order.
+          Avoid overlapping or improperly nested elements.
+        </p>
+
+      </section>
+
+      <hr>
+
+      <section id="relationships">
+
+        <h2>8. Parent, Child and Sibling Relationships</h2>
+
+        <pre><code>&lt;main&gt;
+    &lt;section&gt;
+        &lt;h2&gt;About Me&lt;/h2&gt;
+        &lt;p&gt;I am a web development learner.&lt;/p&gt;
+    &lt;/section&gt;
+&lt;/main&gt;</code></pre>
+
+        <h3>Relationships</h3>
+
+        <ul>
+          <li>main is the parent of section.</li>
+          <li>section is a child of main.</li>
+          <li>h2 and p are children of section.</li>
+          <li>h2 and p are siblings.</li>
+        </ul>
+
+        <p>
+          These relationships form the hierarchical
+          structure of an HTML document.
+        </p>
+
+      </section>
+
+      <hr>
+
+      <section id="block-inline">
+
+        <h2>9. Block and Inline Elements</h2>
+
+        <h3>Block-level Examples</h3>
+
+        <p>
+          Common block-level elements include:
+        </p>
+
+        <ul>
+          <li>div</li>
+          <li>p</li>
+          <li>h1 to h6</li>
+          <li>section</li>
+          <li>article</li>
+          <li>header</li>
+          <li>footer</li>
+          <li>main</li>
+        </ul>
+
+        <h3>Inline Examples</h3>
+
+        <ul>
+          <li>span</li>
+          <li>a</li>
+          <li>strong</li>
+          <li>em</li>
+          <li>abbr</li>
+          <li>code</li>
+        </ul>
+
+        <h3>Example</h3>
+
+        <pre><code>&lt;div&gt;This is a div element.&lt;/div&gt;
+
+&lt;p&gt;This is a paragraph.&lt;/p&gt;
+
+&lt;p&gt;
+    This is &lt;strong&gt;important&lt;/strong&gt; text
+    inside a paragraph.
+&lt;/p&gt;</code></pre>
+
+        <p>
+          Important: Block and inline are common descriptions
+          of default browser display behavior. The exact
+          display of an element can be changed by CSS.
+          HTML content categories are a separate concept.
+        </p>
+
+      </section>
+
+      <hr>
+
+      <section id="comments">
+
+        <h2>10. HTML Comments</h2>
+
+        <p>
+          Comments are notes inside the HTML source.
+          Browsers do not normally display them as page content.
+        </p>
+
+        <h3>Syntax</h3>
+
+        <pre><code>&lt;!-- This is an HTML comment --&gt;</code></pre>
+
+        <h3>Example</h3>
+
+        <!-- This is a sample HTML comment -->
+
+        <pre><code>&lt;!-- Website heading --&gt;
+&lt;h1&gt;My Website&lt;/h1&gt;
+
+&lt;!-- Website description --&gt;
+&lt;p&gt;Welcome to my website.&lt;/p&gt;</code></pre>
+
+        <p>
+          Comments can help organize and explain source code.
+          Do not place passwords or private information in comments.
+        </p>
+
+      </section>
+
+      <hr>
+
+      <section id="entities">
+
+        <h2>11. HTML Entities</h2>
+
+        <p>
+          HTML entities represent reserved characters,
+          special symbols and certain characters that
+          may need special encoding.
+        </p>
+
+        <h3>Common HTML Entities</h3>
+
+        <table border="1">
+          <caption>HTML Entity Reference</caption>
+
+          <thead>
+            <tr>
+              <th>Entity</th>
+              <th>Result</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>&amp;lt;</td>
+              <td>&lt;</td>
+              <td>Less than</td>
+            </tr>
+
+            <tr>
+              <td>&amp;gt;</td>
+              <td>&gt;</td>
+              <td>Greater than</td>
+            </tr>
+
+            <tr>
+              <td>&amp;amp;</td>
+              <td>&amp;</td>
+              <td>Ampersand</td>
+            </tr>
+
+            <tr>
+              <td>&amp;quot;</td>
+              <td>&quot;</td>
+              <td>Quotation mark</td>
+            </tr>
+
+            <tr>
+              <td>&amp;nbsp;</td>
+              <td>&nbsp;</td>
+              <td>Non-breaking space</td>
+            </tr>
+
+            <tr>
+              <td>&amp;copy;</td>
+              <td>&copy;</td>
+              <td>Copyright</td>
+            </tr>
+
+            <tr>
+              <td>&amp;reg;</td>
+              <td>&reg;</td>
+              <td>Registered trademark</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Practical Examples</h3>
+
+        <pre><code>&lt;p&gt;5 &amp;lt; 10&lt;/p&gt;
+
+&lt;p&gt;10 &amp;gt; 5&lt;/p&gt;
+
+&lt;p&gt;HTML &amp;amp; CSS&lt;/p&gt;
+
+&lt;p&gt;Copyright &amp;copy; 2026&lt;/p&gt;</code></pre>
+
+        <h3>Rendered Results</h3>
+
+        <p>5 &lt; 10</p>
+        <p>10 &gt; 5</p>
+        <p>HTML &amp; CSS</p>
+        <p>Copyright &copy; 2026</p>
+
+      </section>
+
+      <hr>
+
+      <section id="whitespace">
+
+        <h2>12. Whitespace in HTML</h2>
+
+        <p>
+          HTML normally collapses consecutive spaces,
+          tabs and line breaks in ordinary text content
+          into a single visible space.
+        </p>
+
+        <h3>Example</h3>
+
+        <pre><code>&lt;p&gt;
+    Hello
+
+    World
+&lt;/p&gt;</code></pre>
+
+        <p>
+          The browser normally displays this as:
+          Hello World
+        </p>
+
+        <p>
+          Use elements such as &lt;br&gt; and &lt;p&gt;
+          when you need meaningful line or paragraph
+          separation. Do not rely on repeated spaces
+          for document layout.
+        </p>
+
+      </section>
+
+      <hr>
+
+      <section id="case-conventions">
+
+        <h2>13. Case Sensitivity and Coding Conventions</h2>
+
+        <p>
+          HTML tag and attribute names are generally
+          case-insensitive.
+        </p>
+
+        <p>
+          However, lowercase naming is the recommended
+          convention for readable and consistent code.
+        </p>
+
+        <h3>Recommended</h3>
+
+        <pre><code>&lt;h1&gt;Hello World&lt;/h1&gt;
+&lt;p class="description"&gt;Welcome.&lt;/p&gt;</code></pre>
+
+        <h3>Best Practices</h3>
+
+        <ul>
+          <li>Use lowercase tag names.</li>
+          <li>Use lowercase attribute names.</li>
+          <li>Quote attribute values.</li>
+          <li>Indent nested elements consistently.</li>
+          <li>Use meaningful names for id and class.</li>
+          <li>Write accessible alternative text for images.</li>
+          <li>Close elements where required.</li>
+        </ul>
+
+      </section>
+
+      <hr>
+
+      <section id="global-attributes">
+
+        <h2>14. Global Attributes</h2>
+
+        <p>
+          Global attributes can be used on many different
+          HTML elements.
+        </p>
+
+        <h3>Important Global Attributes</h3>
+
+        <table border="1">
+          <caption>Global HTML Attributes</caption>
+
+          <thead>
+            <tr>
+              <th>Attribute</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>id</td>
+              <td>Identifies an element uniquely within a document.</td>
+            </tr>
+
+            <tr>
+              <td>class</td>
+              <td>Groups elements into classes.</td>
+            </tr>
+
+            <tr>
+              <td>title</td>
+              <td>Provides advisory information.</td>
+            </tr>
+
+            <tr>
+              <td>lang</td>
+              <td>Specifies the language of content.</td>
+            </tr>
+
+            <tr>
+              <td>dir</td>
+              <td>Specifies text direction.</td>
+            </tr>
+
+            <tr>
+              <td>hidden</td>
+              <td>Indicates that an element is not currently relevant.</td>
+            </tr>
+
+            <tr>
+              <td>tabindex</td>
+              <td>Controls keyboard focus behavior.</td>
+            </tr>
+
+            <tr>
+              <td>data-*</td>
+              <td>Stores custom data attributes.</td>
+            </tr>
+
+            <tr>
+              <td>contenteditable</td>
+              <td>Indicates whether content can be edited.</td>
+            </tr>
+
+            <tr>
+              <td>draggable</td>
+              <td>Indicates whether content is draggable.</td>
+            </tr>
+
+            <tr>
+              <td>translate</td>
+              <td>Indicates whether content should be translated.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Practical Example</h3>
+
+        <pre><code>&lt;h1 id="main-heading" class="heading"
+    title="Main heading"&gt;
+    Learning HTML
+&lt;/h1&gt;
+
+&lt;p lang="en" dir="ltr"&gt;
+    Hello World
+&lt;/p&gt;
+
+&lt;div data-user-id="101"&gt;
+    User Information
+&lt;/div&gt;
+
+&lt;p contenteditable="true"&gt;
+    This paragraph can be edited.
+&lt;/p&gt;
+
+&lt;p hidden&gt;
+    This content is hidden.
+&lt;/p&gt;</code></pre>
+
+      </section>
+
+      <hr>
+
+      <!-- ========================================== -->
+      <!-- CHAPTER 02: DOCUMENT STRUCTURE -->
+      <!-- ========================================== -->
+
+      <section id="document-structure">
+
+        <h2>15. HTML Document Structure</h2>
+
+        <p>
+          Every standard HTML document has a basic structure
+          that tells the browser how to interpret the document.
+        </p>
+
+        <h3>Complete HTML5 Structure</h3>
+
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport"
+        content="width=device-width, initial-scale=1.0"&gt;
+
+    &lt;title&gt;My First Website&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+    &lt;h1&gt;Welcome to My Website&lt;/h1&gt;
+
+    &lt;p&gt;This is my first HTML document.&lt;/p&gt;
+
+&lt;/body&gt;
+
+&lt;/html&gt;</code></pre>
+
+      </section>
+
+      <hr>
+
+      <section id="doctype">
+
+        <h2>16. DOCTYPE Declaration</h2>
+
+        <p>
+          The DOCTYPE declaration tells the browser
+          that the document uses modern HTML.
+        </p>
+
+        <h3>HTML5 DOCTYPE</h3>
+
+        <pre><code>&lt;!DOCTYPE html&gt;</code></pre>
+
+        <ul>
+          <li>It appears at the beginning of an HTML document.</li>
+          <li>It is not an HTML element.</li>
+          <li>It helps browsers use standards mode.</li>
+          <li>It does not have a closing tag.</li>
+        </ul>
+
+      </section>
+
+      <hr>
+
+      <section id="html-root">
+
+        <h2>17. HTML Root Element</h2>
+
+        <p>
+          The html element is the root element of an
+          HTML document.
+        </p>
+
+        <h3>Example</h3>
+
+        <pre><code>&lt;html lang="en"&gt;
+
+    &lt;head&gt;
+        &lt;title&gt;My Website&lt;/title&gt;
+    &lt;/head&gt;
+
+    &lt;body&gt;
+        &lt;h1&gt;Hello World&lt;/h1&gt;
+    &lt;/body&gt;
+
+&lt;/html&gt;</code></pre>
+
+        <h3>Language Attribute</h3>
+
+        <pre><code>&lt;html lang="en"&gt;</code></pre>
+
+        <p>
+          For a Bengali-language document:
+        </p>
+
+        <pre><code>&lt;html lang="bn"&gt;</code></pre>
+
+      </section>
+
+      <hr>
+
+      <section id="head-element">
+
+        <h2>18. Head Element</h2>
+
+        <p>
+          The head element contains document metadata,
+          the title and references to external resources.
+        </p>
+
+        <h3>Common Elements Inside Head</h3>
+
+        <ul>
+          <li>title</li>
+          <li>meta</li>
+          <li>link</li>
+          <li>base</li>
+          <li>style</li>
+          <li>script</li>
+        </ul>
+
+        <p>
+          Note: This course is currently HTML-only.
+          We are learning the structure and purpose of these
+          elements, not writing CSS or JavaScript.
+        </p>
+
+        <h3>Example</h3>
+
+        <pre><code>&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+
+    &lt;title&gt;HTML Learning&lt;/title&gt;
+
+    &lt;meta name="description"
+        content="Learn HTML fundamentals."&gt;
+&lt;/head&gt;</code></pre>
+
+      </section>
+
+      <hr>
+
+      <section id="metadata">
+
+        <h2>19. Metadata</h2>
+
+        <p>
+          Metadata provides information about an HTML document.
+          It is generally written inside the head element.
+        </p>
+
+        <h3>Character Encoding</h3>
+
+        <pre><code>&lt;meta charset="UTF-8"&gt;</code></pre>
+
+        <p>
+          UTF-8 supports a wide range of characters,
+          including Bengali and English.
+        </p>
+
+        <h3>Viewport Metadata</h3>
+
+        <pre><code>&lt;meta name="viewport"
+    content="width=device-width, initial-scale=1.0"&gt;</code></pre>
+
+        <p>
+          It defines the viewport behavior used by browsers
+          on different devices.
+        </p>
+
+        <h3>Description Metadata</h3>
+
+        <pre><code>&lt;meta name="description"
+    content="A complete HTML learning guide."&gt;</code></pre>
+
+        <h3>Author Metadata</h3>
+
+        <pre><code>&lt;meta name="author"
+    content="HTML Learning Journey"&gt;</code></pre>
+
+      </section>
+
+      <hr>
+
+      <section id="title-element">
+
+        <h2>20. Title Element</h2>
+
+        <p>
+          The title element defines the document title.
+          It is generally displayed in the browser tab.
+        </p>
+
+        <h3>Example</h3>
+
+        <pre><code>&lt;title&gt;My First Website&lt;/title&gt;</code></pre>
+
+        <p>
+          Every HTML document should have a meaningful title.
+        </p>
+
+      </section>
+
+      <hr>
+
+      <section id="body-element">
+
+        <h2>21. Body Element</h2>
+
+        <p>
+          The body element contains the main content of
+          an HTML document.
+        </p>
+
+        <h3>Common Body Content</h3>
+
+        <ul>
+          <li>Headings</li>
+          <li>Paragraphs</li>
+          <li>Links</li>
+          <li>Images</li>
+          <li>Lists</li>
+          <li>Tables</li>
+          <li>Forms</li>
+          <li>Audio and Video</li>
+          <li>Semantic elements</li>
+        </ul>
+
+        <h3>Example</h3>
+
+        <pre><code>&lt;body&gt;
+
+    &lt;h1&gt;My Portfolio&lt;/h1&gt;
+
+    &lt;p&gt;Welcome to my portfolio website.&lt;/p&gt;
+
+    &lt;a href="https://example.com"&gt;
+        Visit Example
+    &lt;/a&gt;
+
+&lt;/body&gt;</code></pre>
+
+      </section>
+
+      <hr>
+
+      <section id="browser-rendering">
+
+        <h2>22. Browser Rendering and DOM Basics</h2>
+
+        <p>
+          A web browser receives HTML source code and parses
+          it to build a structured representation called
+          the Document Object Model (DOM).
+        </p>
+
+        <h3>What is DOM?</h3>
+
+        <p>
+          DOM stands for Document Object Model.
+          It represents an HTML document as a tree of nodes.
+        </p>
+
+        <h3>Example HTML</h3>
+
+        <pre><code>&lt;html&gt;
+    &lt;body&gt;
+        &lt;h1&gt;Hello&lt;/h1&gt;
+        &lt;p&gt;Welcome to HTML.&lt;/p&gt;
+    &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+        <h3>Simplified DOM Structure</h3>
+
+        <pre><code>Document
+    |
+    HTML
+    |
+    BODY
+    |
+    +---- H1
+    |      |
+    |      +---- "Hello"
+    |
+    +---- P
+           |
+           +---- "Welcome to HTML."</code></pre>
+
+        <h3>Simplified Browser Rendering Process</h3>
+
+        <ol>
+          <li>Browser receives the HTML document.</li>
+          <li>Browser parses HTML.</li>
+          <li>Browser builds the DOM tree.</li>
+          <li>When CSS is present, the browser also processes CSS.</li>
+          <li>Browser calculates layout and paints the page.</li>
+          <li>The browser displays the rendered page.</li>
+        </ol>
+
+        <p>
+          JavaScript can interact with and modify the DOM,
+          but JavaScript is outside today's learning scope.
+        </p>
+
+      </section>
+
+      <hr>
+
+      <!-- ========================================== -->
+      <!-- PRACTICAL EXERCISES -->
+      <!-- ========================================== -->
+
+      <section id="practical">
+
+        <h2>23. Practical Exercises</h2>
+
+        <p>
+          Complete these exercises yourself without
+          copying the answers.
+        </p>
+
+        <h3>Exercise 1: Basic HTML Document</h3>
+
+        <ol>
+          <li>Create a new HTML document.</li>
+          <li>Add the DOCTYPE declaration.</li>
+          <li>Add html, head and body elements.</li>
+          <li>Set the document language to English.</li>
+          <li>Add a meaningful title.</li>
+          <li>Write one heading and two paragraphs.</li>
+        </ol>
+
+        <h3>Exercise 2: HTML Elements</h3>
+
+        <ol>
+          <li>Create three headings.</li>
+          <li>Create three paragraphs.</li>
+          <li>Use strong and em elements.</li>
+          <li>Create one hyperlink.</li>
+          <li>Insert an image with alt text.</li>
+          <li>Add a horizontal line and a line break.</li>
+        </ol>
+
+        <h3>Exercise 3: HTML Attributes</h3>
+
+        <ol>
+          <li>Use id on a heading.</li>
+          <li>Use class on multiple elements.</li>
+          <li>Use title on an element.</li>
+          <li>Set lang to bn on a Bengali paragraph.</li>
+          <li>Create a data-user-id attribute.</li>
+        </ol>
+
+        <h3>Exercise 4: HTML Structure</h3>
+
+        <ol>
+          <li>Create a main element.</li>
+          <li>Place two section elements inside main.</li>
+          <li>Add headings and paragraphs inside each section.</li>
+          <li>Use correct parent-child relationships.</li>
+          <li>Add meaningful HTML comments.</li>
+        </ol>
+
+        <h3>Exercise 5: Complete Mini Webpage</h3>
+
+        <p>
+          Create a personal introduction page using:
+        </p>
+
+        <ul>
+          <li>DOCTYPE</li>
+          <li>html</li>
+          <li>head</li>
+          <li>meta</li>
+          <li>title</li>
+          <li>body</li>
+          <li>header</li>
+          <li>main</li>
+          <li>section</li>
+          <li>footer</li>
+          <li>h1, h2 and p</li>
+          <li>a and img</li>
+        </ul>
+
+      </section>
+
+      <hr>
+
+      <!-- ========================================== -->
+      <!-- KNOWLEDGE CHECK -->
+      <!-- ========================================== -->
+
+      <section id="quiz">
+
+        <h2>24. Knowledge Check</h2>
+
+        <p>
+          Answer these questions without looking at
+          the lessons above.
+        </p>
+
+        <ol>
+          <li>What does HTML stand for?</li>
+
+          <li>Why is HTML called a markup language?</li>
+
+          <li>What is the difference between a tag and an element?</li>
+
+          <li>What is an HTML attribute?</li>
+
+          <li>What are void elements?</li>
+
+          <li>Name five HTML void elements.</li>
+
+          <li>What is HTML nesting?</li>
+
+          <li>What is the relationship between parent and child elements?</li>
+
+          <li>What is the difference between block and inline elements?</li>
+
+          <li>What is the purpose of HTML comments?</li>
+
+          <li>Why do we use HTML entities?</li>
+
+          <li>What is the purpose of the id attribute?</li>
+
+          <li>What is the purpose of the class attribute?</li>
+
+          <li>What does DOCTYPE do?</li>
+
+          <li>What is the purpose of the html element?</li>
+
+          <li>What is the difference between head and body?</li>
+
+          <li>What does meta charset UTF-8 do?</li>
+
+          <li>What is the purpose of the title element?</li>
+
+          <li>What is DOM?</li>
+
+          <li>How does a browser process an HTML document?</li>
+        </ol>
+
+      </section>
+
+      <hr>
+
+      <!-- ========================================== -->
+      <!-- COMPLETION -->
+      <!-- ========================================== -->
+
+      <section id="completion">
+
+        <h2>Day 01 Completion Criteria</h2>
+
+        <p>
+          Day 01 is complete when you can independently
+          create a valid HTML document and explain its
+          fundamental structure.
+        </p>
+
+        <h3>Final Checklist</h3>
+
+        <ul>
+          <li>Understand HTML fundamentals.</li>
+          <li>Understand tags, elements and attributes.</li>
+          <li>Recognize void elements.</li>
+          <li>Write properly nested HTML.</li>
+          <li>Understand parent, child and sibling relationships.</li>
+          <li>Use HTML comments and entities.</li>
+          <li>Understand global attributes.</li>
+          <li>Create a complete HTML5 document.</li>
+          <li>Understand metadata and document structure.</li>
+          <li>Understand the basic concept of DOM.</li>
+          <li>Complete all practical exercises.</li>
+          <li>Answer the knowledge-check questions.</li>
+        </ul>
+
+      </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+
+      <h2>HTML Learning Journey</h2>
+
+      <p>
+        Day 01: Complete HTML Fundamentals and Document Structure.
+      </p>
+
+      <p>
+        Learning by understanding, practicing and building.
+      </p>
+
+      <p>
+        &copy; 2026 HTML Learning Journey.
+      </p>
+
+      <p>
+        <a href="#top">Back to Top</a>
+      </p>
+
+    </footer>
+
+  </body>
+
+</html>
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chapter 01 - HTML Fundamentals</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.7;
+        margin: 30px;
+        background-color: #f4f6f9;
+        color: #222;
+      }
+
+      main {
+        max-width: 1000px;
+        margin: auto;
+        padding: 30px;
+        background: white;
+        border-radius: 10px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        color: #174ea6;
+      }
+
+      section {
+        padding: 15px 0;
+        border-bottom: 1px solid #ddd;
+      }
+
+      pre {
+        background: #eef2f7;
+        padding: 15px;
+        overflow-x: auto;
+        border-radius: 6px;
+      }
+
+      code {
+        background: #eef2f7;
+        padding: 3px 6px;
+        border-radius: 4px;
+      }
+
+      .note {
+        background: #e8f2ff;
+        padding: 12px;
+        border-left: 4px solid #174ea6;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <main>
+
+      <header>
+        <h1>Chapter 01: HTML Fundamentals</h1>
+        <p>HTML5 Complete Mastery — A to Z Learning Roadmap</p>
+      </header>
+
+      <!-- 01. Introduction to HTML -->
+
+      <section>
+        <h2>01. What is HTML?</h2>
+
+        <p>
+          HTML stands for
+          <strong>HyperText Markup Language</strong>.
+          It is the standard markup language used to
+          structure content on the web.
+        </p>
+
+        <p>
+          HTML defines the structure of a webpage using
+          elements such as headings, paragraphs, images,
+          links, lists and forms.
+        </p>
+
+        <div class="note">
+          <strong>Remember:</strong>
+          HTML creates structure, CSS controls presentation,
+          and JavaScript adds behavior.
+        </div>
+      </section>
+
+
+      <!-- 02. History of HTML -->
+
+      <section>
+        <h2>02. History and Evolution of HTML</h2>
+
+        <ul>
+          <li>1991 — First public description of HTML.</li>
+          <li>1995 — HTML 2.0.</li>
+          <li>1997 — HTML 3.2.</li>
+          <li>1997 — HTML 4.0.</li>
+          <li>1999 — HTML 4.01.</li>
+          <li>2014 — HTML5 became a W3C Recommendation.</li>
+          <li>Today — HTML is maintained as a Living Standard by WHATWG.</li>
+        </ul>
+      </section>
+
+
+      <!-- 03. HTML vs HTML5 -->
+
+      <section>
+        <h2>03. HTML vs HTML5</h2>
+
+        <p>
+          HTML5 introduced modern semantic elements,
+          native audio and video support, and many
+          improvements to web development.
+        </p>
+
+        <h3>Important HTML5 Features</h3>
+
+        <ul>
+          <li>Semantic elements</li>
+          <li>Audio and video elements</li>
+          <li>Canvas and SVG integration</li>
+          <li>Improved form input types</li>
+          <li>Responsive image support</li>
+          <li>Modern browser APIs</li>
+        </ul>
+      </section>
+
+
+      <!-- 04. How Browser Works -->
+
+      <section>
+        <h2>04. How a Browser Renders HTML</h2>
+
+        <ol>
+          <li>Browser receives HTML.</li>
+          <li>Browser parses HTML.</li>
+          <li>DOM (Document Object Model) is created.</li>
+          <li>CSS is processed into CSSOM.</li>
+          <li>Browser calculates layout.</li>
+          <li>Browser paints the page.</li>
+        </ol>
+
+        <p>
+          The DOM represents the HTML document
+          as a tree of objects.
+        </p>
+      </section>
+
+
+      <!-- 05. HTML Syntax -->
+
+      <section>
+        <h2>05. HTML Syntax</h2>
+
+        <p>Basic HTML element structure:</p>
+
+        <pre><code>
+&lt;tagname attribute="value"&gt;
+    Content goes here
+&lt;/tagname&gt;
+        </code></pre>
+
+        <p>Example:</p>
+
+        <pre><code>
+&lt;p&gt;Hello World!&lt;/p&gt;
+        </code></pre>
+
+        <p>Here:</p>
+
+        <ul>
+          <li><code>&lt;p&gt;</code> — Opening tag.</li>
+          <li><code>Hello World!</code> — Content.</li>
+          <li><code>&lt;/p&gt;</code> — Closing tag.</li>
+          <li>The complete structure is an HTML element.</li>
+        </ul>
+      </section>
+
+
+      <!-- 06. Tags and Elements -->
+
+      <section>
+        <h2>06. HTML Tags and Elements</h2>
+
+        <h3>Paragraph Element</h3>
+
+        <p>This is a paragraph element.</p>
+
+        <h3>Heading Element</h3>
+
+        <h2>This is a heading element.</h2>
+
+        <h3>Anchor Element</h3>
+
+        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+          Learn HTML on MDN
+        </a>
+      </section>
+
+
+      <!-- 07. HTML Attributes -->
+
+      <section>
+        <h2>07. HTML Attributes</h2>
+
+        <p title="This is a title attribute example">
+          Hover over this paragraph to see its title.
+        </p>
+
+        <a href="https://www.w3.org/" target="_blank" rel="noopener noreferrer">
+          Visit W3C
+        </a>
+
+        <p>
+          Attributes provide additional information
+          about HTML elements.
+        </p>
+
+        <h3>Common Attributes</h3>
+
+        <ul>
+          <li>id</li>
+          <li>class</li>
+          <li>style</li>
+          <li>title</li>
+          <li>lang</li>
+          <li>dir</li>
+          <li>hidden</li>
+          <li>tabindex</li>
+          <li>data-*</li>
+        </ul>
+      </section>
+
+
+      <!-- 08. Nesting -->
+
+      <section>
+        <h2>08. HTML Nesting</h2>
+
+        <p>
+          HTML elements can be placed inside other elements.
+          This is called nesting.
+        </p>
+
+        <div>
+          Parent Element
+
+          <p>
+            Child Element
+
+            <strong>
+              Nested Grandchild Element
+            </strong>
+          </p>
+        </div>
+
+        <h3>Correct Nesting</h3>
+
+        <pre><code>
+&lt;p&gt;
+    This is &lt;strong&gt;correctly nested&lt;/strong&gt;.
+&lt;/p&gt;
+        </code></pre>
+
+        <h3>Incorrect Nesting</h3>
+
+        <pre><code>
+&lt;p&gt;
+    &lt;strong&gt;
+        Incorrect nesting
+    &lt;/p&gt;
+&lt;/strong&gt;
+        </code></pre>
+      </section>
+
+
+      <!-- 09. Parent Child Sibling -->
+
+      <section>
+        <h2>09. Parent, Child and Sibling Elements</h2>
+
+        <div>
+          <h3>Parent Heading</h3>
+
+          <p>First child paragraph.</p>
+
+          <p>Second child paragraph.</p>
+        </div>
+
+        <p>
+          The two paragraph elements are siblings.
+          Both are children of the div element.
+        </p>
+      </section>
+
+
+      <!-- 10. Block and Inline -->
+
+      <section>
+        <h2>10. Block vs Inline Elements</h2>
+
+        <h3>Block Elements</h3>
+
+        <div>This is a div element.</div>
+        <p>This is a paragraph element.</p>
+
+        <h3>Inline Elements</h3>
+
+        <span>First span</span>
+        <span>Second span</span>
+
+        <p>
+          Block elements normally start on a new line.
+          Inline elements normally flow within a line.
+        </p>
+      </section>
+
+
+      <!-- 11. Void Elements -->
+
+      <section>
+        <h2>11. Void Elements</h2>
+
+        <p>
+          Void elements do not have closing tags
+          and cannot contain child elements.
+        </p>
+
+        <h3>Examples</h3>
+
+        <ul>
+          <li>br</li>
+          <li>hr</li>
+          <li>img</li>
+          <li>input</li>
+          <li>meta</li>
+          <li>link</li>
+          <li>area</li>
+          <li>base</li>
+          <li>col</li>
+          <li>embed</li>
+          <li>source</li>
+          <li>track</li>
+          <li>wbr</li>
+        </ul>
+
+        <p>Example of line break:<br>Second line.</p>
+
+        <hr>
+
+        <p>Example of image:</p>
+
+        <img src="https://placehold.co/300x150" alt="Placeholder example image" width="300" height="150">
+      </section>
+
+
+      <!-- 12. HTML Comments -->
+
+      <section>
+        <h2>12. HTML Comments</h2>
+
+        <!-- This comment is not visible in the browser. -->
+
+        <p>
+          HTML comments are useful for documenting code.
+          They are not displayed as page content.
+        </p>
+
+        <pre><code>
+&lt;!-- This is an HTML comment --&gt;
+        </code></pre>
+      </section>
+
+
+      <!-- 13. HTML Entities -->
+
+      <section>
+        <h2>13. HTML Entities</h2>
+
+        <ul>
+          <li>Less than: &amp;lt; = &lt;</li>
+          <li>Greater than: &amp;gt; = &gt;</li>
+          <li>Ampersand: &amp;amp; = &amp;</li>
+          <li>Copyright: &amp;copy; = &copy;</li>
+          <li>Registered: &amp;reg; = &reg;</li>
+          <li>Trademark: &amp;trade; = &trade;</li>
+          <li>Non-breaking space: Hello&nbsp;World</li>
+          <li>Euro: &amp;euro; = &euro;</li>
+        </ul>
+      </section>
+
+
+      <!-- 14. Whitespace -->
+
+      <section>
+        <h2>14. HTML Whitespace</h2>
+
+        <p>
+          HTML generally collapses consecutive spaces,
+          tabs and line breaks into a single space
+          in normal text rendering.
+        </p>
+
+        <p>
+          This text contains multiple spaces.
+        </p>
+
+        <pre>
+This text
+preserves
+whitespace and
+line breaks.
+        </pre>
+      </section>
+
+
+      <!-- 15. Case Sensitivity -->
+
+      <section>
+        <h2>15. HTML Case Sensitivity</h2>
+
+        <p>
+          HTML tag and attribute names are generally
+          case-insensitive.
+        </p>
+
+        <p>
+          However, lowercase naming is the recommended
+          coding convention.
+        </p>
+      </section>
+
+
+      <!-- 16. Practical Exercises -->
+
+      <section>
+        <h2>16. Practical Exercises</h2>
+
+        <ol>
+          <li>Create a paragraph with a title attribute.</li>
+          <li>Create nested div and paragraph elements.</li>
+          <li>Demonstrate three block elements.</li>
+          <li>Demonstrate three inline elements.</li>
+          <li>Use at least five HTML entities.</li>
+          <li>Write an HTML comment.</li>
+          <li>Create a parent-child-sibling structure.</li>
+          <li>Add an image with alt, width and height.</li>
+        </ol>
+      </section>
+
+
+      <!-- 17. Final Revision -->
+
+      <section>
+        <h2>17. Chapter 01 Revision Checklist</h2>
+
+        <ul>
+          <li>What is HTML?</li>
+          <li>What is the difference between HTML tags and elements?</li>
+          <li>What are HTML attributes?</li>
+          <li>What is nesting?</li>
+          <li>What is the DOM?</li>
+          <li>What is the difference between block and inline elements?</li>
+          <li>What are void elements?</li>
+          <li>What are HTML entities?</li>
+          <li>Why do we use HTML comments?</li>
+          <li>Why is lowercase HTML recommended?</li>
+        </ul>
+      </section>
+
+
+      <footer>
+        <hr>
+
+        <p>
+          HTML5 Complete Mastery |
+          Chapter 01: HTML Fundamentals
+        </p>
+
+        <p>Learning by Doing — One Chapter at a Time.</p>
+      </footer>
+
+    </main>
+
+  </body>
+
+</html>
