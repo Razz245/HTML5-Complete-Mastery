@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A practical HTML5 lesson covering text formatting and typography elements.">
+    <title>Module 03 - HTML Text Formatting and Typography</title>
+</head>
+<body>
+    <header>
+        <h1>Module 03: HTML Text Formatting and Typography</h1>
+        <p>
+            A practical HTML-only guide to structuring, formatting, and presenting
+            textual content.
+        </p>
+        <hr>
+    </header>
+
+    <main>
+        <!-- 01. Heading elements -->
+        <section>
+            <h2>01. Heading Elements: h1 to h6</h2>
+            <p>HTML provides six heading levels. Use them to create a meaningful document outline.</p>
+
+            <h1>Heading Level 1</h1>
+            <h2>Heading Level 2</h2>
+            <h3>Heading Level 3</h3>
+            <h4>Heading Level 4</h4>
+            <h5>Heading Level 5</h5>
+            <h6>Heading Level 6</h6>
+
+            <p>Use headings according to their structure and importance, not just their default size.</p>
+        </section>
+
+        <hr>
+
+        <!-- 02. Paragraphs -->
+        <section>
+            <h2>02. Paragraphs: p</h2>
+            <p>
+                The paragraph element represents a paragraph of text. Browsers
+                normally display paragraphs as separate blocks with space around them.
+            </p>
+            <p>
+                This is another paragraph. Use a new <code>&lt;p&gt;</code> element
+                for a separate paragraph instead of inserting many spaces.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- 03. Line breaks -->
+        <section>
+            <h2>03. Line Breaks: br</h2>
+            <p>
+                First line of an address.<br>
+                Second line of the same address.<br>
+                Third line of the same address.
+            </p>
+            <p>Use <code>&lt;br&gt;</code> only when a line break is part of the content, such as in an address or poem.</p>
+        </section>
+
+        <hr>
+
+        <!-- 04. Horizontal rule -->
+        <section>
+            <h2>04. Thematic Break: hr</h2>
+            <p>This paragraph introduces one topic.</p>
+            <hr>
+            <p>This paragraph begins a different topic. The <code>&lt;hr&gt;</code> element represents a thematic break.</p>
+        </section>
+
+        <hr>
+
+        <!-- 05. Bold and strong -->
+        <section>
+            <h2>05. Bold Text: b and strong</h2>
+            <p><b>The b element</b> draws attention to text without adding extra importance.</p>
+            <p><strong>The strong element</strong> indicates that its content has strong importance, seriousness, or urgency.</p>
+        </section>
+
+        <hr>
+
+        <!-- 06. Italic and emphasis -->
+        <section>
+            <h2>06. Italic Text: i and em</h2>
+            <p><i>The i element</i> represents text set apart from normal prose, such as a technical term or a phrase in another language.</p>
+            <p><em>The em element</em> marks stress emphasis that can change the meaning of a sentence.</p>
+        </section>
+
+        <hr>
+
+        <!-- 07. Underlined text -->
+        <section>
+            <h2>07. Underlined Text: u</h2>
+            <p>
+                The <u>u element marks text with a non-textual annotation</u>,
+                such as a proper name in some languages or a spelling error indication.
+            </p>
+            <p>Do not use underlining only for decoration because users may mistake it for a link.</p>
+        </section>
+
+        <hr>
+
+        <!-- 08. Strikethrough and deletion -->
+        <section>
+            <h2>08. Strikethrough: s and del</h2>
+            <p><s>Old price: $50</s> — this information is no longer relevant.</p>
+            <p>New price: $35</p>
+            <p><del datetime="2026-12-26">The meeting is scheduled for Monday.</del></p>
+            <p><ins datetime="2026-12-26">The meeting is scheduled for Tuesday.</ins></p>
+            <p>The <code>&lt;s&gt;</code> element represents content that is no longer accurate or relevant. The <code>&lt;del&gt;</code> element represents deleted content in an edit.</p>
+        </section>
+
+        <hr>
+
+        <!-- 09. Superscript and subscript -->
+        <section>
+            <h2>09. Superscript and Subscript: sup and sub</h2>
+            <p>Mathematical expression: 10<sup>2</sup> = 100</p>
+            <p>Scientific formula: H<sub>2</sub>O</p>
+            <p>Another example: E = mc<sup>2</sup></p>
+        </section>
+
+        <hr>
+
+        <!-- 10. Small text -->
+        <section>
+            <h2>10. Small Text: small</h2>
+            <p>HTML is used to structure web content.</p>
+            <p><small>Copyright notice: © 2026 Example Learning Project. All rights reserved.</small></p>
+            <p>The <code>&lt;small&gt;</code> element is suitable for side comments, disclaimers, and fine print.</p>
+        </section>
+
+        <hr>
+
+        <!-- 11. Highlighted text -->
+        <section>
+            <h2>11. Highlighted Text: mark</h2>
+            <p>
+                When revising HTML, remember this important point:
+                <mark>Use semantic elements to describe the meaning of content.</mark>
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- 12. Inserted text -->
+        <section>
+            <h2>12. Inserted Text: ins</h2>
+            <p>
+                The original sentence was:
+                <del>HTML is a programming language.</del>
+            </p>
+            <p>
+                The corrected sentence is:
+                <ins>HTML is a markup language.</ins>
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- 13. Abbreviations -->
+        <section>
+            <h2>13. Abbreviations: abbr</h2>
+            <p>
+                <abbr title="HyperText Markup Language">HTML</abbr> is the standard
+                markup language for structuring web pages.
+            </p>
+            <p>
+                <abbr title="World Wide Web Consortium">W3C</abbr> develops web standards.
+            </p>
+            <p>Move the pointer over an abbreviation in many desktop browsers to see its title.</p>
+        </section>
+
+        <hr>
+
+        <!-- 14. Short quotations -->
+        <section>
+            <h2>14. Short Quotations: q</h2>
+            <p>
+                The HTML specification describes the web platform as
+                <q cite="https://html.spec.whatwg.org/">a platform for web applications</q>.
+            </p>
+            <p>The browser usually adds quotation marks around the content of a <code>&lt;q&gt;</code> element.</p>
+        </section>
+
+        <hr>
+
+        <!-- 15. Block quotations -->
+        <section>
+            <h2>15. Block Quotations: blockquote</h2>
+            <blockquote cite="https://www.w3.org/">
+                <p>
+                    The web is built on open standards that help content and
+                    applications work across different browsers and devices.
+                </p>
+            </blockquote>
+            <p><small>Example paraphrase for HTML practice; not a direct quotation.</small></p>
+            <p>Use <code>&lt;blockquote&gt;</code> for an extended quotation from another source.</p>
+        </section>
+
+        <hr>
+
+        <!-- 16. Contact information -->
+        <section>
+            <h2>16. Contact Information: address</h2>
+            <address>
+                Written by Example Author<br>
+                Email: <a href="mailto:author@example.com">author@example.com</a><br>
+                Website: <a href="https://example.com">example.com</a>
+            </address>
+            <p>The <code>&lt;address&gt;</code> element represents contact information for the nearest article or body ancestor.</p>
+        </section>
+
+        <hr>
+
+        <!-- 17. Preformatted text -->
+        <section>
+            <h2>17. Preformatted Text: pre</h2>
+            <p>Whitespace and line breaks inside a <code>&lt;pre&gt;</code> element are preserved:</p>
+            <pre>
+Name:  Alex
+Role:  HTML learner
+Goal:  Learn semantic HTML
+            </pre>
+        </section>
+
+        <hr>
+
+        <!-- 18. Code formatting -->
+        <section>
+            <h2>18. Code Formatting: code</h2>
+            <p>Use the <code>&lt;h1&gt;</code> element for the main page heading.</p>
+            <p>Example HTML code:</p>
+            <pre><code>&lt;h1&gt;Welcome to HTML&lt;/h1&gt;
+&lt;p&gt;I am learning HTML.&lt;/p&gt;</code></pre>
+            <p><code>&lt;code&gt;</code> represents a fragment of computer code. It does not execute the code.</p>
+        </section>
+
+        <hr>
+
+        <!-- 19. Keyboard input -->
+        <section>
+            <h2>19. Keyboard Input: kbd</h2>
+            <p>To save your work, press <kbd>Ctrl</kbd> + <kbd>S</kbd>.</p>
+            <p>To open the browser developer tools, try <kbd>F12</kbd>.</p>
+        </section>
+
+        <hr>
+
+        <!-- 20. Definition terms -->
+        <section>
+            <h2>20. Definition Terms: dfn</h2>
+            <p>
+                <dfn id="html-definition">HTML</dfn> is a markup language used
+                to structure content on the web.
+            </p>
+            <p>The <code>&lt;dfn&gt;</code> element marks the term being defined.</p>
+        </section>
+
+        <hr>
+
+        <!-- 21. Special symbols and HTML entities -->
+        <section>
+            <h2>21. Special Symbols and HTML Entities</h2>
+            <p>Some characters have a special meaning in HTML or are easier to include using character references.</p>
+
+            <ul>
+                <li>Less than: &amp;lt; displays as &lt;</li>
+                <li>Greater than: &amp;gt; displays as &gt;</li>
+                <li>Ampersand: &amp;amp; displays as &amp;</li>
+                <li>Quotation mark: &amp;quot; displays as &quot;</li>
+                <li>Non-breaking space: First&nbsp;Second</li>
+                <li>Copyright: &amp;copy; displays as &copy;</li>
+                <li>Registered trademark: &amp;reg; displays as &reg;</li>
+                <li>Trademark: &amp;trade; displays as &trade;</li>
+                <li>Euro: &amp;euro; displays as &euro;</li>
+                <li>Degree: &amp;deg; displays as &deg;</li>
+                <li>Multiplication: &amp;times; displays as &times;</li>
+                <li>Division: &amp;divide; displays as &divide;</li>
+            </ul>
+
+            <p>Example of a numeric character reference: &#169; 2026</p>
+            <p>Example of a hexadecimal character reference: &#x1F4D8; HTML study book</p>
+        </section>
+
+        <hr>
+
+        <!-- Final combined example -->
+        <section>
+            <h2>Final Practice: Combine the Elements</h2>
+            <h3>Learning HTML</h3>
+            <p>
+                <strong>HTML</strong> means
+                <abbr title="HyperText Markup Language">HyperText Markup Language</abbr>.
+                It is used to structure content on the <em>World Wide Web</em>.
+            </p>
+            <p>
+                A water molecule is written as H<sub>2</sub>O, and a squared
+                number can be written as 5<sup>2</sup> = 25.
+            </p>
+            <p>
+                Remember: <mark>choose an HTML element for its meaning</mark>,
+                not only for its default appearance.
+            </p>
+            <blockquote>
+                <p>Good HTML gives content a clear and meaningful structure.</p>
+            </blockquote>
+            <p>Save your file with <kbd>Ctrl</kbd> + <kbd>S</kbd>.</p>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p><small>End of Module 03 — Text Formatting and Typography.</small></p>
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+</body>
+</html>
