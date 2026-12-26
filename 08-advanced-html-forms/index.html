@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+      content="Complete Advanced HTML Forms learning module with examples and practical projects.">
+    <title>Module 08 - Advanced HTML Forms</title>
+  </head>
+
+  <body>
+
+    <header>
+      <h1>Module 08: Advanced HTML Forms</h1>
+      <p>Complete HTML Forms Learning Guide</p>
+      <hr>
+    </header>
+
+    <main>
+
+      <section>
+        <h2>01. Introduction to HTML Forms</h2>
+        <p>
+          HTML forms collect information from users and submit
+          that information to a server.
+        </p>
+
+        <form action="/submit" method="get">
+          <label for="username">Username:</label>
+          <input type="text" id="username" name="username">
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>02. Form Attributes</h2>
+
+        <ul>
+          <li><strong>action:</strong> Defines where form data is sent.</li>
+          <li><strong>method:</strong> Defines GET or POST submission.</li>
+          <li><strong>autocomplete:</strong> Enables or disables suggestions.</li>
+          <li><strong>enctype:</strong> Defines how form data is encoded.</li>
+          <li><strong>target:</strong> Defines where the response opens.</li>
+          <li><strong>novalidate:</strong> Disables browser validation.</li>
+        </ul>
+
+        <form action="/register" method="post" autocomplete="on" enctype="multipart/form-data">
+
+          <label for="full-name">Full Name:</label>
+          <input type="text" id="full-name" name="full_name">
+          <button type="submit">Register</button>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>03. GET vs POST</h2>
+
+        <h3>GET Method</h3>
+        <p>GET sends form data through the URL query string.</p>
+
+        <form action="/search" method="get">
+          <label for="search">Search:</label>
+          <input type="search" id="search" name="q">
+          <button type="submit">Search</button>
+        </form>
+
+        <h3>POST Method</h3>
+        <p>POST sends form data in the request body.</p>
+
+        <form action="/login" method="post">
+          <label for="login-email">Email:</label>
+          <input type="email" id="login-email" name="email">
+          <button type="submit">Login</button>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>04. Text Input Types</h2>
+
+        <form>
+          <p>
+            <label for="text">Text:</label>
+            <input type="text" id="text" name="text">
+          </p>
+
+          <p>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+          </p>
+
+          <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+          </p>
+
+          <p>
+            <label for="url">Website:</label>
+            <input type="url" id="url" name="website">
+          </p>
+
+          <p>
+            <label for="tel">Phone:</label>
+            <input type="tel" id="tel" name="phone">
+          </p>
+
+          <p>
+            <label for="search-box">Search:</label>
+            <input type="search" id="search-box" name="search">
+          </p>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>05. Number and Range Inputs</h2>
+
+        <form>
+          <p>
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="18" max="100" step="1">
+          </p>
+
+          <p>
+            <label for="volume">Volume:</label>
+            <input type="range" id="volume" name="volume" min="0" max="100" step="10">
+          </p>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>06. Date and Time Inputs</h2>
+
+        <form>
+          <p>
+            <label for="date">Date:</label>
+            <input type="date" id="date" name="date">
+          </p>
+
+          <p>
+            <label for="time">Time:</label>
+            <input type="time" id="time" name="time">
+          </p>
+
+          <p>
+            <label for="datetime">Date and Time:</label>
+            <input type="datetime-local" id="datetime" name="datetime">
+          </p>
+
+          <p>
+            <label for="month">Month:</label>
+            <input type="month" id="month" name="month">
+          </p>
+
+          <p>
+            <label for="week">Week:</label>
+            <input type="week" id="week" name="week">
+          </p>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>07. Radio Buttons</h2>
+        <p>Radio buttons allow users to select one option from a group.</p>
+
+        <form>
+          <fieldset>
+            <legend>Select Gender</legend>
+
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+          </fieldset>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>08. Checkboxes</h2>
+        <p>Checkboxes allow users to select multiple options.</p>
+
+        <form>
+          <fieldset>
+            <legend>Select Your Skills</legend>
+
+            <input type="checkbox" id="html" name="skills" value="html">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="css" name="skills" value="css">
+            <label for="css">CSS</label>
+
+            <input type="checkbox" id="javascript" name="skills" value="javascript">
+            <label for="javascript">JavaScript</label>
+          </fieldset>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>09. File Upload</h2>
+
+        <form enctype="multipart/form-data" method="post">
+          <label for="profile">Upload Profile Picture:</label>
+          <input type="file" id="profile" name="profile">
+        </form>
+
+        <h3>Multiple File Upload</h3>
+
+        <form enctype="multipart/form-data" method="post">
+          <label for="documents">Upload Documents:</label>
+          <input type="file" id="documents" name="documents" multiple>
+        </form>
+
+        <h3>Accept Specific File Types</h3>
+
+        <form enctype="multipart/form-data" method="post">
+          <label for="image">Upload Image:</label>
+          <input type="file" id="image" name="image" accept="image/*">
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>10. Hidden Input</h2>
+        <p>Hidden inputs store data that users do not directly see.</p>
+
+        <form>
+          <input type="hidden" name="user_id" value="101">
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>11. Textarea</h2>
+
+        <form>
+          <label for="message">Your Message:</label>
+          <textarea id="message" name="message" rows="6" cols="40" placeholder="Write your message here..."></textarea>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>12. Select, Option and Optgroup</h2>
+
+        <form>
+          <label for="country">Select Country:</label>
+
+          <select id="country" name="country">
+            <option value="">Choose a country</option>
+            <option value="bangladesh">Bangladesh</option>
+            <option value="india">India</option>
+            <option value="nepal">Nepal</option>
+          </select>
+
+          <h3>Using Optgroup</h3>
+
+          <label for="course">Select Course:</label>
+
+          <select id="course" name="course">
+            <optgroup label="Frontend">
+              <option value="html">HTML</option>
+              <option value="css">CSS</option>
+            </optgroup>
+
+            <optgroup label="Programming">
+              <option value="javascript">JavaScript</option>
+              <option value="python">Python</option>
+            </optgroup>
+          </select>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>13. Datalist</h2>
+        <p>Datalist provides predefined suggestions for an input.</p>
+
+        <form>
+          <label for="browser">Choose Browser:</label>
+
+          <input list="browsers" id="browser" name="browser">
+
+          <datalist id="browsers">
+            <option value="Chrome">
+            <option value="Firefox">
+            <option value="Edge">
+            <option value="Safari">
+          </datalist>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>14. Fieldset and Legend</h2>
+        <p>Fieldset groups related form controls.</p>
+
+        <form>
+          <fieldset>
+            <legend>Personal Information</legend>
+
+            <p>
+              <label for="person-name">Name:</label>
+              <input type="text" id="person-name" name="person_name">
+            </p>
+
+            <p>
+              <label for="person-email">Email:</label>
+              <input type="email" id="person-email" name="person_email">
+            </p>
+          </fieldset>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>15. Button Types</h2>
+
+        <form>
+          <button type="button">Normal Button</button>
+          <button type="submit">Submit Form</button>
+          <button type="reset">Reset Form</button>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>16. Output Element</h2>
+        <p>The output element represents the result of a calculation.</p>
+
+        <form>
+          <label for="quantity">Quantity:</label>
+          <input type="number" id="quantity" name="quantity" value="2">
+
+          <label for="price">Price:</label>
+          <input type="number" id="price" name="price" value="100">
+
+          <p>
+            <label for="result">Result:</label>
+            <output id="result" name="result">200</output>
+          </p>
+        </form>
+
+        <p>Note: Automatically calculating the result requires JavaScript.</p>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>17. Required, Readonly and Disabled</h2>
+
+        <form>
+          <p>
+            <label for="required-name">Required Name:</label>
+            <input type="text" id="required-name" name="name" required>
+          </p>
+
+          <p>
+            <label for="readonly">Readonly:</label>
+            <input type="text" id="readonly" name="readonly" value="Cannot edit" readonly>
+          </p>
+
+          <p>
+            <label for="disabled">Disabled:</label>
+            <input type="text" id="disabled" name="disabled" value="Unavailable" disabled>
+          </p>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>18. Min, Max and Step</h2>
+
+        <form>
+          <label for="marks">Marks:</label>
+          <input type="number" id="marks" name="marks" min="0" max="100" step="5">
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>19. Minlength and Maxlength</h2>
+
+        <form>
+          <label for="username-length">Username:</label>
+          <input type="text" id="username-length" name="username" minlength="4" maxlength="15">
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>20. Pattern Attribute</h2>
+        <p>Pattern checks input against a regular expression.</p>
+
+        <form>
+          <label for="postal-code">Four Digit PIN:</label>
+          <input type="text" id="postal-code" name="pin" pattern="[0-9]{4}" title="Enter exactly four digits">
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>21. Placeholder and Autocomplete</h2>
+
+        <form autocomplete="on">
+          <label for="autocomplete-name">Full Name:</label>
+          <input type="text" id="autocomplete-name" name="name" placeholder="Enter your full name" autocomplete="name">
+
+          <p>
+            <label for="autocomplete-email">Email:</label>
+            <input type="email" id="autocomplete-email" name="email" autocomplete="email">
+          </p>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>22. Input Focus and Autofocus</h2>
+
+        <form>
+          <label for="focus-name">Name:</label>
+          <input type="text" id="focus-name" name="name" autofocus>
+        </form>
+
+        <p>Autofocus automatically focuses an input when the page loads.</p>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>23. Multiple Attribute</h2>
+
+        <form>
+          <label for="multiple-email">Email Addresses:</label>
+          <input type="email" id="multiple-email" name="emails" multiple>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>24. Form Validation</h2>
+
+        <form action="/register" method="get">
+          <p>
+            <label for="validation-name">Name:</label>
+            <input type="text" id="validation-name" name="name" required>
+          </p>
+
+          <p>
+            <label for="validation-email">Email:</label>
+            <input type="email" id="validation-email" name="email" required>
+          </p>
+
+          <p>
+            <label for="validation-age">Age:</label>
+            <input type="number" id="validation-age" name="age" min="18" max="60" required>
+          </p>
+
+          <button type="submit">Validate and Submit</button>
+        </form>
+
+        <p>HTML provides built-in browser validation.</p>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>25. Complete Registration Form Project</h2>
+
+        <form action="/register" method="post" enctype="multipart/form-data">
+
+          <fieldset>
+            <legend>Account Information</legend>
+
+            <p>
+              <label for="reg-name">Full Name:</label>
+              <input type="text" id="reg-name" name="full_name" placeholder="Your full name" autocomplete="name"
+                required>
+            </p>
+
+            <p>
+              <label for="reg-email">Email:</label>
+              <input type="email" id="reg-email" name="email" autocomplete="email" required>
+            </p>
+
+            <p>
+              <label for="reg-password">Password:</label>
+              <input type="password" id="reg-password" name="password" minlength="8" required>
+            </p>
+
+            <p>
+              <label for="reg-phone">Phone:</label>
+              <input type="tel" id="reg-phone" name="phone">
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Personal Details</legend>
+
+            <p>
+              <label for="reg-dob">Date of Birth:</label>
+              <input type="date" id="reg-dob" name="date_of_birth">
+            </p>
+
+            <p>Select Gender:</p>
+
+            <input type="radio" id="reg-male" name="gender" value="male">
+            <label for="reg-male">Male</label>
+
+            <input type="radio" id="reg-female" name="gender" value="female">
+            <label for="reg-female">Female</label>
+
+            <p>
+              <label for="reg-country">Country:</label>
+              <select id="reg-country" name="country" required>
+                <option value="">Select Country</option>
+                <option value="bangladesh">Bangladesh</option>
+                <option value="india">India</option>
+              </select>
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Profile</legend>
+
+            <p>
+              <label for="reg-photo">Profile Picture:</label>
+              <input type="file" id="reg-photo" name="profile_picture" accept="image/*">
+            </p>
+
+            <p>
+              <label for="reg-bio">About Yourself:</label>
+              <textarea id="reg-bio" name="bio" rows="5" cols="35"></textarea>
+            </p>
+          </fieldset>
+
+          <p>
+            <input type="checkbox" id="reg-terms" name="terms" value="accepted" required>
+            <label for="reg-terms">
+              I agree to the terms and conditions.
+            </label>
+          </p>
+
+          <button type="submit">Create Account</button>
+          <button type="reset">Clear Form</button>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>26. Login Form Project</h2>
+
+        <form action="/login" method="post">
+          <fieldset>
+            <legend>User Login</legend>
+
+            <p>
+              <label for="login-user">Email:</label>
+              <input type="email" id="login-user" name="email" required>
+            </p>
+
+            <p>
+              <label for="login-pass">Password:</label>
+              <input type="password" id="login-pass" name="password" required>
+            </p>
+
+            <p>
+              <input type="checkbox" id="remember" name="remember" value="yes">
+              <label for="remember">Remember Me</label>
+            </p>
+
+            <button type="submit">Login</button>
+          </fieldset>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>27. Job Application Form Project</h2>
+
+        <form action="/apply" method="post" enctype="multipart/form-data">
+
+          <fieldset>
+            <legend>Applicant Information</legend>
+
+            <p>
+              <label for="job-name">Full Name:</label>
+              <input type="text" id="job-name" name="name" required>
+            </p>
+
+            <p>
+              <label for="job-email">Email:</label>
+              <input type="email" id="job-email" name="email" required>
+            </p>
+
+            <p>
+              <label for="job-position">Position:</label>
+              <select id="job-position" name="position" required>
+                <option value="">Select Position</option>
+                <option value="developer">Web Developer</option>
+                <option value="designer">Designer</option>
+                <option value="writer">Content Writer</option>
+              </select>
+            </p>
+
+            <p>
+              <label for="job-experience">Experience:</label>
+              <input type="number" id="job-experience" name="experience" min="0" max="50">
+            </p>
+
+            <p>
+              <label for="job-cv">Upload CV:</label>
+              <input type="file" id="job-cv" name="cv" accept=".pdf,.doc,.docx" required>
+            </p>
+
+            <button type="submit">Submit Application</button>
+          </fieldset>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>28. Contact Form Project</h2>
+
+        <form action="/contact" method="post">
+          <fieldset>
+            <legend>Contact Us</legend>
+
+            <p>
+              <label for="contact-name">Name:</label>
+              <input type="text" id="contact-name" name="name" required>
+            </p>
+
+            <p>
+              <label for="contact-email">Email:</label>
+              <input type="email" id="contact-email" name="email" required>
+            </p>
+
+            <p>
+              <label for="contact-subject">Subject:</label>
+              <input type="text" id="contact-subject" name="subject" required>
+            </p>
+
+            <p>
+              <label for="contact-message">Message:</label>
+              <textarea id="contact-message" name="message" rows="6" required></textarea>
+            </p>
+
+            <button type="submit">Send Message</button>
+          </fieldset>
+        </form>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>29. HTML Form Security and Best Practices</h2>
+
+        <ul>
+          <li>Always use labels for form controls.</li>
+          <li>Use POST for sensitive form submissions.</li>
+          <li>Use HTTPS when transmitting private information.</li>
+          <li>Never trust only browser-side validation.</li>
+          <li>Validate submitted data on the server.</li>
+          <li>Use appropriate input types.</li>
+          <li>Use required only for genuinely mandatory fields.</li>
+          <li>Do not treat hidden inputs as secure storage.</li>
+          <li>Never store passwords in plain text.</li>
+          <li>Use autocomplete values where appropriate.</li>
+        </ul>
+
+        <p>
+          Important: HTML forms alone cannot securely process,
+          authenticate or store user information. A server-side
+          application is required.
+        </p>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>30. Module Assessment</h2>
+
+        <h3>Answer These Questions</h3>
+
+        <ol>
+          <li>What is the purpose of the form element?</li>
+          <li>What is the difference between GET and POST?</li>
+          <li>What is the difference between radio and checkbox?</li>
+          <li>Why do we use fieldset and legend?</li>
+          <li>What is the purpose of the required attribute?</li>
+          <li>What is the difference between readonly and disabled?</li>
+          <li>What does the accept attribute do?</li>
+          <li>What is the purpose of datalist?</li>
+          <li>Why should every input have a label?</li>
+          <li>Why is server-side validation important?</li>
+        </ol>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>Module 08 Completion Checklist</h2>
+
+        <ul>
+          <li>Understand form structure and attributes.</li>
+          <li>Understand GET and POST methods.</li>
+          <li>Know the important input types.</li>
+          <li>Use radio buttons and checkboxes.</li>
+          <li>Build file upload controls.</li>
+          <li>Use textarea, select and datalist.</li>
+          <li>Understand fieldset and legend.</li>
+          <li>Use HTML validation attributes.</li>
+          <li>Build a registration form.</li>
+          <li>Build a login form.</li>
+          <li>Build a job application form.</li>
+          <li>Build a contact form.</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <footer>
+      <hr>
+      <p>HTML5 Complete Mastery — Module 08</p>
+      <p>Learn HTML. Practice HTML. Master HTML.</p>
+    </footer>
+
+  </body>
+
+</html>
