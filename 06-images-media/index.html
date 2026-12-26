@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description"
+            content="Complete HTML Images and Media Mastery: images, responsive images, audio, video, captions, iframe, accessibility, and practical projects.">
+        <title>Module 06: HTML Images &amp; Media | Complete Mastery</title>
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Module 06: HTML Images &amp; Media</h1>
+            <p>Learn how to embed images, audio, video, and external media using HTML5.</p>
+
+            <nav aria-label="Module Contents">
+                <h2>Module Contents</h2>
+                <ol>
+                    <li><a href="#images">HTML Images</a></li>
+                    <li><a href="#image-semantics">Image Semantics</a></li>
+                    <li><a href="#responsive-images">Responsive Images</a></li>
+                    <li><a href="#audio">HTML Audio</a></li>
+                    <li><a href="#video">HTML Video</a></li>
+                    <li><a href="#captions">Captions and Subtitles</a></li>
+                    <li><a href="#iframe">Iframe and Embedded Content</a></li>
+                    <li><a href="#accessibility">Accessibility</a></li>
+                    <li><a href="#projects">Practical Projects</a></li>
+                    <li><a href="#assessment">Assessment</a></li>
+                </ol>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- PART 1: HTML IMAGES -->
+
+            <section id="images">
+                <h2>Part 1: HTML Images</h2>
+
+                <article>
+                    <h3>1. HTML Image Tag</h3>
+                    <p>The img element embeds an image into an HTML document.</p>
+
+                    <pre><code>&lt;img src="images/photo.jpg" alt="A beautiful landscape"&gt;</code></pre>
+
+                    <h4>Output</h4>
+                    <img src="https://placehold.co/600x300?text=HTML+Image" alt="Placeholder showing HTML Image"
+                        width="600" height="300">
+                </article>
+
+                <article>
+                    <h3>2. Image src Attribute</h3>
+                    <p>The src attribute specifies the image location.</p>
+
+                    <h4>Relative Path</h4>
+                    <pre><code>&lt;img src="images/profile.jpg" alt="Profile photo"&gt;</code></pre>
+
+                    <h4>Parent Directory Path</h4>
+                    <pre><code>&lt;img src="../assets/photo.jpg" alt="Sample photo"&gt;</code></pre>
+
+                    <h4>Absolute URL</h4>
+                    <pre><code>&lt;img src="https://example.com/photo.jpg" alt="Sample photo"&gt;</code></pre>
+
+                    <p>Always check the filename, extension, directory, and capitalization.</p>
+                </article>
+
+                <article>
+                    <h3>3. Image alt Attribute</h3>
+                    <p>The alt attribute provides a text alternative for an image.</p>
+
+                    <pre><code>&lt;img src="team.jpg"
+     alt="A team of developers working together"&gt;</code></pre>
+
+                    <h4>Informative Image</h4>
+                    <pre><code>&lt;img src="chart.png"
+     alt="Sales increased from January to June"&gt;</code></pre>
+
+                    <h4>Decorative Image</h4>
+                    <pre><code>&lt;img src="decoration.png" alt=""&gt;</code></pre>
+
+                    <p>Use descriptive alt text for informative images. Use an empty alt attribute for decorative images
+                        that add no meaningful information.</p>
+                </article>
+
+                <article>
+                    <h3>4. Image Width and Height</h3>
+                    <p>Width and height attributes define the image dimensions in CSS pixels and help the browser
+                        reserve space before loading.</p>
+
+                    <pre><code>&lt;img src="images/city.jpg"
+     alt="City skyline"
+     width="800"
+     height="450"&gt;</code></pre>
+
+                    <p>Keep the original aspect ratio to avoid image distortion.</p>
+                </article>
+
+                <article>
+                    <h3>5. Image Title Attribute</h3>
+                    <p>The title attribute may provide additional advisory information, sometimes displayed as a
+                        tooltip.</p>
+
+                    <pre><code>&lt;img src="flower.jpg"
+     alt="A red flower"
+     title="Photographed in spring"
+     width="400"
+     height="300"&gt;</code></pre>
+
+                    <p>Title does not replace alt text.</p>
+                </article>
+
+                <article>
+                    <h3>6. Image as a Link</h3>
+                    <p>An image can be placed inside an anchor element to make it clickable.</p>
+
+                    <pre><code>&lt;a href="gallery.html"&gt;
+    &lt;img src="gallery-cover.jpg"
+         alt="Open the photo gallery"
+         width="300"
+         height="200"&gt;
+&lt;/a&gt;</code></pre>
+
+                    <a href="#projects">
+                        <img src="https://placehold.co/300x150?text=Open+Projects"
+                            alt="Navigate to the practical projects section" width="300" height="150">
+                    </a>
+                </article>
+
+                <article>
+                    <h3>7. Figure Element</h3>
+                    <p>The figure element represents self-contained content such as an image, diagram, illustration, or
+                        code example.</p>
+
+                    <pre><code>&lt;figure&gt;
+    &lt;img src="chattogram.jpg"
+         alt="A view of Chattogram city"
+         width="700"
+         height="400"&gt;
+    &lt;figcaption&gt;
+        A view of Chattogram city.
+    &lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+                </article>
+
+                <article>
+                    <h3>8. Figcaption Element</h3>
+                    <p>The figcaption element provides a caption or explanation for the content inside its figure.</p>
+
+                    <figure>
+                        <img src="https://placehold.co/600x250?text=Figure+Example"
+                            alt="Example image for figure and caption" width="600" height="250">
+                        <figcaption>Example: An image with a meaningful caption.</figcaption>
+                    </figure>
+                </article>
+
+                <article>
+                    <h3>9. Lazy Loading</h3>
+                    <p>The loading="lazy" attribute allows the browser to defer loading an image until it is near the
+                        visible area.</p>
+
+                    <pre><code>&lt;img src="gallery-photo.jpg"
+     alt="A photo from the gallery"
+     width="800"
+     height="600"
+     loading="lazy"&gt;</code></pre>
+
+                    <p>Lazy loading is useful for images farther down a long page. Usually avoid lazy loading the main
+                        image immediately visible when the page opens.</p>
+                </article>
+
+                <article>
+                    <h3>10. Image File Formats</h3>
+                    <ul>
+                        <li>JPEG: Common for photographs.</li>
+                        <li>PNG: Lossless images and transparency.</li>
+                        <li>GIF: Simple animation and limited colors.</li>
+                        <li>SVG: Scalable vector graphics and icons.</li>
+                        <li>WebP: Modern image format with good compression.</li>
+                        <li>AVIF: Modern image format with efficient compression.</li>
+                    </ul>
+
+                    <p>Choose a suitable format and optimize image size before publishing.</p>
+                </article>
+
+            </section>
+
+            <!-- PART 2: IMAGE SEMANTICS -->
+
+            <section id="image-semantics">
+                <h2>Part 2: Image Semantics</h2>
+
+                <article>
+                    <h3>11. Meaningful and Decorative Images</h3>
+                    <p>Informative images need meaningful alternative text. Decorative images can use an empty alt
+                        attribute.</p>
+
+                    <pre><code>&lt;!-- Informative --&gt;
+&lt;img src="chart.png"
+     alt="Revenue increased by 20 percent"&gt;
+
+&lt;!-- Decorative --&gt;
+&lt;img src="pattern.svg" alt=""&gt;</code></pre>
+                </article>
+
+                <article>
+                    <h3>12. Image Accessibility</h3>
+                    <ul>
+                        <li>Write concise and useful alt text.</li>
+                        <li>Do not use generic alt text such as "image" or "photo".</li>
+                        <li>Do not repeat nearby text unnecessarily.</li>
+                        <li>Do not place important text only inside an image.</li>
+                        <li>Use empty alt for purely decorative images.</li>
+                    </ul>
+                </article>
+
+            </section>
+
+            <!-- PART 3: RESPONSIVE IMAGES -->
+
+            <section id="responsive-images">
+                <h2>Part 3: Responsive Images</h2>
+
+                <article>
+                    <h3>13. Picture Element</h3>
+                    <p>The picture element allows the browser to choose between alternative image resources.</p>
+
+                    <pre><code>&lt;picture&gt;
+    &lt;source srcset="landscape.webp"
+            type="image/webp"&gt;
+
+    &lt;source srcset="landscape.jpg"
+            type="image/jpeg"&gt;
+
+    &lt;img src="landscape.jpg"
+         alt="A green landscape"
+         width="800"
+         height="450"&gt;
+&lt;/picture&gt;</code></pre>
+
+                    <p>The img element provides the fallback image and its alternative text.</p>
+                </article>
+
+                <article>
+                    <h3>14. Source Element</h3>
+                    <p>The source element provides alternative media resources for picture, audio, and video elements.
+                    </p>
+
+                    <pre><code>&lt;source srcset="photo.webp"
+        type="image/webp"&gt;
+
+&lt;source src="audio.ogg"
+        type="audio/ogg"&gt;
+
+&lt;source src="video.mp4"
+        type="video/mp4"&gt;</code></pre>
+                </article>
+
+                <article>
+                    <h3>15. Srcset Attribute</h3>
+                    <p>The srcset attribute provides multiple image candidates for the browser.</p>
+
+                    <pre><code>&lt;img
+    src="photo-800.jpg"
+    srcset="photo-400.jpg 400w,
+            photo-800.jpg 800w,
+            photo-1200.jpg 1200w"
+    sizes="(max-width: 600px) 100vw, 800px"
+    alt="A landscape photograph"
+    width="800"
+    height="500"&gt;</code></pre>
+
+                    <p>The width descriptors describe the actual pixel width of each candidate. The sizes attribute
+                        tells the browser the intended display size.</p>
+                </article>
+
+                <article>
+                    <h3>16. Art Direction with Media</h3>
+                    <p>The media attribute allows different image crops for different viewport conditions.</p>
+
+                    <pre><code>&lt;picture&gt;
+    &lt;source
+        media="(max-width: 600px)"
+        srcset="portrait-crop.jpg"&gt;
+
+    &lt;source
+        media="(min-width: 601px)"
+        srcset="wide-landscape.jpg"&gt;
+
+    &lt;img src="wide-landscape.jpg"
+         alt="A mountain and lake landscape"
+         width="1200"
+         height="600"&gt;
+&lt;/picture&gt;</code></pre>
+                </article>
+
+            </section>
+
+            <!-- PART 4: AUDIO -->
+
+            <section id="audio">
+                <h2>Part 4: HTML Audio</h2>
+
+                <article>
+                    <h3>17. Audio Element</h3>
+                    <p>The audio element embeds sound content such as music, interviews, or recordings.</p>
+
+                    <pre><code>&lt;audio controls&gt;
+    &lt;source src="audio/interview.mp3"
+            type="audio/mpeg"&gt;
+
+    Your browser does not support HTML audio.
+&lt;/audio&gt;</code></pre>
+
+                    <p>Replace the example path with an actual audio file in your project.</p>
+                </article>
+
+                <article>
+                    <h3>18. Audio Controls</h3>
+                    <p>The controls attribute displays the browser's playback interface.</p>
+
+                    <pre><code>&lt;audio controls&gt;
+    &lt;source src="audio/song.mp3"
+            type="audio/mpeg"&gt;
+&lt;/audio&gt;</code></pre>
+                </article>
+
+                <article>
+                    <h3>19. Audio Attributes</h3>
+                    <ul>
+                        <li>controls: Displays playback controls.</li>
+                        <li>autoplay: Requests automatic playback.</li>
+                        <li>muted: Starts the audio muted.</li>
+                        <li>loop: Repeats playback.</li>
+                        <li>preload: Hints how much media data should load in advance.</li>
+                    </ul>
+
+                    <pre><code>&lt;audio controls loop preload="metadata"&gt;
+    &lt;source src="audio/sample.ogg"
+            type="audio/ogg"&gt;
+
+    &lt;source src="audio/sample.mp3"
+            type="audio/mpeg"&gt;
+&lt;/audio&gt;</code></pre>
+
+                    <p>Preload values include none, metadata, and auto. This is a browser hint, not a guarantee.</p>
+                </article>
+
+                <article>
+                    <h3>20. Audio Formats and Fallback</h3>
+                    <p>Providing multiple audio formats may improve compatibility.</p>
+
+                    <pre><code>&lt;audio controls&gt;
+    &lt;source src="sample.ogg"
+            type="audio/ogg"&gt;
+
+    &lt;source src="sample.mp3"
+            type="audio/mpeg"&gt;
+
+    &lt;p&gt;
+        Download the
+        &lt;a href="sample.mp3"&gt;audio file&lt;/a&gt;.
+    &lt;/p&gt;
+&lt;/audio&gt;</code></pre>
+                </article>
+
+            </section>
+
+            <!-- PART 5: VIDEO -->
+
+            <section id="video">
+                <h2>Part 5: HTML Video</h2>
+
+                <article>
+                    <h3>21. Video Element</h3>
+                    <p>The video element embeds a video clip into an HTML page.</p>
+
+                    <pre><code>&lt;video controls width="640" height="360"&gt;
+    &lt;source src="video/lesson.mp4"
+            type="video/mp4"&gt;
+
+    Your browser does not support HTML video.
+&lt;/video&gt;</code></pre>
+                </article>
+
+                <article>
+                    <h3>22. Video Controls and Attributes</h3>
+                    <ul>
+                        <li>controls: Displays playback controls.</li>
+                        <li>width and height: Define display dimensions.</li>
+                        <li>autoplay: Requests automatic playback.</li>
+                        <li>muted: Starts the video without sound.</li>
+                        <li>loop: Repeats playback.</li>
+                        <li>preload: Hints how much video data to load.</li>
+                        <li>playsinline: Allows inline playback on supported devices.</li>
+                    </ul>
+
+                    <pre><code>&lt;video controls
+       width="640"
+       height="360"
+       preload="metadata"
+       playsinline&gt;
+
+    &lt;source src="video/demo.mp4"
+            type="video/mp4"&gt;
+
+    Your browser does not support HTML video.
+&lt;/video&gt;</code></pre>
+                </article>
+
+                <article>
+                    <h3>23. Video Poster Attribute</h3>
+                    <p>The poster attribute specifies an image displayed before the video starts playing.</p>
+
+                    <pre><code>&lt;video controls
+       width="640"
+       height="360"
+       poster="images/video-thumbnail.jpg"&gt;
+
+    &lt;source src="video/tutorial.mp4"
+            type="video/mp4"&gt;
+&lt;/video&gt;</code></pre>
+                </article>
+
+                <article>
+                    <h3>24. Multiple Video Sources</h3>
+                    <p>Provide multiple formats when useful so the browser can select a supported resource.</p>
+
+                    <pre><code>&lt;video controls width="640" height="360"&gt;
+    &lt;source src="video/tutorial.webm"
+            type="video/webm"&gt;
+
+    &lt;source src="video/tutorial.mp4"
+            type="video/mp4"&gt;
+
+    &lt;p&gt;
+        Your browser cannot play this video.
+        &lt;a href="video/tutorial.mp4"&gt;
+            Download the video
+        &lt;/a&gt;.
+    &lt;/p&gt;
+&lt;/video&gt;</code></pre>
+                </article>
+
+            </section>
+
+            <!-- PART 6: CAPTIONS -->
+
+            <section id="captions">
+                <h2>Part 6: Captions and Subtitles</h2>
+
+                <article>
+                    <h3>25. Track Element</h3>
+                    <p>The track element adds timed text such as captions, subtitles, descriptions, or chapters to video
+                        and audio media.</p>
+
+                    <pre><code>&lt;video controls width="640" height="360"&gt;
+    &lt;source src="video/news-report.mp4"
+            type="video/mp4"&gt;
+
+    &lt;track src="captions/news-en.vtt"
+           kind="captions"
+           srclang="en"
+           label="English"
+           default&gt;
+&lt;/video&gt;</code></pre>
+
+                    <p>Track files commonly use WebVTT (.vtt) format.</p>
+                </article>
+
+                <article>
+                    <h3>26. Subtitles vs Captions</h3>
+                    <ul>
+                        <li>Subtitles usually provide spoken dialogue in text, often translated into another language.
+                        </li>
+                        <li>Captions include dialogue and relevant sound information for viewers who cannot hear the
+                            audio.</li>
+                    </ul>
+
+                    <p>Provide accurate captions for prerecorded video with meaningful audio whenever possible.</p>
+                </article>
+
+            </section>
+
+            <!-- PART 7: IFRAME -->
+
+            <section id="iframe">
+                <h2>Part 7: Iframe and Embedded Content</h2>
+
+                <article>
+                    <h3>27. Iframe Element</h3>
+                    <p>The iframe element embeds another HTML page or supported external content within the current
+                        page.</p>
+
+                    <pre><code>&lt;iframe
+    src="https://example.com"
+    title="Example website"
+    width="600"
+    height="400"&gt;
+&lt;/iframe&gt;</code></pre>
+
+                    <p>Always provide a meaningful title. Some websites prevent embedding through their security
+                        policies.</p>
+                </article>
+
+                <article>
+                    <h3>28. YouTube Video Embed</h3>
+                    <p>Use the official YouTube embed URL rather than the ordinary watch URL.</p>
+
+                    <pre><code>&lt;iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/VIDEO_ID"
+    title="YouTube video player"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen&gt;
+&lt;/iframe&gt;</code></pre>
+
+                    <p>Replace VIDEO_ID with the actual video identifier.</p>
+                </article>
+
+                <article>
+                    <h3>29. Iframe Sandbox and Lazy Loading</h3>
+                    <p>The sandbox attribute can restrict capabilities of embedded content. Add only permissions the
+                        content needs.</p>
+
+                    <pre><code>&lt;iframe
+    src="embedded-page.html"
+    title="Embedded demonstration"
+    width="600"
+    height="400"
+    loading="lazy"
+    sandbox&gt;
+&lt;/iframe&gt;</code></pre>
+
+                    <p>A restrictive sandbox may prevent scripts, forms, or other functions from working. Understand the
+                        required permissions before adding sandbox tokens.</p>
+                </article>
+
+            </section>
+
+            <!-- PART 8: ACCESSIBILITY -->
+
+            <section id="accessibility">
+                <h2>Part 8: Accessibility and Best Practices</h2>
+
+                <article>
+                    <h3>30. Media Accessibility</h3>
+                    <ul>
+                        <li>Provide meaningful alt text for informative images.</li>
+                        <li>Use empty alt for purely decorative images.</li>
+                        <li>Provide captions for prerecorded video with audio.</li>
+                        <li>Offer transcripts for audio-only content when appropriate.</li>
+                        <li>Use native playback controls unless there is a strong reason not to.</li>
+                        <li>Give iframes meaningful titles.</li>
+                        <li>Avoid unexpected autoplay with sound.</li>
+                        <li>Do not convey important information through images or sound alone.</li>
+                    </ul>
+                </article>
+
+                <article>
+                    <h3>31. Images and Media Best Practices</h3>
+                    <ul>
+                        <li>Use descriptive filenames such as chattogram-city.jpg.</li>
+                        <li>Optimize image and media file sizes.</li>
+                        <li>Include image width and height to help reduce layout shifts.</li>
+                        <li>Use lazy loading for suitable off-screen images and embeds.</li>
+                        <li>Use picture and srcset when alternative image resources are helpful.</li>
+                        <li>Provide fallback text or links for unsupported media.</li>
+                        <li>Use figure and figcaption for meaningful captions.</li>
+                        <li>Check file paths, media types, captions, and browser compatibility.</li>
+                        <li>Use CSS later for responsive visual styling.</li>
+                    </ul>
+                </article>
+
+            </section>
+
+            <!-- PART 9: PROJECTS -->
+
+            <section id="projects">
+                <h2>Part 9: Practical Projects</h2>
+
+                <article>
+                    <h3>Project 1: Personal Photo Gallery</h3>
+                    <p>Create a gallery page with at least six images. Give each informative image useful alternative
+                        text. Use figure and figcaption where appropriate.</p>
+                </article>
+
+                <article>
+                    <h3>Project 2: Responsive Image Showcase</h3>
+                    <p>Use picture, source, srcset, and sizes to provide alternative image resources. Include a fallback
+                        image and meaningful alt text.</p>
+                </article>
+
+                <article>
+                    <h3>Project 3: Audio Podcast Page</h3>
+                    <p>Create a podcast page with an audio player, episode title, description, and a transcript or text
+                        summary.</p>
+                </article>
+
+                <article>
+                    <h3>Project 4: Video Learning Page</h3>
+                    <p>Embed a local video with controls, poster, and captions. Add a YouTube iframe embed with a
+                        descriptive title and written summary.</p>
+                </article>
+
+                <article>
+                    <h3>Project 5: Complete Images and Media Showcase</h3>
+                    <p>Build one HTML page containing a photo gallery, linked image, figure caption, responsive image,
+                        audio, video, WebVTT track, and iframe. Add navigation links to each section.</p>
+                </article>
+
+            </section>
+
+            <!-- PART 10: ASSESSMENT -->
+
+            <section id="assessment">
+                <h2>Part 10: Assessment and Revision</h2>
+
+                <ol>
+                    <li>Why is the alt attribute important?</li>
+                    <li>When should an image use an empty alt attribute?</li>
+                    <li>What is the purpose of figure and figcaption?</li>
+                    <li>How does loading="lazy" affect image loading?</li>
+                    <li>What is the difference between picture and srcset?</li>
+                    <li>What roles do audio, video, and source play?</li>
+                    <li>What is the purpose of the poster attribute?</li>
+                    <li>How does track help make media accessible?</li>
+                    <li>Why should an iframe have a meaningful title?</li>
+                    <li>What does the sandbox attribute do?</li>
+                </ol>
+
+                <h3>Completion Checklist</h3>
+
+                <ul>
+                    <li>Understand image source paths.</li>
+                    <li>Write useful alternative text.</li>
+                    <li>Use image dimensions and captions.</li>
+                    <li>Understand picture, source, srcset, and sizes.</li>
+                    <li>Embed audio and video with controls.</li>
+                    <li>Use video poster images and WebVTT tracks.</li>
+                    <li>Embed external content with accessible iframe titles.</li>
+                    <li>Apply media accessibility best practices.</li>
+                    <li>Complete all practical projects.</li>
+                    <li>Validate the HTML code.</li>
+                </ul>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p><strong>HTML5 Complete Mastery — Module 06</strong></p>
+            <p>Learn the structure. Practice the code. Build accessible web content.</p>
+            <p><a href="#top">Back to Top</a></p>
+        </footer>
+
+    </body>
+
+</html>
