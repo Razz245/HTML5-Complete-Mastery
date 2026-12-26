@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete HTML Semantic Elements Learning Module">
+    <title>Module 07 - Semantic HTML</title>
+  </head>
+
+  <body>
+
+    <header>
+      <h1>Module 07: Semantic HTML</h1>
+      <p>Learn meaningful HTML structure from beginner to advanced.</p>
+
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#introduction">Introduction</a></li>
+          <li><a href="#elements">Semantic Elements</a></li>
+          <li><a href="#examples">Examples</a></li>
+          <li><a href="#project">Final Project</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- 01: Introduction -->
+      <section id="introduction">
+        <h2>01. What is Semantic HTML?</h2>
+
+        <p>
+          Semantic HTML means using HTML elements that clearly
+          describe the meaning and purpose of their content.
+        </p>
+
+        <p>
+          Example: header, nav, main, article, section,
+          aside and footer.
+        </p>
+      </section>
+
+      <!-- 02: Header -->
+      <section id="elements">
+        <h2>02. The Header Element</h2>
+
+        <p>
+          The header element represents introductory content
+          for a page or a section.
+        </p>
+
+        <header>
+          <h3>Website Header</h3>
+          <p>Welcome to our learning website.</p>
+        </header>
+      </section>
+
+      <!-- 03: Navigation -->
+      <section>
+        <h2>03. The Nav Element</h2>
+
+        <p>
+          The nav element represents a major navigation area.
+        </p>
+
+        <nav aria-label="Learning navigation">
+          <ul>
+            <li><a href="#article">Article</a></li>
+            <li><a href="#aside">Aside</a></li>
+            <li><a href="#footer">Footer</a></li>
+          </ul>
+        </nav>
+      </section>
+
+      <!-- 04: Main -->
+      <section>
+        <h2>04. The Main Element</h2>
+
+        <p>
+          The main element contains the dominant content
+          of the document.
+        </p>
+
+        <p>
+          A page should normally have one visible main element.
+        </p>
+      </section>
+
+      <!-- 05: Section -->
+      <section>
+        <h2>05. The Section Element</h2>
+
+        <p>
+          Section represents a thematic grouping of content,
+          usually with a heading.
+        </p>
+
+        <section>
+          <h3>HTML Learning</h3>
+          <p>Learn HTML step by step.</p>
+        </section>
+      </section>
+
+      <!-- 06: Article -->
+      <section id="article">
+        <h2>06. The Article Element</h2>
+
+        <p>
+          Article represents independent, self-contained content.
+          It can be distributed or reused independently.
+        </p>
+
+        <article>
+          <header>
+            <h3>Why Learn HTML?</h3>
+            <p>Published on December 27, 2026</p>
+          </header>
+
+          <p>
+            HTML is the foundation of web development.
+            It provides structure to web pages.
+          </p>
+
+          <footer>
+            <p>Article author: Learning Team</p>
+          </footer>
+        </article>
+      </section>
+
+      <!-- 07: Aside -->
+      <section id="aside">
+        <h2>07. The Aside Element</h2>
+
+        <p>
+          Aside represents content indirectly related
+          to the surrounding content.
+        </p>
+
+        <aside>
+          <h3>Learning Tip</h3>
+          <p>Practice HTML every day.</p>
+        </aside>
+      </section>
+
+      <!-- 08: Footer -->
+      <section id="footer">
+        <h2>08. The Footer Element</h2>
+
+        <p>
+          Footer contains information about its nearest
+          sectioning content or the whole page.
+        </p>
+
+        <footer>
+          <p>Copyright &copy; 2026 HTML Learning.</p>
+        </footer>
+      </section>
+
+      <!-- 09: Figure -->
+      <section>
+        <h2>09. The Figure Element</h2>
+
+        <p>
+          Figure represents self-contained content,
+          such as an image, illustration or code example.
+        </p>
+
+        <figure>
+          <img src="images/html-logo.png" alt="HTML logo" width="200" height="200">
+
+          <figcaption>
+            Figure 1: HTML Logo
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- 10: Time -->
+      <section>
+        <h2>10. The Time Element</h2>
+
+        <p>
+          The time element represents a date or time.
+        </p>
+
+        <p>
+          Published:
+          <time datetime="2026-12-27">
+            December 27, 2026
+          </time>
+        </p>
+
+        <p>
+          Meeting:
+          <time datetime="2026-12-27T10:30">
+            10:30 AM
+          </time>
+        </p>
+      </section>
+
+      <!-- 11: Address -->
+      <section>
+        <h2>11. The Address Element</h2>
+
+        <p>
+          Address represents contact information for
+          the nearest article or body ancestor.
+        </p>
+
+        <address>
+          Contact:
+          <a href="mailto:info@example.com">
+            info@example.com
+          </a>
+        </address>
+      </section>
+
+      <!-- 12: Details and Summary -->
+      <section>
+        <h2>12. Details and Summary</h2>
+
+        <p>
+          Details creates a disclosure widget.
+          Summary provides its visible heading.
+        </p>
+
+        <details>
+          <summary>What is HTML?</summary>
+
+          <p>
+            HTML stands for HyperText Markup Language.
+          </p>
+        </details>
+      </section>
+
+      <!-- 13: Mark -->
+      <section>
+        <h2>13. The Mark Element</h2>
+
+        <p>
+          Mark highlights text relevant to the user's
+          current context.
+        </p>
+
+        <p>
+          HTML is a <mark>markup language</mark>.
+        </p>
+      </section>
+
+      <!-- 14: Search -->
+      <section>
+        <h2>14. The Search Element</h2>
+
+        <p>
+          Search represents a section containing search
+          or filtering controls.
+        </p>
+
+        <search>
+          <form action="#" method="get">
+            <label for="site-search">Search:</label>
+
+            <input type="search" id="site-search" name="q" placeholder="Search here">
+
+            <button type="submit">Search</button>
+          </form>
+        </search>
+      </section>
+
+      <!-- 15: Data -->
+      <section>
+        <h2>15. The Data Element</h2>
+
+        <p>
+          Data associates content with a machine-readable value.
+        </p>
+
+        <ul>
+          <li>
+            <data value="101">Product One</data>
+          </li>
+          <li>
+            <data value="102">Product Two</data>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 16: Semantic vs Non-Semantic -->
+      <section>
+        <h2>16. Semantic vs Non-Semantic HTML</h2>
+
+        <h3>Non-Semantic Elements</h3>
+
+        <p>
+          Div and span do not describe the meaning
+          of their content by themselves.
+        </p>
+
+        <div>
+          <p>This content is inside a div.</p>
+        </div>
+
+        <span>This is a span element.</span>
+
+        <h3>Semantic Elements</h3>
+
+        <article>
+          <h4>News Article</h4>
+          <p>This content is inside an article.</p>
+        </article>
+      </section>
+
+      <!-- 17: Nested Semantic Elements -->
+      <section>
+        <h2>17. Nested Semantic Elements</h2>
+
+        <article>
+          <header>
+            <h3>Technology News</h3>
+            <p>Latest technology updates.</p>
+          </header>
+
+          <section>
+            <h4>Artificial Intelligence</h4>
+            <p>AI is changing modern technology.</p>
+          </section>
+
+          <footer>
+            <p>Category: Technology</p>
+          </footer>
+        </article>
+      </section>
+
+      <!-- 18: Practical Example -->
+      <section id="examples">
+        <h2>18. Complete Semantic Page Structure</h2>
+
+        <p>
+          A typical website can use the following structure:
+        </p>
+
+        <pre><code>
+&lt;header&gt;
+    &lt;nav&gt;...&lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+    &lt;section&gt;
+        &lt;article&gt;...&lt;/article&gt;
+    &lt;/section&gt;
+
+    &lt;aside&gt;...&lt;/aside&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;...&lt;/footer&gt;
+            </code></pre>
+      </section>
+
+      <!-- 19: Accessibility -->
+      <section>
+        <h2>19. Semantic HTML and Accessibility</h2>
+
+        <ul>
+          <li>Use meaningful headings.</li>
+          <li>Use nav for major navigation.</li>
+          <li>Use main for primary content.</li>
+          <li>Use button for actions.</li>
+          <li>Use a for navigation links.</li>
+          <li>Use descriptive image alt text.</li>
+          <li>Use labels for form controls.</li>
+          <li>Keep heading levels logically organized.</li>
+        </ul>
+      </section>
+
+      <!-- 20: Best Practices -->
+      <section>
+        <h2>20. Semantic HTML Best Practices</h2>
+
+        <ol>
+          <li>Choose elements based on meaning.</li>
+          <li>Do not use elements only for appearance.</li>
+          <li>Use one main element for the primary page content.</li>
+          <li>Use headings in a logical hierarchy.</li>
+          <li>Do not use section as a generic replacement for div.</li>
+          <li>Use article for independent content.</li>
+          <li>Use aside for complementary content.</li>
+          <li>Use footer for relevant closing information.</li>
+          <li>Write accessible and descriptive HTML.</li>
+        </ol>
+      </section>
+
+      <!-- 21: Final Project -->
+      <section id="project">
+        <h2>21. Final Project: Semantic News Website</h2>
+
+        <header>
+          <h3>Daily Technology News</h3>
+
+          <nav aria-label="News categories">
+            <ul>
+              <li><a href="#latest">Latest</a></li>
+              <li><a href="#technology">Technology</a></li>
+              <li><a href="#science">Science</a></li>
+            </ul>
+          </nav>
+        </header>
+
+        <main>
+          <section id="latest">
+            <h3>Latest News</h3>
+
+            <article>
+              <header>
+                <h4 id="technology">
+                  Technology Update
+                </h4>
+
+                <p>
+                  Published:
+                  <time datetime="2026-12-27">
+                    December 27, 2026
+                  </time>
+                </p>
+              </header>
+
+              <p>
+                Technology continues to transform
+                communication, education and business.
+              </p>
+
+              <footer>
+                <p>Category: Technology</p>
+              </footer>
+            </article>
+
+            <article>
+              <h4 id="science">Science Update</h4>
+
+              <p>
+                Scientific research helps us understand
+                the world and solve complex problems.
+              </p>
+            </article>
+          </section>
+
+          <aside>
+            <h3>Related News</h3>
+            <ul>
+              <li><a href="#technology">Technology</a></li>
+              <li><a href="#science">Science</a></li>
+            </ul>
+          </aside>
+        </main>
+
+        <footer>
+          <p>&copy; 2026 Daily Technology News.</p>
+
+          <address>
+            <a href="mailto:news@example.com">
+              news@example.com
+            </a>
+          </address>
+        </footer>
+      </section>
+
+      <!-- 22: Assessment -->
+      <section>
+        <h2>22. Module Assessment</h2>
+
+        <ol>
+          <li>What is Semantic HTML?</li>
+          <li>What is the difference between header and footer?</li>
+          <li>What is the purpose of main?</li>
+          <li>What is the difference between article and section?</li>
+          <li>When should you use aside?</li>
+          <li>What is the purpose of nav?</li>
+          <li>What are figure and figcaption?</li>
+          <li>What is the purpose of time?</li>
+          <li>What is the difference between div and section?</li>
+          <li>How does Semantic HTML improve accessibility?</li>
+        </ol>
+      </section>
+
+      <!-- 23: Checklist -->
+      <section>
+        <h2>23. Learning Checklist</h2>
+
+        <ul>
+          <li>Understand Semantic HTML.</li>
+          <li>Understand header, nav and main.</li>
+          <li>Understand section and article.</li>
+          <li>Understand aside and footer.</li>
+          <li>Understand figure and figcaption.</li>
+          <li>Understand time and address.</li>
+          <li>Understand details and summary.</li>
+          <li>Understand semantic accessibility.</li>
+          <li>Complete the Semantic News Website.</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>
+        HTML5 Complete Mastery |
+        Module 07: Semantic HTML
+      </p>
+
+      <p>Keep Learning. Keep Practicing.</p>
+    </footer>
+
+  </body>
+
+</html>
