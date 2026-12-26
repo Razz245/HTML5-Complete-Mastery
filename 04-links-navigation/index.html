@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="HTML5 Links and Navigation complete practice module">
+<title>Module 04 - HTML Links and Navigation</title>
+</head>
+<body>
+<header id="top">
+<h1>Module 04: HTML Links &amp; Navigation</h1>
+<p>HTML-only guide to hyperlinks, URL paths, link attributes, and semantic navigation.</p>
+<nav aria-label="Module contents">
+<h2>Contents</h2>
+<ul>
+<li><a href="#l1">01 HTML Links: a</a></li><li><a href="#l2">02 href</a></li>
+<li><a href="#l3">03 Absolute and Relative URLs</a></li><li><a href="#l4">04 External Links</a></li>
+<li><a href="#l5">05 Internal Page Links</a></li><li><a href="#l6">06 target</a></li>
+<li><a href="#l7">07 mailto</a></li><li><a href="#l8">08 tel</a></li>
+<li><a href="#l9">09 Anchor Navigation</a></li><li><a href="#l10">10 Links to Sections using id</a></li>
+<li><a href="#l11">11 Download Attribute</a></li><li><a href="#l12">12 Images as Links</a></li>
+<li><a href="#l13">13 Button-like Links</a></li><li><a href="#l14">14 Link Titles and Accessibility</a></li>
+<li><a href="#l15">15 rel Attribute</a></li><li><a href="#l16">16 URL Encoding</a></li>
+<li><a href="#l17">17 Broken Links</a></li><li><a href="#l18">18 Semantic nav</a></li>
+<li><a href="#l19">19 Multi-page Navigation</a></li><li><a href="#l20">20 Best Practices</a></li>
+<li><a href="#l21">21 Practical Project</a></li><li><a href="#l22">22 Assessment</a></li>
+</ul>
+</nav><hr>
+</header>
+<main>
+<section id="l1"><h2>Lesson 01: HTML Links - a</h2><p>The <code>&lt;a&gt;</code> anchor element creates a hyperlink to a page, file, URL, email, or location.</p><pre><code>&lt;a href="https://example.com"&gt;Visit Example&lt;/a&gt;</code></pre><p><a href="https://example.com">Visit Example Website</a></p></section><hr>
+<section id="l2"><h2>Lesson 02: href Attribute</h2><p><code>href</code> defines the link destination.</p><pre><code>&lt;a href="https://www.w3.org/"&gt;W3C&lt;/a&gt;</code></pre><p><a href="https://www.w3.org/">Visit W3C</a></p><p>An anchor without href is not a normal hyperlink.</p></section><hr>
+<section id="l3"><h2>Lesson 03: Absolute and Relative URLs</h2><p>An absolute URL contains a full address, such as:</p><pre><code>&lt;a href="https://developer.mozilla.org/"&gt;MDN&lt;/a&gt;</code></pre><p>A relative URL is resolved from the current document's location:</p><pre><code>&lt;a href="about.html"&gt;About&lt;/a&gt;
+&lt;a href="pages/contact.html"&gt;Contact&lt;/a&gt;
+&lt;a href="../index.html"&gt;Parent Folder Home&lt;/a&gt;</code></pre><p>Relative links work only when the files exist at the specified paths.</p></section><hr>
+<section id="l4"><h2>Lesson 04: External Links</h2><p>External links lead to another website or domain.</p><pre><code>&lt;a href="https://www.wikipedia.org/"&gt;Wikipedia&lt;/a&gt;</code></pre><p><a href="https://www.wikipedia.org/">Visit Wikipedia</a> | <a href="https://www.mozilla.org/">Visit Mozilla</a></p></section><hr>
+<section id="l5"><h2>Lesson 05: Internal Page Links</h2><p>Internal links connect pages in the same project.</p><pre><code>website/
+├── index.html
+├── about.html
+├── contact.html
+└── pages/
+    └── services.html</code></pre><pre><code>&lt;a href="about.html"&gt;About&lt;/a&gt;
+&lt;a href="contact.html"&gt;Contact&lt;/a&gt;
+&lt;a href="pages/services.html"&gt;Services&lt;/a&gt;</code></pre></section><hr>
+<section id="l6"><h2>Lesson 06: target Attribute</h2><ul><li><code>_self</code>: current browsing context (default)</li><li><code>_blank</code>: new tab or browsing context</li><li><code>_parent</code>: parent context</li><li><code>_top</code>: top-level context</li></ul><pre><code>&lt;a href="https://example.com" target="_self"&gt;Open here&lt;/a&gt;
+&lt;a href="https://example.com" target="_blank" rel="noopener"&gt;Open new tab&lt;/a&gt;</code></pre><p><a href="https://example.com" target="_self">Open here</a> | <a href="https://example.com" target="_blank" rel="noopener">Open new tab</a></p></section><hr>
+<section id="l7"><h2>Lesson 07: Email Links - mailto:</h2><p><code>mailto:</code> opens an email app or handler; it does not send mail automatically.</p><pre><code>&lt;a href="mailto:hello@example.com"&gt;Email Us&lt;/a&gt;
+&lt;a href="mailto:hello@example.com?subject=HTML%20Question&amp;body=Hello"&gt;Email with subject and body&lt;/a&gt;</code></pre><p><a href="mailto:hello@example.com">Email us</a> | <a href="mailto:hello@example.com?subject=HTML%20Question&amp;body=Hello">Email with subject</a></p></section><hr>
+<section id="l8"><h2>Lesson 08: Telephone Links - tel:</h2><p><code>tel:</code> makes a phone number actionable on supported devices.</p><pre><code>&lt;a href="tel:+8801234567890"&gt;Call Us&lt;/a&gt;</code></pre><p><a href="tel:+8801234567890">Call +880 1234 567890 (practice number)</a></p></section><hr>
+<section id="l9"><h2>Lesson 09: Anchor Navigation</h2><p>Use a fragment link to jump to an element in the same page.</p><pre><code>&lt;a href="#contact"&gt;Go to Contact&lt;/a&gt;
+&lt;section id="contact"&gt;...&lt;/section&gt;</code></pre><p><a href="#contact-section">Jump to contact section</a></p></section><hr>
+<section id="l10"><h2>Lesson 10: Link to a Specific Section using id</h2><p>An <code>id</code> uniquely identifies an element in the document; the link fragment must match it.</p><pre><code>&lt;a href="#html-basics"&gt;HTML Basics&lt;/a&gt;
+&lt;h2 id="html-basics"&gt;HTML Basics&lt;/h2&gt;</code></pre><p><a href="#html-basics">Go to HTML Basics</a></p></section><hr>
+<section id="l11"><h2>Lesson 11: Download Attribute</h2><p>The <code>download</code> attribute suggests that the linked resource should be downloaded. The file must exist, and browser/cross-origin rules may affect behavior.</p><pre><code>&lt;a href="files/notes.pdf" download&gt;Download Notes&lt;/a&gt;
+&lt;a href="files/notes.pdf" download="html-notes.pdf"&gt;Suggested filename&lt;/a&gt;</code></pre><p><a href="files/lesson-notes.pdf" download>Practice download link (create the file first)</a></p></section><hr>
+<section id="l12"><h2>Lesson 12: Images as Links</h2><p>Place an image inside an anchor to make it clickable. Provide useful alt text describing the link purpose.</p><pre><code>&lt;a href="https://example.com"&gt;
+  &lt;img src="images/logo.png" alt="Example website"&gt;
+&lt;/a&gt;</code></pre><a href="https://www.wikipedia.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png" alt="Wikipedia logo - visit Wikipedia" width="120"></a></section><hr>
+<section id="l13"><h2>Lesson 13: Button-like Links (HTML only)</h2><p>An anchor navigates; a button performs an action. Without CSS, an anchor keeps the browser's normal link appearance.</p><pre><code>&lt;a href="https://example.com"&gt;Visit Website&lt;/a&gt;
+&lt;button type="button"&gt;Perform Action&lt;/button&gt;</code></pre><p><a href="https://example.com">Visit Website</a></p><button type="button">Example button (no action)</button></section><hr>
+<section id="l14"><h2>Lesson 14: Link Titles and Accessibility</h2><p>Use descriptive link text. The <code>title</code> attribute may provide extra information, but should not be the only accessible label.</p><pre><code>&lt;a href="html-guide.html" title="Read the HTML guide"&gt;HTML Beginner Guide&lt;/a&gt;</code></pre><p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="Read HTML documentation on MDN">Read HTML documentation on MDN</a></p><ul><li>Make link text meaningful out of context.</li><li>Ensure links are keyboard accessible.</li><li>Do not rely only on title text.</li></ul></section><hr>
+<section id="l15"><h2>Lesson 15: rel Attribute</h2><p><code>rel</code> describes the relationship to the linked resource.</p><h3>noopener</h3><p>Helps prevent a new browsing context from accessing the opener via <code>window.opener</code>.</p><pre><code>&lt;a href="https://example.com" target="_blank" rel="noopener"&gt;Open safely&lt;/a&gt;</code></pre><h3>noreferrer</h3><p>Suppresses referrer information and also implies noopener in modern HTML.</p><pre><code>&lt;a href="https://example.com" target="_blank" rel="noreferrer"&gt;Open without referrer&lt;/a&gt;</code></pre><h3>nofollow</h3><p>A search-engine hint that the author does not endorse or want to pass normal ranking credit; search engines may treat it as a hint.</p><pre><code>&lt;a href="https://example.com" rel="nofollow"&gt;Unendorsed link&lt;/a&gt;</code></pre></section><hr>
+<section id="l16"><h2>Lesson 16: URL Encoding and Special Characters</h2><p>Some URL characters need percent-encoding. A space in a path or query value is often represented as <code>%20</code>. Ampersand separates query parameters; in HTML source use <code>&amp;amp;</code> when writing an ampersand in an attribute.</p><pre><code>&lt;a href="https://example.com/search?q=html%20links&amp;amp;page=2"&gt;Search&lt;/a&gt;</code></pre><p><a href="https://example.com/search?q=html%20links&amp;page=2">Example URL</a></p><p>Encode the relevant URL component, not blindly the whole URL.</p></section><hr>
+<section id="l17"><h2>Lesson 17: Broken Links and Common Mistakes</h2><ul><li>Misspelled URL or filename</li><li>Incorrect relative path</li><li>File does not exist</li><li>Duplicate IDs</li><li>Missing href</li><li>Unclear link text</li><li>Using <code>href="#"</code> as a fake destination</li></ul><h3>Incorrect</h3><pre><code>&lt;a href="abotu.html"&gt;About&lt;/a&gt;</code></pre><h3>Correct (if file is about.html)</h3><pre><code>&lt;a href="about.html"&gt;About&lt;/a&gt;</code></pre><p>Check paths, spelling, and filename case when testing on a server.</p></section><hr>
+<section id="l18"><h2>Lesson 18: Semantic Navigation - nav</h2><p><code>&lt;nav&gt;</code> identifies a major navigation section.</p><pre><code>&lt;nav aria-label="Main navigation"&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="about.html"&gt;About&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="contact.html"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;</code></pre><nav aria-label="Example navigation"><ul><li><a href="#html-basics">HTML Basics</a></li><li><a href="#contact-section">Contact</a></li><li><a href="#top">Back to Top</a></li></ul></nav><p>Not every link group needs nav; use it for important navigation blocks.</p></section><hr>
+<section id="l19"><h2>Lesson 19: Multi-page Website Navigation</h2><p>Repeat a consistent navigation menu across the pages of a simple website.</p><pre><code>my-website/
+├── index.html
+├── about.html
+├── services.html
+└── contact.html</code></pre><pre><code>&lt;nav aria-label="Main navigation"&gt;
+  &lt;a href="index.html"&gt;Home&lt;/a&gt;
+  &lt;a href="about.html"&gt;About&lt;/a&gt;
+  &lt;a href="services.html"&gt;Services&lt;/a&gt;
+  &lt;a href="contact.html"&gt;Contact&lt;/a&gt;
+&lt;/nav&gt;</code></pre><p>These links work when the named pages exist in the same folder.</p></section><hr>
+<section id="l20"><h2>Lesson 20: HTML Links Best Practices</h2><ul><li>Use anchors for navigation and buttons for actions.</li><li>Write descriptive link text.</li><li>Use absolute URLs for external destinations and relative URLs for local files.</li><li>Keep IDs unique and test fragment links.</li><li>Use target blank only when useful and appropriate rel values.</li><li>Provide useful alt text for linked images.</li><li>Keep navigation keyboard accessible and consistent.</li><li>Avoid nested interactive elements.</li><li>Test and repair broken links.</li></ul></section><hr>
+<section id="l21"><h2>Lesson 21: Practical Project - Links and Navigation Showcase</h2><h3>External links</h3><ul><li><a href="https://www.w3.org/" target="_blank" rel="noopener">W3C</a></li><li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a></li><li><a href="https://html.spec.whatwg.org/" target="_blank" rel="noopener">HTML Living Standard</a></li></ul><h3>Page navigation</h3><ul><li><a href="#html-basics">HTML Basics</a></li><li><a href="#contact-section">Contact</a></li><li><a href="#top">Top</a></li></ul><h3 id="html-basics">HTML Basics</h3><p>HTML structures web content using elements and attributes.</p><p><a href="#top">Back to top</a></p><h3 id="contact-section">Contact</h3><address>Email: <a href="mailto:student@example.com">student@example.com</a><br>Phone: <a href="tel:+8801234567890">+880 1234 567890</a></address><p><a href="#top">Back to top</a></p><h3>Local file links (create files to test)</h3><ul><li><a href="about.html">About page</a></li><li><a href="contact.html">Contact page</a></li><li><a href="files/lesson-notes.pdf" download>Download notes</a></li></ul></section><hr>
+<section id="l22"><h2>Lesson 22: Assessment and Revision</h2><h3>Questions</h3><ol><li>What does the a element do?</li><li>What is href?</li><li>Absolute URL vs relative URL?</li><li>How does target blank work?</li><li>How do you create mailto and tel links?</li><li>How do fragment links and id work?</li><li>What does download indicate?</li><li>How do you make an image a link?</li><li>Anchor vs button?</li><li>What is rel used for?</li><li>What is nav?</li><li>How can you prevent broken links?</li><li>Why should IDs be unique?</li></ol><h3>Practice Tasks</h3><ol><li>Create three external links.</li><li>Link to three local HTML pages.</li><li>Build a Home/About/Lessons/Contact nav menu.</li><li>Add top and bottom fragment links.</li><li>Create mailto with subject and tel links.</li><li>Make a linked image with useful alt text.</li><li>Create a download link to an existing file.</li><li>Use target blank with rel noopener.</li><li>Test all links and fix broken paths.</li></ol><h3>Completion Checklist</h3><ul><li>Understand a and href</li><li>Understand absolute and relative URLs</li><li>Create external, internal, email, telephone, fragment, and download links</li><li>Use target and rel appropriately</li><li>Build semantic navigation</li><li>Test and fix broken links</li><li>Complete the Links and Navigation Showcase</li></ul></section>
+</main>
+<hr>
+<footer><p><small>End of Module 04: HTML Links &amp; Navigation.</small></p><p><a href="#top">Back to Top</a></p></footer>
+</body>
+</html>
