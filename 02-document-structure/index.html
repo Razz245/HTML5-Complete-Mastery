@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Module 02: Document Structure and Head Elements
+         HTML-only learning guide. CSS and JavaScript are discussed as linking concepts,
+         but this document contains no CSS styling or executable JavaScript. -->
+
+    <!-- 1. DOCTYPE declaration -->
+    <!DOCTYPE html>
+    <meta charset="UTF-8">
+
+    <!-- 2. Viewport metadata -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 3. Search-result description -->
+    <meta name="description" content="A complete beginner-friendly HTML guide to document structure, head elements, metadata, resource linking, caching concepts, and validation.">
+
+    <!-- 4. Keywords: legacy metadata, generally ignored by major search engines -->
+    <meta name="keywords" content="HTML, HTML document structure, head elements, metadata, HTML5">
+
+    <!-- 5. Author metadata -->
+    <meta name="author" content="HTML Learning Journey">
+
+    <!-- 6. Page title shown in browser tabs and commonly used by search engines -->
+    <title>Module 02 — Document Structure and Head Elements</title>
+
+    <!-- 7. Favicon examples (uncomment and use a real file path when ready) -->
+    <!-- <link rel="icon" href="favicon.ico"> -->
+    <!-- <link rel="icon" type="image/png" href="images/favicon.png"> -->
+
+    <!-- 8. External CSS linking example (not active in this HTML-only module) -->
+    <!-- <link rel="stylesheet" href="css/style.css"> -->
+
+    <!-- 9. External JavaScript linking examples (not active in this HTML-only module) -->
+    <!-- <script src="js/app.js" defer></script> -->
+    <!-- <script src="js/analytics.js" async></script> -->
+
+    <!-- 10. The base element example:
+         If enabled, it changes the base URL for relative URLs in the document.
+         A document may contain at most one <base> element, and it belongs in <head>. -->
+    <!-- <base href="https://example.com/" target="_blank"> -->
+</head>
+           <!-- The body contains the visible page content and interactive elements. -->
+<body>
+             <!-- The header contains the main page heading and navigation links. -->
+    <header>
+        <h1>Module 02 — Document Structure and Head Elements</h1>
+        <p>A complete HTML-only study guide with explanations, examples, exercises, and a quiz.</p>
+
+                         <!-- Navigation links to sections within this module for easy access. -->
+
+        <nav aria-label="Module navigation">
+            <h2>Contents</h2>
+
+            <!-- Ordered list of sections with anchor links for easy navigation -->
+            <ol>
+                      <!-- Each list item links to a section ID for quick access -->
+                <li><a href="#boilerplate">HTML5 boilerplate</a></li>
+                <li><a href="#doctype">DOCTYPE declaration</a></li>
+                <li><a href="#html-element">The html element</a></li>
+                <li><a href="#head-element">The head element</a></li>
+                <li><a href="#body-element">The body element</a></li>
+                <li><a href="#language">Language attribute</a></li>
+                <li><a href="#title">Page title</a></li>
+                <li><a href="#charset">Meta charset</a></li>
+                <li><a href="#viewport">Viewport meta tag</a></li>
+                <li><a href="#description">Meta description</a></li>
+                <li><a href="#keywords">Meta keywords and limitations</a></li>
+                <li><a href="#favicon">Favicon integration</a></li>
+                <li><a href="#css-link">Linking external CSS</a></li>
+                <li><a href="#js-link">Linking JavaScript</a></li>
+                <li><a href="#async-defer">async and defer</a></li>
+                <li><a href="#base">The base element</a></li>
+                <li><a href="#caching">HTML caching concepts</a></li>
+                <li><a href="#validation">Document validation</a></li>
+                <li><a href="#practice">Practice tasks</a></li>
+                <li><a href="#quiz">Revision quiz</a></li>
+            </ol>
+        </nav>
+    </header>
+
+             <!-- The main element contains the primary content of the page, including sections for learning goals, examples, exercises, and a quiz. -->
+
+    <main>
+         <!-- Learning goals section outlines what learners should achieve by the end of this module. -->
+        <section id="learning-goals">
+            <h2>Learning Goals</h2>
+            <p>By the end of this module, you should be able to create a valid HTML document skeleton, add essential metadata, set the document language and title, and understand how browsers load linked resources.</p>
+            <ul>
+                <li>Recognize the main parts of an HTML document.</li>
+                <li>Write useful and standards-friendly metadata.</li>
+                <li>Connect external resources using HTML elements.</li>
+                <li>Explain the difference between async and defer at a beginner level.</li>
+                <li>Understand browser caching and validate HTML documents.</li>
+            </ul>
+        </section>
+
+        <section id="boilerplate">
+            <h2>1. HTML5 Boilerplate</h2>
+            <p>A boilerplate is a standard starting structure for a new HTML page. It provides the essential document elements so the browser can interpret the page correctly.</p>
+            <h3>Basic HTML5 boilerplate</h3>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My First Web Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello, HTML!&lt;/h1&gt;
+    &lt;p&gt;This is my first web page.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            <p><strong>Remember:</strong> The doctype comes first, then the root html element, which contains head and body.</p>
+        </section>
+
+        <section id="doctype">
+            <h2>2. DOCTYPE Declaration</h2>
+            <p><code>&lt;!DOCTYPE html&gt;</code> tells the browser that the document should be interpreted using modern HTML standards mode.</p>
+            <pre><code>&lt;!DOCTYPE html&gt;</code></pre>
+            <ul>
+                <li>It is a declaration, not a normal HTML element.</li>
+                <li>It does not have a closing tag.</li>
+                <li>Place it at the beginning of the document, before the html element.</li>
+                <li>It helps browsers avoid quirks mode, an older compatibility rendering mode.</li>
+            </ul>
+            <p><strong>Common mistake:</strong> Leaving out the doctype or placing it after page content.</p>
+        </section>
+
+        <section id="html-element">
+            <h2>3. The <code>&lt;html&gt;</code> Element</h2>
+            <p>The html element is the root element of an HTML document. It contains the head and body sections.</p>
+            <pre><code>&lt;html lang="en"&gt;
+    &lt;head&gt;
+        ...
+    &lt;/head&gt;
+    &lt;body&gt;
+        ...
+    &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            <p>The <code>lang</code> attribute identifies the primary language of the document. It is explained in the next section.</p>
+        </section>
+
+        <section id="head-element">
+            <h2>4. The <code>&lt;head&gt;</code> Element</h2>
+            <p>The head contains document information and resource references. Most of its contents are not displayed as page content.</p>
+            <p>Common head elements include:</p>
+            <ul>
+                <li><code>&lt;title&gt;</code> — the document title.</li>
+                <li><code>&lt;meta&gt;</code> — metadata such as character encoding and description.</li>
+                <li><code>&lt;link&gt;</code> — references to external resources such as a stylesheet or favicon.</li>
+                <li><code>&lt;script&gt;</code> — JavaScript code or a linked script file.</li>
+                <li><code>&lt;base&gt;</code> — the base URL or default target for relative links.</li>
+            </ul>
+            <p><strong>Note:</strong> The head is not a place for visible headings, paragraphs, or page content. Put visible content in the body.</p>
+        </section>
+
+        <section id="body-element">
+            <h2>5. The <code>&lt;body&gt;</code> Element</h2>
+            <p>The body contains the page's visible and interactive content, such as headings, paragraphs, images, links, lists, forms, and semantic layout elements.</p>
+            <pre><code>&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;My Website&lt;/h1&gt;
+    &lt;/header&gt;
+    &lt;main&gt;
+        &lt;p&gt;Main page content goes here.&lt;/p&gt;
+    &lt;/main&gt;
+    &lt;footer&gt;
+        &lt;p&gt;Copyright information&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;</code></pre>
+            <p>Use meaningful semantic elements where appropriate. The body should normally contain one main page content area represented by <code>&lt;main&gt;</code>.</p>
+        </section>
+
+        <section id="language">
+            <h2>6. Language Attribute</h2>
+            <p>The <code>lang</code> attribute communicates the document's primary language to browsers, screen readers, translation tools, and other software.</p>
+            <pre><code>&lt;html lang="en"&gt;</code></pre>
+            <p>Examples:</p>
+            <pre><code>&lt;html lang="bn"&gt;   &lt;!-- Bengali --&gt;
+&lt;html lang="en"&gt;   &lt;!-- English --&gt;
+&lt;html lang="en-US"&gt; &lt;!-- English, United States --&gt;
+&lt;html lang="en-GB"&gt; &lt;!-- English, United Kingdom --&gt;</code></pre>
+            <p>For a Bengali-language page, use <code>lang="bn"</code>. For a page mainly written in English, use <code>lang="en"</code>. Language tags follow standard language-tag conventions.</p>
+            <p><strong>Common mistake:</strong> Using a language code that does not match the actual page language.</p>
+        </section>
+
+        <section id="title">
+            <h2>7. Page Title Using <code>&lt;title&gt;</code></h2>
+            <p>The title element provides the document's title. It commonly appears in the browser tab, bookmarks, browser history, and search-result title links.</p>
+            <pre><code>&lt;head&gt;
+    &lt;title&gt;HTML Document Structure — Learning Notes&lt;/title&gt;
+&lt;/head&gt;</code></pre>
+            <p>Good title practices:</p>
+            <ul>
+                <li>Write a unique, descriptive title for each page.</li>
+                <li>Keep it clear and relevant to the page content.</li>
+                <li>Avoid vague titles such as “Page 1” or “Untitled”.</li>
+                <li>Do not confuse the title element with the visible <code>&lt;h1&gt;</code> heading.</li>
+            </ul>
+        </section>
+
+        <section id="charset">
+            <h2>8. Meta Charset</h2>
+            <p>The character encoding tells the browser how to interpret the bytes that represent text. UTF-8 supports a wide range of languages and characters.</p>
+            <pre><code>&lt;meta charset="UTF-8"&gt;</code></pre>
+            <p>Place this near the beginning of the head so the browser can detect the encoding early.</p>
+            <p>Without a correct encoding, text may appear as garbled characters, especially when a page contains Bengali or other non-English text.</p>
+        </section>
+
+        <section id="viewport">
+            <h2>9. Viewport Meta Tag</h2>
+            <p>The viewport metadata helps a page use the device's layout viewport appropriately, especially on mobile browsers.</p>
+            <pre><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code></pre>
+            <dl>
+                <dt><code>width=device-width</code></dt>
+                <dd>Sets the layout viewport width to the device's width.</dd>
+                <dt><code>initial-scale=1.0</code></dt>
+                <dd>Sets the initial zoom scale to 1.</dd>
+            </dl>
+            <p>This meta tag alone does not make a website responsive. Responsive layout also requires suitable page design and CSS, which will be studied later.</p>
+            <p><strong>Accessibility tip:</strong> Avoid disabling user zoom with restrictive viewport settings.</p>
+        </section>
+
+        <section id="description">
+            <h2>10. Meta Description</h2>
+            <p>The meta description provides a short summary of the page. Search engines may use it as the snippet shown below a result title, but they can choose another excerpt instead.</p>
+            <pre><code>&lt;meta name="description" content="Learn HTML document structure, metadata, and resource linking with examples."&gt;</code></pre>
+            <p>Good description practices:</p>
+            <ul>
+                <li>Describe the actual page content.</li>
+                <li>Write naturally and clearly.</li>
+                <li>Make each page's description relevant and distinct.</li>
+                <li>Avoid keyword stuffing and misleading claims.</li>
+            </ul>
+            <p>The description is metadata; it does not appear as a normal paragraph on the webpage.</p>
+        </section>
+
+        <section id="keywords">
+            <h2>11. Meta Keywords and Their Limitations</h2>
+            <p>The meta keywords tag was historically used to list words related to a page.</p>
+            <pre><code>&lt;meta name="keywords" content="HTML, metadata, document structure"&gt;</code></pre>
+            <p><strong>Important limitation:</strong> Major modern search engines, including Google, do not use the meta keywords tag for web ranking. It is not a substitute for useful content, descriptive titles, accessible markup, or a good page structure.</p>
+            <p>Learn what it is for historical understanding, but do not spend time stuffing it with keywords or expect SEO benefits from it.</p>
+        </section>
+
+        <section id="favicon">
+            <h2>12. Favicon Integration</h2>
+            <p>A favicon is a small icon associated with a website. Browsers may display it in tabs, bookmarks, and other browser interfaces.</p>
+            <pre><code>&lt;link rel="icon" href="favicon.ico"&gt;</code></pre>
+            <p>PNG example:</p>
+            <pre><code>&lt;link rel="icon" type="image/png" href="images/favicon.png"&gt;</code></pre>
+            <p>Example project structure:</p>
+            <pre><code>my-website/
+├── index.html
+└── images/
+    └── favicon.png</code></pre>
+            <p>The href path must point to a real icon file. A favicon is not required for a basic HTML page, but it is common in finished websites.</p>
+        </section>
+
+        <section id="css-link">
+            <h2>13. Linking External CSS Files</h2>
+            <p>The link element can connect an HTML document to an external stylesheet. This separates page structure (HTML) from presentation (CSS).</p>
+            <pre><code>&lt;link rel="stylesheet" href="css/style.css"&gt;</code></pre>
+            <p>Example project structure:</p>
+            <pre><code>my-website/
+├── index.html
+└── css/
+    └── style.css</code></pre>
+            <ul>
+                <li><code>rel="stylesheet"</code> identifies the linked resource as a stylesheet.</li>
+                <li><code>href</code> gives the file's URL or relative path.</li>
+                <li>The path is resolved relative to the document URL unless a base element changes URL resolution.</li>
+            </ul>
+            <p>This module demonstrates the HTML link syntax only. CSS rules belong in the external CSS file and will be covered in the CSS module.</p>
+        </section>
+
+        <section id="js-link">
+            <h2>14. Linking JavaScript Files</h2>
+            <p>The script element can load and run an external JavaScript file.</p>
+            <pre><code>&lt;script src="js/app.js"&gt;&lt;/script&gt;</code></pre>
+            <p>Example project structure:</p>
+            <pre><code>my-website/
+├── index.html
+└── js/
+    └── app.js</code></pre>
+            <p>External JavaScript can add behavior and interactivity. The file path must be correct. A script element is not a void element: it has a closing tag.</p>
+            <p>For many ordinary external scripts, adding <code>defer</code> is a useful default when the script should run after HTML parsing.</p>
+        </section>
+
+        <section id="async-defer">
+            <h2>15. Script Attributes: <code>async</code> and <code>defer</code></h2>
+            <p>These attributes affect how external classic scripts are fetched and executed when used with a script element that has a src attribute.</p>
+            <h3>defer</h3>
+            <pre><code>&lt;script src="js/app.js" defer&gt;&lt;/script&gt;</code></pre>
+            <ul>
+                <li>The script downloads while HTML parsing continues.</li>
+                <li>It executes after HTML parsing has finished.</li>
+                <li>Deferred classic scripts preserve their order relative to other deferred classic scripts.</li>
+                <li>They execute before the DOMContentLoaded event.</li>
+            </ul>
+            <h3>async</h3>
+            <pre><code>&lt;script src="js/analytics.js" async&gt;&lt;/script&gt;</code></pre>
+            <ul>
+                <li>The script downloads while HTML parsing continues.</li>
+                <li>It executes as soon as it is ready, which may interrupt HTML parsing.</li>
+                <li>Async scripts do not guarantee execution order relative to one another.</li>
+                <li>Often suitable for independent scripts that do not rely on other scripts or document parsing order.</li>
+            </ul>
+            <h3>Quick comparison</h3>
+            <table>
+                <caption>External classic script loading behavior</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Behavior</th>
+                        <th scope="col">defer</th>
+                        <th scope="col">async</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Downloads while HTML parses</th>
+                        <td>Yes</td>
+                        <td>Yes</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Waits for HTML parsing to finish before execution</th>
+                        <td>Yes</td>
+                        <td>No</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Preserves order among same-type scripts</th>
+                        <td>Yes</td>
+                        <td>No</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Typical use</th>
+                        <td>Scripts needing parsed document or ordered execution</td>
+                        <td>Independent scripts such as some analytics</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p><strong>Note:</strong> This comparison describes external classic scripts. Module scripts have different default loading behavior and will be covered when learning JavaScript modules.</p>
+        </section>
+
+        <section id="base">
+            <h2>16. The <code>&lt;base&gt;</code> Element</h2>
+            <p>The base element specifies a base URL for resolving relative URLs in a document, and/or a default browsing context for links and forms.</p>
+            <pre><code>&lt;head&gt;
+    &lt;base href="https://example.com/"&gt;
+&lt;/head&gt;</code></pre>
+            <p>With this base URL, a relative link such as:</p>
+            <pre><code>&lt;a href="articles/page.html"&gt;Read article&lt;/a&gt;</code></pre>
+            <p>resolves against the specified base URL.</p>
+            <ul>
+                <li>Place base in the head.</li>
+                <li>A document must not have more than one base element.</li>
+                <li>It can affect many relative URLs throughout the page, so use it carefully.</li>
+                <li>It is usually unnecessary for simple beginner projects.</li>
+            </ul>
+        </section>
+
+        <section id="caching">
+            <h2>17. HTML Caching Concepts</h2>
+            <p>Browser caching allows a browser to store copies of resources such as HTML, CSS, images, and JavaScript so that later visits may load faster and use less network traffic.</p>
+            <h3>Why caching matters</h3>
+            <ul>
+                <li>Can improve loading performance on repeat visits.</li>
+                <li>Can reduce requests and bandwidth use.</li>
+                <li>Can help a website feel faster when resources are reused.</li>
+            </ul>
+            <h3>How caching is controlled</h3>
+            <p>Modern HTTP caching is primarily controlled through HTTP response headers, such as:</p>
+            <pre><code>Cache-Control: max-age=3600
+ETag: "resource-version"
+Last-Modified: Wed, 25 Dec 2026 12:00:00 GMT</code></pre>
+            <p>These are examples of HTTP headers, not HTML tags. A server can use them to tell browsers and intermediary caches how long a resource may be stored or how to check whether it has changed.</p>
+            <h3>HTML meta cache tags: historical context</h3>
+            <pre><code>&lt;meta http-equiv="Cache-Control" content="no-cache"&gt;
+&lt;meta http-equiv="Pragma" content="no-cache"&gt;
+&lt;meta http-equiv="Expires" content="0"&gt;</code></pre>
+            <p>These meta tags are not a reliable replacement for HTTP caching headers. For real cache control, configure the server or hosting platform to send appropriate HTTP headers.</p>
+            <p><strong>Common confusion:</strong> Clearing the browser cache is a troubleshooting action; it is not the same as correctly configuring caching for a website.</p>
+        </section>
+
+        <section id="validation">
+            <h2>18. Document Validation</h2>
+            <p>HTML validation checks markup against HTML standards and helps find syntax errors, invalid nesting, missing required attributes, and other potential problems.</p>
+            <h3>W3C Nu HTML Checker</h3>
+            <p>Use the official validator:</p>
+            <p><a href="https://validator.w3.org/nu/">https://validator.w3.org/nu/</a></p>
+            <p>You can validate by URL, upload an HTML file, or paste source code depending on the validator's available options.</p>
+            <h3>What to check</h3>
+            <ul>
+                <li>Use the correct doctype.</li>
+                <li>Keep elements properly nested.</li>
+                <li>Close non-void elements correctly.</li>
+                <li>Use valid attribute names and values.</li>
+                <li>Give images meaningful alt text when appropriate.</li>
+                <li>Use headings and semantic elements logically.</li>
+                <li>Fix validation errors and review warnings rather than ignoring them automatically.</li>
+            </ul>
+            <p><strong>Important:</strong> Passing validation does not guarantee accessibility, security, usability, or good SEO. Validation is one part of quality checking.</p>
+        </section>
+
+        <section id="complete-example">
+            <h2>Complete HTML5 Document Example</h2>
+            <p>Review this compact document structure and identify the role of every element in the head and body.</p>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;meta name="description" content="A sample HTML5 document."&gt;
+    &lt;title&gt;Sample HTML5 Page&lt;/title&gt;
+    &lt;link rel="icon" href="favicon.ico"&gt;
+    &lt;link rel="stylesheet" href="css/style.css"&gt;
+    &lt;script src="js/app.js" defer&gt;&lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Sample HTML5 Page&lt;/h1&gt;
+    &lt;/header&gt;
+    &lt;main&gt;
+        &lt;p&gt;This is a valid starting structure for a webpage.&lt;/p&gt;
+    &lt;/main&gt;
+    &lt;footer&gt;
+        &lt;p&gt;Learning HTML step by step.&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        </section>
+
+        <section id="practice">
+            <h2>Practical Exercises</h2>
+            <ol>
+                <li>Create a new file named <code>module-02-document-structure.html</code>.</li>
+                <li>Write a complete HTML5 boilerplate from memory.</li>
+                <li>Set the language to Bengali using the correct lang attribute.</li>
+                <li>Add UTF-8 charset, viewport, author, and description metadata.</li>
+                <li>Write a meaningful page title and a visible h1 heading.</li>
+                <li>Add a favicon link, then create a small icon file and test the path.</li>
+                <li>Add commented examples for linking an external stylesheet and JavaScript file.</li>
+                <li>Explain in your own words when async and defer differ.</li>
+                <li>Experiment with a base URL in a separate test file and inspect how relative links resolve.</li>
+                <li>Validate the finished file with the Nu HTML Checker and correct all errors.</li>
+            </ol>
+        </section>
+
+        <section id="quiz">
+            <h2>Revision Quiz</h2>
+            <ol>
+                <li>What is the purpose of <code>&lt;!DOCTYPE html&gt;</code>?</li>
+                <li>Which element is the root of an HTML document?</li>
+                <li>What belongs inside the head element?</li>
+                <li>Where does visible page content normally go?</li>
+                <li>Why should you set the lang attribute?</li>
+                <li>What is the difference between the title element and an h1 element?</li>
+                <li>What does <code>&lt;meta charset="UTF-8"&gt;</code> do?</li>
+                <li>Does the viewport meta tag alone make a website responsive?</li>
+                <li>Do major modern search engines use meta keywords for ranking?</li>
+                <li>Which element is used to link a favicon?</li>
+                <li>What does <code>rel="stylesheet"</code> mean in a link element?</li>
+                <li>What is the purpose of the src attribute in a script element?</li>
+                <li>How does defer differ from async for external classic scripts?</li>
+                <li>What can the base element change about relative URLs?</li>
+                <li>Why are HTTP headers preferred for cache control?</li>
+                <li>Does valid HTML automatically mean a page is accessible and secure?</li>
+            </ol>
+            <details>
+                <summary>Show short answer key</summary>
+                <ol>
+                    <li>It requests standards-mode HTML parsing.</li>
+                    <li>The html element.</li>
+                    <li>Metadata, title, resource links, and other document setup information.</li>
+                    <li>Inside the body element.</li>
+                    <li>It helps assistive technology and software identify the page language.</li>
+                    <li>Title is document metadata; h1 is a visible page heading.</li>
+                    <li>It declares the document's character encoding.</li>
+                    <li>No. Responsive design also needs appropriate layout and CSS.</li>
+                    <li>No, not for Google web ranking.</li>
+                    <li>The link element with rel="icon".</li>
+                    <li>It identifies the linked resource as a stylesheet.</li>
+                    <li>It points to the external script file.</li>
+                    <li>Defer waits until parsing finishes and preserves order; async executes as soon as ready without guaranteed order.</li>
+                    <li>It establishes the base URL used to resolve relative URLs.</li>
+                    <li>HTTP headers are the reliable standard mechanism for browser and intermediary cache directives.</li>
+                    <li>No. Accessibility, security, usability, and other checks are also needed.</li>
+                </ol>
+            </details>
+        </section>
+
+        <section id="completion-checklist">
+            <h2>Module 02 Completion Checklist</h2>
+            <ul>
+                <li>HTML5 boilerplate</li>
+                <li>DOCTYPE declaration</li>
+                <li>The html element</li>
+                <li>The head element</li>
+                <li>The body element</li>
+                <li>Language attribute</li>
+                <li>Page title using title</li>
+                <li>Meta charset</li>
+                <li>Viewport meta tag</li>
+                <li>Meta description</li>
+                <li>Meta keywords and their limitations</li>
+                <li>Favicon integration</li>
+                <li>Linking external CSS files</li>
+                <li>Linking JavaScript files</li>
+                <li>Script attributes: async and defer</li>
+                <li>The base element</li>
+                <li>HTML caching concepts</li>
+                <li>Document validation</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>HTML5 Complete Mastery — Module 02</p>
+        <p>Learn the structure first. Practice, validate, and revise before moving forward.</p>
+    </footer>
+</body>
+</html>
