@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A complete HTML-only learning module on web accessibility, semantic HTML, accessible forms, keyboard navigation, screen readers, ARIA, and WCAG fundamentals.">
+    <meta name="author" content="Rashin Rabindro">
+    <title>Module 09 — HTML Accessibility A–Z Complete Mastery</title>
+</head>
+<body>
+    <header id="top">
+        <h1>Module 09 — HTML Accessibility A–Z Complete Mastery</h1>
+        <p>A complete HTML-only guide to building more accessible and inclusive websites.</p>
+        <p><strong>Learning scope:</strong> HTML only. CSS and JavaScript are intentionally excluded.</p>
+        <nav aria-label="Main table of contents">
+            <h2>Module Navigation</h2>
+            <ul>
+                <li><a href="#chapter-1">Chapter 01: Accessibility Fundamentals</a></li>
+                <li><a href="#chapter-2">Chapter 02: Semantic HTML</a></li>
+                <li><a href="#chapter-3">Chapter 03: Accessible Text and Images</a></li>
+                <li><a href="#chapter-4">Chapter 04: Accessible Forms</a></li>
+                <li><a href="#chapter-5">Chapter 05: Keyboard and Navigation</a></li>
+                <li><a href="#chapter-6">Chapter 06: Advanced Accessibility and ARIA</a></li>
+                <li><a href="#chapter-7">Chapter 07: Tables, Media and Testing</a></li>
+                <li><a href="#projects">Practice Projects</a></li>
+                <li><a href="#assessment">Final Assessment</a></li>
+                <li><a href="#checklist">Accessibility Checklist</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="module-overview">
+            <h2>Module Overview</h2>
+            <p>Web accessibility means designing and developing websites so people with different abilities can perceive, understand, navigate, and interact with them.</p>
+            <h3>Learning Outcomes</h3>
+            <ul>
+                <li>Understand web accessibility and inclusive design.</li>
+                <li>Use semantic HTML to communicate document structure.</li>
+                <li>Write meaningful alternative text for images.</li>
+                <li>Create accessible links, buttons, forms, and tables.</li>
+                <li>Understand keyboard navigation and screen reader basics.</li>
+                <li>Use ARIA carefully when native HTML is insufficient.</li>
+                <li>Recognize WCAG principles and test an HTML page for common accessibility issues.</li>
+            </ul>
+            <p><strong>Important:</strong> Accessibility is not achieved by adding ARIA attributes alone. Correct native HTML, clear content, keyboard support, and testing are essential.</p>
+        </section>
+
+        <!-- CHAPTER 01 -->
+        <section id="chapter-1">
+            <h2>Chapter 01 — Accessibility Fundamentals</h2>
+
+            <article id="lesson-1">
+                <h3>Lesson 01: What Is Web Accessibility?</h3>
+                <p>Web accessibility (often abbreviated as a11y) is the practice of making websites and web applications usable by people with disabilities.</p>
+                <p>Accessibility can support people with visual, auditory, motor, cognitive, speech, and other disabilities. It also benefits people using small screens, slow connections, temporary injuries, or different input devices.</p>
+                <ul>
+                    <li>Perceivable: Users can access the information through available senses or alternatives.</li>
+                    <li>Operable: Users can navigate and interact with controls.</li>
+                    <li>Understandable: Content and behavior are clear and predictable.</li>
+                    <li>Robust: Content works with a range of browsers and assistive technologies.</li>
+                </ul>
+            </article>
+
+            <article id="lesson-2">
+                <h3>Lesson 02: Why Accessibility Matters</h3>
+                <p>Accessibility helps remove barriers, improves usability, and makes information available to a wider audience.</p>
+                <h4>Examples of barriers</h4>
+                <ul>
+                    <li>An image has no text alternative for a person using a screen reader.</li>
+                    <li>A menu can only be operated with a mouse.</li>
+                    <li>A form field has no programmatically associated label.</li>
+                    <li>Text instructions rely only on color, such as “click the red button.”</li>
+                    <li>A video contains important speech but no captions.</li>
+                </ul>
+            </article>
+
+            <article id="lesson-3">
+                <h3>Lesson 03: WCAG Overview</h3>
+                <p>WCAG stands for Web Content Accessibility Guidelines. It is a widely used international standard for web accessibility.</p>
+                <p>WCAG organizes accessibility guidance around four principles: Perceivable, Operable, Understandable, and Robust (POUR).</p>
+                <ul>
+                    <li><strong>Level A:</strong> Basic conformance requirements.</li>
+                    <li><strong>Level AA:</strong> Commonly targeted conformance level for many policies and projects.</li>
+                    <li><strong>Level AAA:</strong> More demanding criteria; it is not generally possible or required to achieve AAA for every page and all content.</li>
+                </ul>
+                <p>Conformance depends on the applicable WCAG version, success criteria, and scope. A page cannot be declared fully compliant merely because it passes an automated scan.</p>
+            </article>
+
+            <article id="lesson-4">
+                <h3>Lesson 04: Inclusive Web Design</h3>
+                <p>Inclusive design considers different user needs throughout planning, content creation, development, and testing.</p>
+                <h4>Inclusive practices</h4>
+                <ul>
+                    <li>Use clear language and logical content structure.</li>
+                    <li>Provide text alternatives for meaningful non-text content.</li>
+                    <li>Make functionality available by keyboard.</li>
+                    <li>Give controls clear names and instructions.</li>
+                    <li>Do not communicate information through color alone.</li>
+                    <li>Allow users to understand and correct form errors.</li>
+                </ul>
+            </article>
+
+            <article id="lesson-5">
+                <h3>Lesson 05: Accessibility vs Usability</h3>
+                <p>Usability describes how effectively, efficiently, and satisfactorily users accomplish tasks. Accessibility focuses on ensuring that people with disabilities can perceive, operate, understand, and use the experience.</p>
+                <p>They overlap, but a website can appear easy to use for a mouse user while remaining inaccessible to a keyboard or screen reader user.</p>
+                <p><strong>Example:</strong> A visually clear form may still be inaccessible if its inputs have no labels or its errors are not communicated to assistive technology.</p>
+            </article>
+        </section>
+
+        <!-- CHAPTER 02 -->
+        <section id="chapter-2">
+            <h2>Chapter 02 — Semantic HTML</h2>
+
+            <article id="lesson-6">
+                <h3>Lesson 06: Semantic HTML for Accessibility</h3>
+                <p>Semantic HTML uses elements that communicate the meaning and purpose of content, not merely its appearance.</p>
+                <pre><code>&lt;header&gt;
+    &lt;h1&gt;Website Title&lt;/h1&gt;
+&lt;/header&gt;
+
+&lt;nav aria-label="Main navigation"&gt;
+    &lt;a href="#about"&gt;About&lt;/a&gt;
+&lt;/nav&gt;
+
+&lt;main&gt;
+    &lt;article&gt;
+        &lt;h2&gt;Article Title&lt;/h2&gt;
+        &lt;p&gt;Article content...&lt;/p&gt;
+    &lt;/article&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    &lt;p&gt;Copyright information&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+                <p>Semantic elements can expose useful structure to browsers and assistive technologies. Use them according to their meaning.</p>
+            </article>
+
+            <article id="lesson-7">
+                <h3>Lesson 07: Proper Heading Hierarchy</h3>
+                <p>Headings from <code>h1</code> to <code>h6</code> describe the hierarchy of the page content.</p>
+                <pre><code>&lt;h1&gt;HTML Accessibility&lt;/h1&gt;
+&lt;section&gt;
+    &lt;h2&gt;Accessible Forms&lt;/h2&gt;
+    &lt;section&gt;
+        &lt;h3&gt;Labels and Instructions&lt;/h3&gt;
+        &lt;p&gt;Form guidance...&lt;/p&gt;
+    &lt;/section&gt;
+&lt;/section&gt;</code></pre>
+                <p>Choose heading levels based on document structure, not visual size. Avoid skipping levels when doing so would misrepresent the hierarchy. Multiple <code>h1</code> elements are permitted by HTML, but a clear, logical heading structure is the key accessibility goal.</p>
+            </article>
+
+            <article id="lesson-8">
+                <h3>Lesson 08: Landmark Elements</h3>
+                <p>Landmarks help assistive technology users identify major regions and move between them.</p>
+                <ul>
+                    <li><code>header</code>: introductory content or a page/section header.</li>
+                    <li><code>nav</code>: a major navigation section.</li>
+                    <li><code>main</code>: the dominant content of the document.</li>
+                    <li><code>footer</code>: footer information for a page or section.</li>
+                    <li><code>aside</code>: content related indirectly to the surrounding content.</li>
+                    <li><code>section</code>: a thematic grouping, usually with a heading.</li>
+                    <li><code>article</code>: self-contained content that can stand independently.</li>
+                </ul>
+            </article>
+
+            <article id="lesson-9">
+                <h3>Lesson 09: main, nav, header, and footer</h3>
+                <p>Use structural elements to communicate purpose. A page typically has one visible main content area.</p>
+                <pre><code>&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Learning Portal&lt;/h1&gt;
+    &lt;/header&gt;
+
+    &lt;nav aria-label="Primary"&gt;
+        &lt;a href="/"&gt;Home&lt;/a&gt;
+        &lt;a href="/courses"&gt;Courses&lt;/a&gt;
+    &lt;/nav&gt;
+
+    &lt;main&gt;
+        &lt;h2&gt;Available Courses&lt;/h2&gt;
+        &lt;p&gt;Course list...&lt;/p&gt;
+    &lt;/main&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;Contact and legal information&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;</code></pre>
+                <p>If a page contains multiple navigation landmarks, give them distinct accessible names, such as “Primary” and “Footer”.</p>
+            </article>
+
+            <article id="lesson-10">
+                <h3>Lesson 10: Screen Reader Friendly Structure</h3>
+                <p>Screen readers convert digital content into speech or braille. Users may navigate by headings, landmarks, links, form controls, and other semantic structures.</p>
+                <h4>Helpful HTML structure</h4>
+                <ul>
+                    <li>Use meaningful headings in a logical order.</li>
+                    <li>Use lists for genuinely grouped list items.</li>
+                    <li>Use links for navigation and buttons for actions.</li>
+                    <li>Give form controls accessible names.</li>
+                    <li>Use table headers and captions for data tables.</li>
+                </ul>
+                <p>Do not use HTML structure only to create a visual effect. Screen reader output varies by browser, assistive technology, and user settings.</p>
+            </article>
+        </section>
+
+        <!-- CHAPTER 03 -->
+        <section id="chapter-3">
+            <h2>Chapter 03 — Accessible Text and Images</h2>
+
+            <article id="lesson-11">
+                <h3>Lesson 11: Image alt Attribute</h3>
+                <p>The <code>alt</code> attribute provides a text alternative for an image when its information or function cannot be accessed visually.</p>
+                <pre><code>&lt;img src="team-meeting.jpg"
+     alt="Four colleagues discussing a project around a table"&gt;</code></pre>
+                <p>Write concise alternatives that communicate the image's purpose in context. Avoid unnecessary phrases such as “image of” when the context already identifies it as an image.</p>
+            </article>
+
+            <article id="lesson-12">
+                <h3>Lesson 12: Decorative Images</h3>
+                <p>Images that add no information and have no function should generally use an empty alt value so assistive technology can ignore them.</p>
+                <pre><code>&lt;img src="decorative-divider.png" alt=""&gt;</code></pre>
+                <p>Do not omit the <code>alt</code> attribute for an ordinary decorative image. An empty value communicates that the image is intentionally decorative.</p>
+            </article>
+
+            <article id="lesson-13">
+                <h3>Lesson 13: Informative vs Functional Images</h3>
+                <p>An informative image conveys content. A functional image performs an action or identifies a control. The alternative text should express the relevant information or function.</p>
+                <pre><code>&lt;!-- Informative image --&gt;
+&lt;img src="sales-chart.png"
+     alt="Sales increased steadily from January to June"&gt;
+
+&lt;!-- Image used as a link --&gt;
+&lt;a href="/home"&gt;
+    &lt;img src="home-icon.png" alt="Home"&gt;
+&lt;/a&gt;</code></pre>
+                <p>For complex charts, provide a concise alt and a nearby detailed explanation or data table. For a linked image, describe the link's destination or function rather than its appearance alone.</p>
+            </article>
+
+            <article id="lesson-14">
+                <h3>Lesson 14: Accessible Links</h3>
+                <p>Links should have a meaningful accessible name and a valid destination. Use anchor elements for navigation.</p>
+                <pre><code>&lt;a href="/accessibility-guide"&gt;
+    Read the accessibility guide
+&lt;/a&gt;</code></pre>
+                <p>Avoid using an anchor without an <code>href</code> as a fake button. Do not use a link for an action that should be performed by a button.</p>
+            </article>
+
+            <article id="lesson-15">
+                <h3>Lesson 15: Meaningful Link Text</h3>
+                <p>Link text should make sense when read by itself or as part of a list of links.</p>
+                <pre><code>&lt;!-- Weak link text --&gt;
+&lt;a href="/report"&gt;Click here&lt;/a&gt;
+
+&lt;!-- Better link text --&gt;
+&lt;a href="/report"&gt;Download the annual accessibility report&lt;/a&gt;</code></pre>
+                <p>When several links point to different destinations, avoid giving all of them the same vague text such as “Read more”. If repeated link text is necessary, provide enough surrounding context or an accessible name to distinguish the links.</p>
+            </article>
+        </section>
+
+        <!-- CHAPTER 04 -->
+        <section id="chapter-4">
+            <h2>Chapter 04 — Accessible Forms</h2>
+
+            <article id="lesson-16">
+                <h3>Lesson 16: label and Form Accessibility</h3>
+                <p>Every form control should have a programmatically associated label or another suitable accessible name.</p>
+                <pre><code>&lt;label for="email"&gt;Email address&lt;/label&gt;
+&lt;input type="email" id="email" name="email"&gt;</code></pre>
+                <p>The <code>for</code> attribute must match the control's unique <code>id</code>. Wrapping a control in a label is another native HTML option.</p>
+                <pre><code>&lt;label&gt;
+    Your name
+    &lt;input type="text" name="name"&gt;
+&lt;/label&gt;</code></pre>
+                <p>Placeholder text is not a replacement for a persistent label.</p>
+            </article>
+
+            <article id="lesson-17">
+                <h3>Lesson 17: fieldset and legend</h3>
+                <p>Use <code>fieldset</code> to group related controls and <code>legend</code> to provide the group's caption.</p>
+                <pre><code>&lt;fieldset&gt;
+    &lt;legend&gt;Preferred contact method&lt;/legend&gt;
+
+    &lt;label&gt;
+        &lt;input type="radio" name="contact" value="email"&gt;
+        Email
+    &lt;/label&gt;
+
+    &lt;label&gt;
+        &lt;input type="radio" name="contact" value="phone"&gt;
+        Phone
+    &lt;/label&gt;
+&lt;/fieldset&gt;</code></pre>
+            </article>
+
+            <article id="lesson-18">
+                <h3>Lesson 18: Required Fields</h3>
+                <p>Use the <code>required</code> attribute when a field must be completed before submission. Clearly identify required fields in visible instructions too.</p>
+                <pre><code>&lt;label for="username"&gt;Username (required)&lt;/label&gt;
+&lt;input id="username" name="username" required&gt;</code></pre>
+                <p>Native validation can help, but users still need clear instructions and understandable error handling. Do not rely on a symbol alone without explaining its meaning.</p>
+            </article>
+
+            <article id="lesson-19">
+                <h3>Lesson 19: Error Messages and Instructions</h3>
+                <p>Provide clear instructions before users make errors where possible. Error messages should identify the field and explain how to correct the problem.</p>
+                <pre><code>&lt;label for="postal-code"&gt;Postal code&lt;/label&gt;
+&lt;input id="postal-code" name="postal-code"
+       aria-describedby="postal-help"&gt;
+&lt;p id="postal-help"&gt;
+    Enter the postal code for your delivery address.
+&lt;/p&gt;</code></pre>
+                <p>This example associates help text with the input. A real application must also identify errors, connect error messages to fields, and manage focus or announcements appropriately when validation results appear.</p>
+            </article>
+
+            <article id="lesson-20">
+                <h3>Lesson 20: Accessible Input Types</h3>
+                <p>Choose input types that match the data being requested. Appropriate types can provide browser validation and useful input modes.</p>
+                <pre><code>&lt;label for="email-address"&gt;Email&lt;/label&gt;
+&lt;input type="email" id="email-address" name="email"&gt;
+
+&lt;label for="phone-number"&gt;Phone number&lt;/label&gt;
+&lt;input type="tel" id="phone-number" name="phone"&gt;
+
+&lt;label for="birth-date"&gt;Date of birth&lt;/label&gt;
+&lt;input type="date" id="birth-date" name="birth-date"&gt;</code></pre>
+                <p>Native control appearance and accessibility vary across browsers and operating systems. Test controls in the target environment.</p>
+            </article>
+        </section>
+
+        <!-- CHAPTER 05 -->
+        <section id="chapter-5">
+            <h2>Chapter 05 — Keyboard and Navigation</h2>
+
+            <article id="lesson-21">
+                <h3>Lesson 21: Keyboard Accessibility Fundamentals</h3>
+                <p>Many users navigate with a keyboard, switch device, voice control, or other input method instead of a mouse.</p>
+                <p>Native links, buttons, inputs, and select controls generally provide keyboard behavior automatically. Prefer native controls over custom elements that require recreated keyboard behavior.</p>
+                <p>All interactive functionality should be operable by keyboard, and users must not become trapped in a component.</p>
+            </article>
+
+            <article id="lesson-22">
+                <h3>Lesson 22: Tab Navigation</h3>
+                <p>The Tab key commonly moves focus forward through interactive elements; Shift+Tab moves backward. Enter activates links and buttons in common browser behavior, while Space activates buttons and can toggle checkboxes.</p>
+                <pre><code>&lt;a href="/about"&gt;About&lt;/a&gt;
+&lt;button type="button"&gt;Open details&lt;/button&gt;
+&lt;input type="checkbox" id="terms"&gt;
+&lt;label for="terms"&gt;Accept terms&lt;/label&gt;</code></pre>
+                <p>Test the actual page with a keyboard. Do not assume that a visual control is keyboard operable simply because it looks interactive.</p>
+            </article>
+
+            <article id="lesson-23">
+                <h3>Lesson 23: Focus Order</h3>
+                <p>Keyboard focus should move in a logical order that follows the page's structure and reading sequence.</p>
+                <p>Avoid positive <code>tabindex</code> values such as <code>tabindex="1"</code> because they create a custom tab order that is difficult to maintain.</p>
+                <pre><code>&lt;!-- Normally follows natural document order --&gt;
+&lt;a href="/first"&gt;First link&lt;/a&gt;
+&lt;a href="/second"&gt;Second link&lt;/a&gt;
+&lt;button type="button"&gt;Next action&lt;/button&gt;</code></pre>
+                <p><code>tabindex="0"</code> can make a non-native element focusable, but it does not automatically give that element the keyboard interaction or semantics of a native control.</p>
+            </article>
+
+            <article id="lesson-24">
+                <h3>Lesson 24: Skip Navigation Links</h3>
+                <p>A skip link lets keyboard users bypass repeated navigation and jump to the main content.</p>
+                <pre><code>&lt;body&gt;
+    &lt;a href="#main-content"&gt;Skip to main content&lt;/a&gt;
+
+    &lt;header&gt;
+        &lt;h1&gt;Website Name&lt;/h1&gt;
+    &lt;/header&gt;
+
+    &lt;nav aria-label="Primary navigation"&gt;
+        &lt;a href="/home"&gt;Home&lt;/a&gt;
+        &lt;a href="/news"&gt;News&lt;/a&gt;
+    &lt;/nav&gt;
+
+    &lt;main id="main-content"&gt;
+        &lt;h2&gt;Main content&lt;/h2&gt;
+    &lt;/main&gt;
+&lt;/body&gt;</code></pre>
+                <p>Without CSS, the link is visible. In styled sites it is often visually hidden until focused, but it must become visible when keyboard users focus it.</p>
+            </article>
+
+            <article id="lesson-25">
+                <h3>Lesson 25: Accessible Buttons</h3>
+                <p>Use <code>button</code> for actions and give it a clear accessible name.</p>
+                <pre><code>&lt;button type="button"&gt;Show account details&lt;/button&gt;
+
+&lt;form action="/search" method="get"&gt;
+    &lt;label for="query"&gt;Search&lt;/label&gt;
+    &lt;input id="query" name="q"&gt;
+    &lt;button type="submit"&gt;Search&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+                <p>Inside a form, a button may submit by default. Specify <code>type="button"</code> for actions that should not submit the form and <code>type="submit"</code> for the submit control.</p>
+                <p>Do not use clickable <code>div</code> or <code>span</code> elements in place of native buttons.</p>
+            </article>
+        </section>
+
+        <!-- CHAPTER 06 -->
+        <section id="chapter-6">
+            <h2>Chapter 06 — Advanced Accessibility and ARIA</h2>
+
+            <article id="lesson-26">
+                <h3>Lesson 26: ARIA Fundamentals</h3>
+                <p>ARIA stands for Accessible Rich Internet Applications. It adds accessibility semantics to elements when native HTML does not provide the required role, name, state, or relationship.</p>
+                <p>ARIA does not add visual styling, keyboard behavior, validation, or functionality by itself.</p>
+                <p><strong>First rule of ARIA:</strong> Prefer native HTML elements and attributes whenever they provide the required semantics and behavior.</p>
+            </article>
+
+            <article id="lesson-27">
+                <h3>Lesson 27: aria-label and aria-labelledby</h3>
+                <p><code>aria-label</code> supplies an accessible name. <code>aria-labelledby</code> uses the text of one or more referenced elements as the accessible name.</p>
+                <pre><code>&lt;nav aria-label="Footer navigation"&gt;
+    &lt;a href="/privacy"&gt;Privacy&lt;/a&gt;
+&lt;/nav&gt;
+
+&lt;section aria-labelledby="profile-heading"&gt;
+    &lt;h2 id="profile-heading"&gt;User Profile&lt;/h2&gt;
+    &lt;p&gt;Profile information...&lt;/p&gt;
+&lt;/section&gt;</code></pre>
+                <p>Use these attributes only when they improve or clarify a control's or region's accessible name. An ARIA label can override visible text in some cases, so keep it consistent with the visible label.</p>
+            </article>
+
+            <article id="lesson-28">
+                <h3>Lesson 28: aria-describedby and aria-hidden</h3>
+                <p><code>aria-describedby</code> references supplementary text that describes a control or element.</p>
+                <pre><code>&lt;label for="password"&gt;Password&lt;/label&gt;
+&lt;input type="password" id="password"
+       aria-describedby="password-rules"&gt;
+&lt;p id="password-rules"&gt;
+    Use at least 12 characters.
+&lt;/p&gt;</code></pre>
+                <p><code>aria-hidden="true"</code> removes an element and its descendants from the accessibility tree, but does not visually hide it or make it unfocusable.</p>
+                <pre><code>&lt;span aria-hidden="true"&gt;Decorative symbol&lt;/span&gt;</code></pre>
+                <p>Never apply <code>aria-hidden="true"</code> to a focusable element or an ancestor of focusable content that users still need to operate.</p>
+            </article>
+
+            <article id="lesson-29">
+                <h3>Lesson 29: Accessible Tables and Media</h3>
+                <p>Use tables for tabular data, not for page layout. Provide a caption and identify header cells.</p>
+                <pre><code>&lt;table&gt;
+    &lt;caption&gt;Course results&lt;/caption&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th scope="col"&gt;Student&lt;/th&gt;
+            &lt;th scope="col"&gt;Score&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;th scope="row"&gt;Amina&lt;/th&gt;
+            &lt;td&gt;92&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+                <p>For prerecorded video with meaningful audio, provide synchronized captions. For audio-only content, provide a text alternative or transcript. Use native media controls when suitable.</p>
+                <pre><code>&lt;video controls width="640"&gt;
+    &lt;source src="lesson.mp4" type="video/mp4"&gt;
+    &lt;track src="lesson-captions.vtt"
+           kind="captions"
+           srclang="en"
+           label="English captions"
+           default&gt;
+    Your browser does not support the video element.
+&lt;/video&gt;
+
+&lt;audio controls&gt;
+    &lt;source src="lesson-audio.mp3" type="audio/mpeg"&gt;
+    Your browser does not support the audio element.
+&lt;/audio&gt;
+
+&lt;p&gt;&lt;a href="lesson-transcript.html"&gt;Read the audio transcript&lt;/a&gt;&lt;/p&gt;</code></pre>
+                <p>Captions should accurately represent relevant speech and meaningful sounds. A transcript is useful, but it does not replace synchronized captions for video when captions are required.</p>
+            </article>
+
+            <article id="lesson-30">
+                <h3>Lesson 30: Accessibility Audit and Final Project</h3>
+                <p>Accessibility evaluation combines automated tools, manual inspection, assistive technology testing, and feedback from users with disabilities.</p>
+                <h4>Manual audit steps</h4>
+                <ol>
+                    <li>Navigate the whole page using only the keyboard.</li>
+                    <li>Check that focus order is logical and focus is not trapped.</li>
+                    <li>Inspect heading levels and landmark structure.</li>
+                    <li>Check every informative and functional image for suitable alt text.</li>
+                    <li>Check that links and buttons have clear accessible names.</li>
+                    <li>Check every form control for a label, instructions, and useful error handling.</li>
+                    <li>Check data tables for captions and correct headers.</li>
+                    <li>Check media for captions, transcripts, or other appropriate alternatives.</li>
+                    <li>Test with a screen reader and accessibility inspection tools.</li>
+                    <li>Record issues, fix them, and test again.</li>
+                </ol>
+                <p>Automated tools can identify some issues but cannot prove complete accessibility or WCAG conformance.</p>
+            </article>
+        </section>
+
+        <!-- PRACTICE PROJECTS -->
+        <section id="projects">
+            <h2>Practice Projects</h2>
+
+            <article id="project-1">
+                <h3>Project 01: Accessible Profile Page</h3>
+                <p>Create a profile page using semantic landmarks, a logical heading hierarchy, a meaningful profile image alternative, and descriptive links.</p>
+                <h4>Requirements</h4>
+                <ul>
+                    <li>Use <code>header</code>, <code>nav</code>, <code>main</code>, and <code>footer</code>.</li>
+                    <li>Provide one clear page title and logical section headings.</li>
+                    <li>Write context-appropriate alt text for the profile image.</li>
+                    <li>Use descriptive text for links.</li>
+                    <li>Add a skip link to the main content.</li>
+                </ul>
+            </article>
+
+            <article id="project-2">
+                <h3>Project 02: Accessible Registration Form</h3>
+                <p>Create a registration form with accessible labels, instructions, field grouping, and native validation.</p>
+                <form action="#" method="get">
+                    <fieldset>
+                        <legend>Account information</legend>
+
+                        <p>
+                            <label for="project-name">Full name (required)</label>
+                            <input type="text" id="project-name" name="name" autocomplete="name" required>
+                        </p>
+
+                        <p>
+                            <label for="project-email">Email address (required)</label>
+                            <input type="email" id="project-email" name="email" autocomplete="email" required>
+                        </p>
+
+                        <p>
+                            <label for="project-password">Password (required)</label>
+                            <input type="password" id="project-password" name="password"
+                                   autocomplete="new-password" minlength="12"
+                                   aria-describedby="project-password-help" required>
+                            <span id="project-password-help">Use at least 12 characters.</span>
+                        </p>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Preferred contact method</legend>
+                        <p>
+                            <label>
+                                <input type="radio" name="contact-method" value="email" checked>
+                                Email
+                            </label>
+                        </p>
+                        <p>
+                            <label>
+                                <input type="radio" name="contact-method" value="phone">
+                                Phone
+                            </label>
+                        </p>
+                    </fieldset>
+
+                    <p>
+                        <label>
+                            <input type="checkbox" name="terms" required>
+                            I agree to the terms (required)
+                        </label>
+                    </p>
+
+                    <button type="submit">Create account</button>
+                    <button type="reset">Reset form</button>
+                </form>
+                <p><strong>Note:</strong> This is a learning demonstration. It does not create an account or securely process registration data. A real application needs a secure backend and appropriate privacy and security controls.</p>
+            </article>
+
+            <article id="project-3">
+                <h3>Project 03: Accessible News Article</h3>
+                <p>Create a news article page with a descriptive title, publication details, semantic sections, a meaningful image alternative, and a related-links area.</p>
+                <pre><code>&lt;article&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Community Library Opens New Learning Center&lt;/h1&gt;
+        &lt;p&gt;
+            Published
+            &lt;time datetime="2026-12-28"&gt;December 28, 2026&lt;/time&gt;
+        &lt;/p&gt;
+    &lt;/header&gt;
+
+    &lt;figure&gt;
+        &lt;img src="library.jpg"
+             alt="Readers studying at tables inside the new library"&gt;
+        &lt;figcaption&gt;The new community learning center.&lt;/figcaption&gt;
+    &lt;/figure&gt;
+
+    &lt;p&gt;Article introduction...&lt;/p&gt;
+
+    &lt;section&gt;
+        &lt;h2&gt;Community Impact&lt;/h2&gt;
+        &lt;p&gt;Article details...&lt;/p&gt;
+    &lt;/section&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;Written by the newsroom.&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/article&gt;</code></pre>
+            </article>
+        </section>
+
+        <!-- FINAL ASSESSMENT -->
+        <section id="assessment">
+            <h2>Final Assessment</h2>
+            <p>Answer these questions after completing the lessons.</p>
+            <ol>
+                <li>What does web accessibility mean?</li>
+                <li>What are the four WCAG principles?</li>
+                <li>Why is semantic HTML useful to assistive technology?</li>
+                <li>What is the purpose of the <code>alt</code> attribute?</li>
+                <li>When should an image use <code>alt=""</code>?</li>
+                <li>Why is placeholder text not a replacement for a label?</li>
+                <li>What are <code>fieldset</code> and <code>legend</code> used for?</li>
+                <li>What is a skip link?</li>
+                <li>Why should positive <code>tabindex</code> values generally be avoided?</li>
+                <li>What is ARIA, and why should native HTML be preferred?</li>
+                <li>What does <code>aria-describedby</code> do?</li>
+                <li>Why can automated accessibility tools not prove complete conformance?</li>
+            </ol>
+            <h3>Practical Assessment</h3>
+            <p>Build a small accessible website with a header, labeled navigation, main content, an article, an accessible form, a data table, meaningful image alternatives, and a footer. Test the entire site using only a keyboard and then inspect it with a screen reader.</p>
+        </section>
+
+        <!-- CHECKLIST -->
+        <section id="checklist">
+            <h2>Accessibility Checklist</h2>
+            <ul>
+                <li>Document language is declared using the <code>lang</code> attribute.</li>
+                <li>Page title is meaningful and unique to the page.</li>
+                <li>Content has a logical heading hierarchy.</li>
+                <li>Landmark elements are used appropriately.</li>
+                <li>A skip link is provided when repeated navigation would create a barrier.</li>
+                <li>Images have appropriate alt text, including empty alt for decorative images.</li>
+                <li>Links clearly describe their destinations or purposes.</li>
+                <li>Buttons clearly describe their actions.</li>
+                <li>Form controls have programmatically associated labels.</li>
+                <li>Instructions and required-field information are clear.</li>
+                <li>Related form controls are grouped appropriately.</li>
+                <li>Keyboard navigation works in a logical order.</li>
+                <li>Focus is not trapped and interactive controls are keyboard operable.</li>
+                <li>Tables include captions and properly identified headers when needed.</li>
+                <li>Video captions and audio alternatives are provided where appropriate.</li>
+                <li>ARIA is used only when necessary and does not conflict with native semantics.</li>
+                <li>Accessibility is checked with automated tools and manual testing.</li>
+                <li>Issues are tested again after fixes.</li>
+            </ul>
+        </section>
+
+        <section id="glossary">
+            <h2>Accessibility Glossary</h2>
+            <dl>
+                <dt>Accessibility (a11y)</dt>
+                <dd>Making digital content and functionality available to people with a wide range of abilities.</dd>
+
+                <dt>Assistive Technology</dt>
+                <dd>Technology that helps people interact with digital content, such as screen readers, screen magnifiers, and alternative input devices.</dd>
+
+                <dt>Screen Reader</dt>
+                <dd>Software that presents interface information as speech or braille.</dd>
+
+                <dt>Semantic HTML</dt>
+                <dd>HTML elements that communicate the meaning and structure of content.</dd>
+
+                <dt>WCAG</dt>
+                <dd>Web Content Accessibility Guidelines, a standard containing accessibility recommendations and conformance criteria.</dd>
+
+                <dt>ARIA</dt>
+                <dd>Accessible Rich Internet Applications, a set of attributes for exposing accessibility semantics for interfaces.</dd>
+
+                <dt>Accessible Name</dt>
+                <dd>The name exposed to assistive technology to identify a control or other interface element.</dd>
+
+                <dt>Keyboard Focus</dt>
+                <dd>The interface element currently targeted by keyboard interaction.</dd>
+            </dl>
+        </section>
+    </main>
+
+    <footer>
+        <h2>Module 09 Completed</h2>
+        <p>HTML Accessibility A–Z Complete Mastery</p>
+        <p>Learn semantic HTML, build inclusive interfaces, and test accessibility continuously.</p>
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+</body>
+</html>
