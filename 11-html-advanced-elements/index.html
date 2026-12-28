@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <!-- ==========================================
+         MODULE 11: HTML ADVANCED ELEMENTS
+         HTML5 COMPLETE MASTERY
+    =========================================== -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML Advanced Elements - Complete Mastery</title>
+
+    <meta name="description"
+      content="Learn advanced HTML elements including details, summary, dialog, template, progress, meter, iframe, object, embed, and more.">
+
+    <meta name="author" content="HTML5 Complete Mastery">
+
+  </head>
+
+  <body>
+
+    <!-- ==========================================
+         WEBSITE HEADER
+    =========================================== -->
+
+    <header>
+
+      <h1>HTML Advanced Elements</h1>
+
+      <p>
+        Complete Guide to Advanced HTML5 Elements
+      </p>
+
+      <nav aria-label="Main Navigation">
+
+        <ul>
+          <li><a href="#details-summary">Details and Summary</a></li>
+          <li><a href="#dialog-element">Dialog</a></li>
+          <li><a href="#progress-meter">Progress and Meter</a></li>
+          <li><a href="#iframe-element">Iframe</a></li>
+          <li><a href="#object-embed">Object and Embed</a></li>
+          <li><a href="#data-time">Data and Time</a></li>
+          <li><a href="#template-element">Template</a></li>
+          <li><a href="#advanced-forms">Advanced Forms</a></li>
+          <li><a href="#interactive-elements">Interactive Elements</a></li>
+        </ul>
+
+      </nav>
+
+    </header>
+
+
+    <!-- ==========================================
+         MAIN CONTENT
+    =========================================== -->
+
+    <main>
+
+      <!-- ======================================
+             LESSON 01: DETAILS ELEMENT
+        ======================================= -->
+
+      <section id="details-summary">
+
+        <h2>Lesson 01: HTML Details Element</h2>
+
+        <p>
+          The details element creates a disclosure
+          widget that users can open and close.
+        </p>
+
+        <details>
+
+          <summary>What is HTML?</summary>
+
+          <p>
+            HTML stands for HyperText Markup Language.
+            It is used to structure web content.
+          </p>
+
+        </details>
+
+        <details>
+
+          <summary>What is CSS?</summary>
+
+          <p>
+            CSS stands for Cascading Style Sheets.
+            It controls the presentation of web pages.
+          </p>
+
+        </details>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 02: SUMMARY ELEMENT
+        ======================================= -->
+
+      <section id="summary-element">
+
+        <h2>Lesson 02: HTML Summary Element</h2>
+
+        <p>
+          The summary element defines the visible
+          heading of a details disclosure widget.
+        </p>
+
+        <details>
+
+          <summary>Read More About HTML</summary>
+
+          <p>
+            HTML provides elements for headings,
+            paragraphs, links, images, forms,
+            tables, and multimedia.
+          </p>
+
+        </details>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 03: DIALOG ELEMENT
+        ======================================= -->
+
+      <section id="dialog-element">
+
+        <h2>Lesson 03: HTML Dialog Element</h2>
+
+        <p>
+          The dialog element represents a dialog box
+          or interactive window.
+        </p>
+
+        <button type="button" onclick="document.getElementById('myDialog').showModal()">
+          Open Dialog
+        </button>
+
+        <dialog id="myDialog">
+
+          <h3>Welcome!</h3>
+
+          <p>
+            This is an HTML dialog box.
+          </p>
+
+          <form method="dialog">
+
+            <button type="submit">
+              Close Dialog
+            </button>
+
+          </form>
+
+        </dialog>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 04: PROGRESS ELEMENT
+        ======================================= -->
+
+      <section id="progress-meter">
+
+        <h2>Lesson 04: HTML Progress Element</h2>
+
+        <p>
+          The progress element displays the completion
+          progress of a task.
+        </p>
+
+        <label for="course-progress">
+          HTML Course Progress:
+        </label>
+
+        <progress id="course-progress" value="70" max="100">
+          70%
+        </progress>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 05: METER ELEMENT
+        ======================================= -->
+
+      <section id="meter-element">
+
+        <h2>Lesson 05: HTML Meter Element</h2>
+
+        <p>
+          The meter element represents a scalar
+          measurement within a known range.
+        </p>
+
+        <label for="disk-usage">
+          Disk Usage:
+        </label>
+
+        <meter id="disk-usage" min="0" max="100" low="30" high="80" optimum="20" value="65">
+          65%
+        </meter>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 06: IFRAME ELEMENT
+        ======================================= -->
+
+      <section id="iframe-element">
+
+        <h2>Lesson 06: HTML Iframe Element</h2>
+
+        <p>
+          The iframe element embeds another web page
+          within the current page.
+        </p>
+
+        <iframe src="https://example.com" title="Example Website" width="600" height="300" loading="lazy">
+        </iframe>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 07: OBJECT ELEMENT
+        ======================================= -->
+
+      <section id="object-embed">
+
+        <h2>Lesson 07: HTML Object Element</h2>
+
+        <p>
+          The object element embeds an external resource
+          such as a PDF document.
+        </p>
+
+        <object data="sample.pdf" type="application/pdf" width="600" height="400">
+
+          <p>
+            Your browser cannot display this PDF.
+            <a href="sample.pdf">Download PDF</a>.
+          </p>
+
+        </object>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 08: EMBED ELEMENT
+        ======================================= -->
+
+      <section id="embed-element">
+
+        <h2>Lesson 08: HTML Embed Element</h2>
+
+        <p>
+          The embed element embeds external content
+          into an HTML document.
+        </p>
+
+        <embed src="sample.pdf" type="application/pdf" width="600" height="400">
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 09: DATA ELEMENT
+        ======================================= -->
+
+      <section id="data-time">
+
+        <h2>Lesson 09: HTML Data Element</h2>
+
+        <p>
+          The data element connects visible content
+          with a machine-readable value.
+        </p>
+
+        <ul>
+
+          <li>
+            <data value="101">Laptop</data>
+          </li>
+
+          <li>
+            <data value="102">Desktop Computer</data>
+          </li>
+
+          <li>
+            <data value="103">Keyboard</data>
+          </li>
+
+        </ul>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 10: TIME ELEMENT
+        ======================================= -->
+
+      <section id="time-element">
+
+        <h2>Lesson 10: HTML Time Element</h2>
+
+        <p>
+          The time element represents a specific
+          date, time, or duration.
+        </p>
+
+        <p>
+          Course Published:
+          <time datetime="2026-12-28">
+            December 28, 2026
+          </time>
+        </p>
+
+        <p>
+          Class Time:
+          <time datetime="18:30">
+            6:30 PM
+          </time>
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 11: TEMPLATE ELEMENT
+        ======================================= -->
+
+      <section id="template-element">
+
+        <h2>Lesson 11: HTML Template Element</h2>
+
+        <p>
+          The template element stores HTML content
+          that is not rendered immediately.
+        </p>
+
+        <template id="product-template">
+
+          <article>
+
+            <h3>Product Name</h3>
+
+            <p>Product Description</p>
+
+          </article>
+
+        </template>
+
+        <p>
+          Template content remains inactive until
+          it is used by JavaScript.
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 12: WBR ELEMENT
+        ======================================= -->
+
+      <section id="wbr-element">
+
+        <h2>Lesson 12: HTML WBR Element</h2>
+
+        <p>
+          The wbr element suggests a possible
+          line-break opportunity.
+        </p>
+
+        <p>
+          ThisIsAVeryLongWordWithoutSpaces<wbr>
+                ThatCanBreakAtThisPoint.
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 13: RUBY ELEMENT
+        ======================================= -->
+
+      <section id="ruby-element">
+
+        <h2>Lesson 13: HTML Ruby Element</h2>
+
+        <p>
+          Ruby annotations provide pronunciation
+          or additional information for text.
+        </p>
+
+        <ruby>
+          漢字
+          <rp>(</rp>
+          <rt>かんじ</rt>
+          <rp>)</rp>
+        </ruby>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 14: BDI ELEMENT
+        ======================================= -->
+
+      <section id="bdi-element">
+
+        <h2>Lesson 14: HTML BDI Element</h2>
+
+        <p>
+          The bdi element isolates text whose direction
+          may be different from surrounding text.
+        </p>
+
+        <p>
+          User:
+          <bdi>علي</bdi>
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 15: BDO ELEMENT
+        ======================================= -->
+
+      <section id="bdo-element">
+
+        <h2>Lesson 15: HTML BDO Element</h2>
+
+        <p>
+          The bdo element overrides the current
+          text direction.
+        </p>
+
+        <p>
+          <bdo dir="rtl">This text is displayed right to left.</bdo>
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 16: OUTPUT ELEMENT
+        ======================================= -->
+
+      <section id="output-element">
+
+        <h2>Lesson 16: HTML Output Element</h2>
+
+        <p>
+          The output element represents the result
+          of a calculation.
+        </p>
+
+        <form oninput="result.value = Number(a.value) + Number(b.value)">
+
+          <label for="a">First Number:</label>
+
+          <input type="number" id="a" name="a" value="10">
+
+          <label for="b">Second Number:</label>
+
+          <input type="number" id="b" name="b" value="20">
+
+          <p>
+            Result:
+            <output name="result" for="a b">30</output>
+          </p>
+
+        </form>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 17: FIELDSET ELEMENT
+        ======================================= -->
+
+      <section id="advanced-forms">
+
+        <h2>Lesson 17: HTML Fieldset Element</h2>
+
+        <p>
+          The fieldset element groups related
+          form controls.
+        </p>
+
+        <form>
+
+          <fieldset>
+
+            <legend>Personal Information</legend>
+
+            <label for="fullname">
+              Full Name:
+            </label>
+
+            <input type="text" id="fullname" name="fullname">
+
+            <br><br>
+
+            <label for="email">
+              Email:
+            </label>
+
+            <input type="email" id="email" name="email">
+
+          </fieldset>
+
+        </form>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 18: LEGEND ELEMENT
+        ======================================= -->
+
+      <section id="legend-element">
+
+        <h2>Lesson 18: HTML Legend Element</h2>
+
+        <p>
+          The legend element provides a caption
+          for a fieldset.
+        </p>
+
+        <form>
+
+          <fieldset>
+
+            <legend>Account Details</legend>
+
+            <label for="username">
+              Username:
+            </label>
+
+            <input type="text" id="username" name="username">
+
+          </fieldset>
+
+        </form>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 19: DATALIST ELEMENT
+        ======================================= -->
+
+      <section id="datalist-element">
+
+        <h2>Lesson 19: HTML Datalist Element</h2>
+
+        <p>
+          The datalist element provides suggested
+          options for an input field.
+        </p>
+
+        <label for="browser">
+          Choose a Browser:
+        </label>
+
+        <input list="browsers" id="browser" name="browser">
+
+        <datalist id="browsers">
+
+          <option value="Chrome">
+          <option value="Firefox">
+          <option value="Edge">
+          <option value="Safari">
+          <option value="Opera">
+
+        </datalist>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 20: OPTGROUP ELEMENT
+        ======================================= -->
+
+      <section id="optgroup-element">
+
+        <h2>Lesson 20: HTML Optgroup Element</h2>
+
+        <p>
+          The optgroup element groups related
+          options inside a select element.
+        </p>
+
+        <label for="computer">
+          Select a Computer:
+        </label>
+
+        <select id="computer" name="computer">
+
+          <optgroup label="Desktop Computers">
+
+            <option value="gaming-pc">Gaming PC</option>
+            <option value="office-pc">Office PC</option>
+
+          </optgroup>
+
+          <optgroup label="Laptops">
+
+            <option value="business-laptop">Business Laptop</option>
+            <option value="gaming-laptop">Gaming Laptop</option>
+
+          </optgroup>
+
+        </select>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 21: SELECT ELEMENT
+        ======================================= -->
+
+      <section id="select-element">
+
+        <h2>Lesson 21: HTML Select Element</h2>
+
+        <p>
+          The select element creates a dropdown list.
+        </p>
+
+        <label for="country">
+          Select Country:
+        </label>
+
+        <select id="country" name="country">
+
+          <option value="">Choose a Country</option>
+          <option value="bangladesh">Bangladesh</option>
+          <option value="india">India</option>
+          <option value="nepal">Nepal</option>
+
+        </select>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 22: TEXTAREA ELEMENT
+        ======================================= -->
+
+      <section id="textarea-element">
+
+        <h2>Lesson 22: HTML Textarea Element</h2>
+
+        <p>
+          The textarea element creates a multiline
+          text input field.
+        </p>
+
+        <label for="message">
+          Your Message:
+        </label>
+
+        <textarea id="message" name="message" rows="5" cols="40" placeholder="Write your message here...">
+            </textarea>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 23: BUTTON ELEMENT
+        ======================================= -->
+
+      <section id="button-element">
+
+        <h2>Lesson 23: HTML Button Element</h2>
+
+        <p>
+          The button element creates a clickable button.
+        </p>
+
+        <button type="button">
+          Click Me
+        </button>
+
+        <button type="submit">
+          Submit
+        </button>
+
+        <button type="reset">
+          Reset
+        </button>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 24: NOSCRIPT ELEMENT
+        ======================================= -->
+
+      <section id="noscript-element">
+
+        <h2>Lesson 24: HTML Noscript Element</h2>
+
+        <p>
+          The noscript element provides fallback content
+          when scripting is disabled or unsupported.
+        </p>
+
+        <noscript>
+
+          <p>
+            JavaScript is disabled in your browser.
+          </p>
+
+        </noscript>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 25: CITE ELEMENT
+        ======================================= -->
+
+      <section id="cite-element">
+
+        <h2>Lesson 25: HTML Cite Element</h2>
+
+        <p>
+          The cite element represents the title
+          of a creative work.
+        </p>
+
+        <p>
+          My favorite book is
+          <cite>Learning Web Design</cite>.
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 26: ABBR ELEMENT
+        ======================================= -->
+
+      <section id="abbr-element">
+
+        <h2>Lesson 26: HTML Abbr Element</h2>
+
+        <p>
+          The abbr element represents an abbreviation
+          or acronym.
+        </p>
+
+        <p>
+          <abbr title="HyperText Markup Language">
+            HTML
+          </abbr>
+          is used to structure web pages.
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 27: ADDRESS ELEMENT
+        ======================================= -->
+
+      <section id="address-element">
+
+        <h2>Lesson 27: HTML Address Element</h2>
+
+        <p>
+          The address element represents contact
+          information for a person or organization.
+        </p>
+
+        <address>
+
+          Written by HTML5 Complete Mastery.<br>
+
+          Email:
+          <a href="mailto:example@example.com">
+            example@example.com
+          </a>
+
+        </address>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 28: BLOCKQUOTE ELEMENT
+        ======================================= -->
+
+      <section id="blockquote-element">
+
+        <h2>Lesson 28: HTML Blockquote Element</h2>
+
+        <p>
+          The blockquote element represents
+          a quotation from another source.
+        </p>
+
+        <blockquote cite="https://www.w3.org/">
+
+          The web is for everyone.
+
+        </blockquote>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 29: Q ELEMENT
+        ======================================= -->
+
+      <section id="q-element">
+
+        <h2>Lesson 29: HTML Q Element</h2>
+
+        <p>
+          The q element represents a short inline quotation.
+        </p>
+
+        <p>
+          HTML is
+          <q>the standard markup language for web pages</q>.
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 30: MARK ELEMENT
+        ======================================= -->
+
+      <section id="mark-element">
+
+        <h2>Lesson 30: HTML Mark Element</h2>
+
+        <p>
+          The mark element highlights text
+          that is relevant in a particular context.
+        </p>
+
+        <p>
+          Learn <mark>HTML Advanced Elements</mark>
+          to improve your HTML knowledge.
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 31: INS ELEMENT
+        ======================================= -->
+
+      <section id="ins-element">
+
+        <h2>Lesson 31: HTML Ins Element</h2>
+
+        <p>
+          The ins element represents text
+          that has been inserted into a document.
+        </p>
+
+        <p>
+          My favorite language is
+          <ins>HTML</ins>.
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 32: DEL ELEMENT
+        ======================================= -->
+
+      <section id="del-element">
+
+        <h2>Lesson 32: HTML Del Element</h2>
+
+        <p>
+          The del element represents text
+          that has been deleted from a document.
+        </p>
+
+        <p>
+          Old Version:
+          <del>HTML4</del>
+        </p>
+
+        <p>
+          Current Version:
+          <ins>HTML5</ins>
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 33: S ELEMENT
+        ======================================= -->
+
+      <section id="s-element">
+
+        <h2>Lesson 33: HTML S Element</h2>
+
+        <p>
+          The s element represents content
+          that is no longer accurate or relevant.
+        </p>
+
+        <p>
+          <s>Old Price: $100</s>
+        </p>
+
+        <p>
+          New Price: $75
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 34: SMALL ELEMENT
+        ======================================= -->
+
+      <section id="small-element">
+
+        <h2>Lesson 34: HTML Small Element</h2>
+
+        <p>
+          The small element represents side comments
+          and small print.
+        </p>
+
+        <p>
+          HTML5 Complete Mastery.
+          <small>Terms and conditions apply.</small>
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 35: SUB ELEMENT
+        ======================================= -->
+
+      <section id="sub-element">
+
+        <h2>Lesson 35: HTML Sub Element</h2>
+
+        <p>
+          The sub element represents subscript text.
+        </p>
+
+        <p>
+          Chemical Formula: H<sub>2</sub>O
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 36: SUP ELEMENT
+        ======================================= -->
+
+      <section id="sup-element">
+
+        <h2>Lesson 36: HTML Sup Element</h2>
+
+        <p>
+          The sup element represents superscript text.
+        </p>
+
+        <p>
+          Mathematical Expression: X<sup>2</sup>
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 37: CODE ELEMENT
+        ======================================= -->
+
+      <section id="code-element">
+
+        <h2>Lesson 37: HTML Code Element</h2>
+
+        <p>
+          The code element represents a fragment
+          of computer code.
+        </p>
+
+        <p>
+          HTML heading:
+          <code>&lt;h1&gt;Hello World&lt;/h1&gt;</code>
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 38: PRE ELEMENT
+        ======================================= -->
+
+      <section id="pre-element">
+
+        <h2>Lesson 38: HTML Pre Element</h2>
+
+        <p>
+          The pre element represents preformatted text.
+        </p>
+
+        <pre>
+HTML
+  CSS
+    JavaScript
+            </pre>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 39: KBD ELEMENT
+        ======================================= -->
+
+      <section id="kbd-element">
+
+        <h2>Lesson 39: HTML KBD Element</h2>
+
+        <p>
+          The kbd element represents user keyboard input.
+        </p>
+
+        <p>
+          Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save a file.
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 40: SAMP ELEMENT
+        ======================================= -->
+
+      <section id="samp-element">
+
+        <h2>Lesson 40: HTML Samp Element</h2>
+
+        <p>
+          The samp element represents sample output
+          from a computer program.
+        </p>
+
+        <p>
+          <samp>File saved successfully.</samp>
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 41: VAR ELEMENT
+        ======================================= -->
+
+      <section id="var-element">
+
+        <h2>Lesson 41: HTML Var Element</h2>
+
+        <p>
+          The var element represents a variable
+          in a mathematical expression or program.
+        </p>
+
+        <p>
+          <var>x</var> + <var>y</var> = 20
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 42: B ELEMENT
+        ======================================= -->
+
+      <section id="b-element">
+
+        <h2>Lesson 42: HTML B Element</h2>
+
+        <p>
+          The b element draws attention to text
+          without indicating extra importance.
+        </p>
+
+        <p>
+          <b>Important Notice:</b>
+          Complete your HTML practice.
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 43: STRONG ELEMENT
+        ======================================= -->
+
+      <section id="strong-element">
+
+        <h2>Lesson 43: HTML Strong Element</h2>
+
+        <p>
+          The strong element indicates that its
+          content has strong importance.
+        </p>
+
+        <p>
+          <strong>Warning:</strong>
+          Save your work regularly.
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 44: I ELEMENT
+        ======================================= -->
+
+      <section id="i-element">
+
+        <h2>Lesson 44: HTML I Element</h2>
+
+        <p>
+          The i element represents text in an
+          alternate voice or mood.
+        </p>
+
+        <p>
+          <i>HTML Advanced Elements</i>
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 45: EM ELEMENT
+        ======================================= -->
+
+      <section id="em-element">
+
+        <h2>Lesson 45: HTML Em Element</h2>
+
+        <p>
+          The em element represents stress emphasis.
+        </p>
+
+        <p>
+          You <em>must</em> practice HTML every day.
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 46: SPAN ELEMENT
+        ======================================= -->
+
+      <section id="span-element">
+
+        <h2>Lesson 46: HTML Span Element</h2>
+
+        <p>
+          The span element is a generic inline container.
+        </p>
+
+        <p>
+          Learn
+          <span>HTML</span>
+          Advanced Elements.
+        </p>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 47: DIV ELEMENT
+        ======================================= -->
+
+      <section id="div-element">
+
+        <h2>Lesson 47: HTML Div Element</h2>
+
+        <p>
+          The div element is a generic block-level container.
+        </p>
+
+        <div>
+
+          <h3>HTML Learning</h3>
+
+          <p>
+            Practice HTML elements regularly.
+          </p>
+
+        </div>
+
+      </section>
+
+
+      <!-- ======================================
+             LESSON 48: NOSCRIPT AND TEMPLATE REVIEW
+        ======================================= -->
+
+      <section id="interactive-elements">
+
+        <h2>Lesson 48: Advanced HTML Review</h2>
+
+        <h3>Interactive Elements</h3>
+
+        <ul>
+          <li>details</li>
+          <li>summary</li>
+          <li>dialog</li>
+          <li>progress</li>
+          <li>meter</li>
+        </ul>
+
+        <h3>Embedded Elements</h3>
+
+        <ul>
+          <li>iframe</li>
+          <li>object</li>
+          <li>embed</li>
+        </ul>
+
+        <h3>Advanced Form Elements</h3>
+
+        <ul>
+          <li>fieldset</li>
+          <li>legend</li>
+          <li>datalist</li>
+          <li>optgroup</li>
+          <li>output</li>
+        </ul>
+
+        <h3>Text-Level Semantic Elements</h3>
+
+        <ul>
+          <li>abbr</li>
+          <li>cite</li>
+          <li>data</li>
+          <li>time</li>
+          <li>mark</li>
+          <li>code</li>
+          <li>kbd</li>
+          <li>samp</li>
+          <li>var</li>
+          <li>bdi</li>
+          <li>bdo</li>
+        </ul>
+
+      </section>
+
+
+      <!-- ======================================
+             FINAL PRACTICE PROJECT
+        ======================================= -->
+
+      <section id="final-project">
+
+        <h2>Final Project: HTML Advanced Elements Showcase</h2>
+
+        <p>
+          Build a complete HTML page using
+          advanced HTML elements.
+        </p>
+
+        <h3>Project Requirements</h3><ol>
+          <li>Use semantic HTML structure.</li>
+          <li>Create an FAQ using details and summary.</li>
+          <li>Create a dialog window.</li>
+          <li>Display course progress.</li>
+          <li>Display a measurement using meter.</li>
+          <li>Embed an external page using iframe.</li>
+          <li>Use fieldset and legend in a form.</li>
+          <li>Use datalist for suggested input options.</li>
+          <li>Use output for a calculation.</li>
+          <li>Use appropriate text-level semantic elements.</li>
+        </ol>
+
+      </section>
+
+
+      <!-- ======================================
+             FINAL CHECKLIST
+        ======================================= -->
+
+      <section id="checklist">
+
+        <h2>HTML Advanced Elements Checklist</h2>
+
+        <ul>
+          <li>Understand details and summary.</li>
+          <li>Understand dialog.</li>
+          <li>Understand progress and meter.</li>
+          <li>Understand iframe.</li>
+          <li>Understand object and embed.</li>
+          <li>Understand data and time.</li>
+          <li>Understand template.</li>
+          <li>Understand advanced form elements.</li>
+          <li>Understand text-level semantic elements.</li>
+          <li>Complete the final project.</li>
+        </ul>
+
+      </section>
+
+    </main>
+
+
+    <!-- ==========================================
+         WEBSITE FOOTER
+    =========================================== -->
+
+    <footer>
+
+      <p>
+        &copy; 2026 HTML5 Complete Mastery.
+        All Rights Reserved.
+      </p>
+
+      <p>
+        Module 11: HTML Advanced Elements
+      </p>
+
+    </footer>
+
+  </body>
+
+</html>
