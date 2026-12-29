@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML Validation | Complete HTML Mastery</title>
+
+    <meta name="description"
+      content="Learn complete HTML validation, syntax checking, semantic validation, form validation, accessibility checks, and HTML standards with practical examples.">
+
+    <meta name="author" content="RaZZ">
+    <meta name="robots" content="index, follow">
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.7;
+        margin: 0;
+        background: #f1f5f9;
+        color: #1e293b;
+      }
+
+      header {
+        background: #172554;
+        color: white;
+        padding: 35px 20px;
+        text-align: center;
+      }
+
+      nav {
+        background: #1e40af;
+        padding: 15px;
+        text-align: center;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin: 10px;
+        display: inline-block;
+      }
+
+      nav a:hover {
+        text-decoration: underline;
+      }
+
+      main {
+        max-width: 1100px;
+        margin: auto;
+        padding: 20px;
+      }
+
+      section {
+        background: white;
+        margin: 25px 0;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+      }
+
+      h2 {
+        color: #1d4ed8;
+        border-bottom: 2px solid #dbeafe;
+        padding-bottom: 10px;
+      }
+
+      h3 {
+        color: #334155;
+      }
+
+      pre {
+        background: #0f172a;
+        color: #e2e8f0;
+        padding: 20px;
+        overflow-x: auto;
+        border-radius: 8px;
+      }
+
+      code {
+        font-family: Consolas, monospace;
+      }
+
+      .note {
+        background: #eff6ff;
+        border-left: 5px solid #2563eb;
+        padding: 15px;
+        margin: 15px 0;
+      }
+
+      .warning {
+        background: #fff7ed;
+        border-left: 5px solid #f97316;
+        padding: 15px;
+        margin: 15px 0;
+      }
+
+      .success {
+        background: #f0fdf4;
+        border-left: 5px solid #16a34a;
+        padding: 15px;
+        margin: 15px 0;
+      }
+
+      form {
+        max-width: 650px;
+      }
+
+      label {
+        display: block;
+        margin-top: 15px;
+        font-weight: bold;
+      }
+
+      input,
+      select,
+      textarea {
+        width: 100%;
+        padding: 12px;
+        margin-top: 5px;
+        border: 1px solid #cbd5e1;
+        border-radius: 5px;
+        font: inherit;
+      }
+
+      input:focus,
+      select:focus,
+      textarea:focus {
+        outline: 2px solid #2563eb;
+        border-color: #2563eb;
+      }
+
+      input[type="checkbox"],
+      input[type="radio"] {
+        width: auto;
+      }
+
+      button {
+        background: #1d4ed8;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font: inherit;
+        margin-top: 20px;
+      }
+
+      button:hover {
+        background: #1e40af;
+      }
+
+      footer {
+        background: #172554;
+        color: white;
+        text-align: center;
+        padding: 25px;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin: 20px 0;
+      }
+
+      th,
+      td {
+        border: 1px solid #cbd5e1;
+        padding: 12px;
+        text-align: left;
+      }
+
+      th {
+        background: #dbeafe;
+      }
+
+      @media (max-width: 600px) {
+        main {
+          padding: 10px;
+        }
+
+        section {
+          padding: 15px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <header>
+      <h1>HTML Validation</h1>
+      <p>Complete HTML Mastery — Module 13</p>
+      <p>Learn to write valid, standards-compliant HTML</p>
+    </header>
+
+    <nav>
+      <a href="#fundamentals">Fundamentals</a>
+      <a href="#syntax">Syntax</a>
+      <a href="#elements">Elements</a>
+      <a href="#attributes">Attributes</a>
+      <a href="#forms">Forms</a>
+      <a href="#accessibility">Accessibility</a>
+      <a href="#validators">Validators</a>
+      <a href="#projects">Projects</a>
+    </nav>
+
+    <main>
+
+      <!-- ===================================== -->
+      <!-- PART 1: VALIDATION FUNDAMENTALS       -->
+      <!-- ===================================== -->
+
+      <section id="fundamentals">
+        <h2>Part 1: HTML Validation Fundamentals</h2>
+
+        <h3>Lesson 01: What Is HTML Validation?</h3>
+
+        <p>
+          HTML validation is the process of checking whether an HTML
+          document follows the rules and standards defined by HTML.
+        </p>
+
+        <ul>
+          <li>Correct HTML syntax</li>
+          <li>Proper element structure</li>
+          <li>Valid attribute usage</li>
+          <li>Correct nesting of elements</li>
+          <li>Compliance with HTML standards</li>
+        </ul>
+
+        <h3>Lesson 02: Why HTML Validation Matters</h3>
+
+        <ul>
+          <li>Improves code quality</li>
+          <li>Helps prevent structural errors</li>
+          <li>Improves browser compatibility</li>
+          <li>Supports accessibility</li>
+          <li>Makes code easier to maintain</li>
+          <li>Helps developers identify mistakes early</li>
+        </ul>
+
+        <div class="note">
+          Valid HTML does not automatically guarantee a secure,
+          accessible, or SEO-friendly website. Validation is one
+          important part of web development quality.
+        </div>
+
+        <h3>Lesson 03: HTML Standards</h3>
+
+        <p>
+          HTML is a standardized markup language maintained through
+          web standards processes.
+        </p>
+
+        <p>
+          Modern HTML follows the HTML Living Standard.
+          Developers should use current HTML elements and attributes.
+        </p>
+
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Valid HTML Document&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello HTML&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      </section>
+
+      <!-- ===================================== -->
+      <!-- PART 2: HTML SYNTAX VALIDATION        -->
+      <!-- ===================================== -->
+
+      <section id="syntax">
+        <h2>Part 2: HTML Syntax Validation</h2>
+
+        <h3>Lesson 04: DOCTYPE Validation</h3>
+
+        <p>
+          The DOCTYPE declaration tells the browser to use standards mode.
+        </p>
+
+        <pre><code>&lt;!DOCTYPE html&gt;</code></pre>
+
+        <div class="warning">
+          HTML5 does not require an old version-specific DOCTYPE.
+          The modern declaration is simple and short.
+        </div>
+
+        <h3>Lesson 05: Proper HTML Document Structure</h3>
+
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport"
+          content="width=device-width, initial-scale=1.0"&gt;
+
+    &lt;title&gt;My Website&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+    &lt;header&gt;
+        &lt;h1&gt;Website Title&lt;/h1&gt;
+    &lt;/header&gt;
+
+    &lt;main&gt;
+        &lt;p&gt;Main content.&lt;/p&gt;
+    &lt;/main&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;Footer content.&lt;/p&gt;
+    &lt;/footer&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+        <h3>Lesson 06: Correct Element Nesting</h3>
+
+        <p>HTML elements must be nested correctly.</p>
+
+        <div class="success">
+          <strong>Valid Example</strong>
+          <pre><code>&lt;p&gt;
+    This is &lt;strong&gt;correctly nested&lt;/strong&gt; HTML.
+&lt;/p&gt;</code></pre>
+        </div>
+
+        <div class="warning">
+          <strong>Invalid Example</strong>
+          <pre><code>&lt;p&gt;
+    This is &lt;strong&gt;incorrectly nested.
+&lt;/p&gt;
+&lt;/strong&gt;</code></pre>
+        </div>
+
+        <h3>Lesson 07: Closing Tags</h3>
+
+        <p>
+          Most HTML elements require opening and closing tags.
+        </p>
+
+        <pre><code>&lt;h1&gt;Heading&lt;/h1&gt;
+&lt;p&gt;Paragraph&lt;/p&gt;
+&lt;div&gt;Container&lt;/div&gt;</code></pre>
+
+        <p>
+          Void elements do not have closing tags.
+        </p>
+
+        <pre><code>&lt;img src="photo.jpg" alt="Photo"&gt;
+&lt;br&gt;
+&lt;hr&gt;
+&lt;input type="text"&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;link rel="stylesheet" href="style.css"&gt;</code></pre>
+
+        <h3>Lesson 08: Comments Validation</h3>
+
+        <pre><code>&lt;!-- This is a valid HTML comment --&gt;
+
+&lt;h1&gt;Welcome&lt;/h1&gt;</code></pre>
+
+        <div class="warning">
+          HTML comments must not contain nested comment delimiters
+          or improperly placed double hyphens.
+        </div>
+      </section>
+
+      <!-- ===================================== -->
+      <!-- PART 3: ELEMENT VALIDATION            -->
+      <!-- ===================================== -->
+
+      <section id="elements">
+        <h2>Part 3: HTML Element Validation</h2>
+
+        <h3>Lesson 09: Valid Heading Structure</h3>
+
+        <pre><code>&lt;h1&gt;Main Heading&lt;/h1&gt;
+
+&lt;section&gt;
+    &lt;h2&gt;Section Heading&lt;/h2&gt;
+
+    &lt;article&gt;
+        &lt;h3&gt;Article Heading&lt;/h3&gt;
+    &lt;/article&gt;
+&lt;/section&gt;</code></pre>
+
+        <p>
+          Use headings according to their content hierarchy.
+          Avoid choosing heading levels merely for visual appearance.
+        </p>
+
+        <h3>Lesson 10: Block and Inline Element Rules</h3>
+
+        <p>
+          HTML content models determine which elements may appear
+          inside other elements.
+        </p>
+
+        <pre><code>&lt;p&gt;
+    This is a paragraph with
+    &lt;strong&gt;inline content&lt;/strong&gt;.
+&lt;/p&gt;
+
+&lt;div&gt;
+    &lt;p&gt;A paragraph inside a div.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+
+        <div class="warning">
+          Do not place arbitrary block structures inside elements
+          whose content models prohibit them, such as a paragraph.
+        </div>
+
+        <h3>Lesson 11: List Validation</h3>
+
+        <pre><code>&lt;ul&gt;
+    &lt;li&gt;HTML&lt;/li&gt;
+    &lt;li&gt;CSS&lt;/li&gt;
+    &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+    &lt;li&gt;Learn HTML&lt;/li&gt;
+    &lt;li&gt;Learn CSS&lt;/li&gt;
+    &lt;li&gt;Learn JavaScript&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+
+        <p>
+          Direct list items should be placed inside the appropriate
+          list structure.
+        </p>
+
+        <h3>Lesson 12: Table Validation</h3>
+
+        <pre><code>&lt;table&gt;
+    &lt;caption&gt;Student Information&lt;/caption&gt;
+
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th scope="col"&gt;Name&lt;/th&gt;
+            &lt;th scope="col"&gt;Age&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Alex&lt;/td&gt;
+            &lt;td&gt;20&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+
+        <p>
+          Use proper table structure and meaningful header cells.
+        </p>
+
+        <h3>Lesson 13: Semantic HTML Validation</h3>
+
+        <pre><code>&lt;header&gt;
+    &lt;h1&gt;Website Title&lt;/h1&gt;
+&lt;/header&gt;
+
+&lt;nav aria-label="Main navigation"&gt;
+    &lt;a href="#home"&gt;Home&lt;/a&gt;
+    &lt;a href="#about"&gt;About&lt;/a&gt;
+&lt;/nav&gt;
+
+&lt;main id="home"&gt;
+    &lt;article&gt;
+        &lt;h2&gt;Article Title&lt;/h2&gt;
+        &lt;p&gt;Article content.&lt;/p&gt;
+    &lt;/article&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    &lt;p&gt;Website Footer&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+
+        <p>
+          Semantic elements should be used according to their intended meaning.
+        </p>
+      </section>
+
+      <!-- ===================================== -->
+      <!-- PART 4: ATTRIBUTE VALIDATION          -->
+      <!-- ===================================== -->
+
+      <section id="attributes">
+        <h2>Part 4: HTML Attribute Validation</h2>
+
+        <h3>Lesson 14: Valid Attribute Names</h3>
+
+        <pre><code>&lt;img
+    src="images/photo.jpg"
+    alt="Mountain"
+    width="800"
+    height="500"
+&gt;</code></pre>
+
+        <p>
+          Use standard HTML attribute names and avoid invalid attributes.
+        </p>
+
+        <h3>Lesson 15: Quoted Attribute Values</h3>
+
+        <div class="success">
+          <strong>Recommended</strong>
+
+          <pre><code>&lt;input type="text" name="username"&gt;</code></pre>
+        </div>
+
+        <div class="warning">
+          <strong>Potentially Invalid or Ambiguous</strong>
+
+          <pre><code>&lt;input type=text name=username value=hello world&gt;</code></pre>
+
+          <p>
+            Unquoted attribute values cannot contain spaces and must
+            follow HTML syntax restrictions.
+          </p>
+        </div>
+
+        <h3>Lesson 16: Duplicate Attributes</h3>
+
+        <div class="warning">
+          Avoid repeating the same attribute in one element.
+        </div>
+
+        <pre><code>&lt;!-- Invalid: duplicate id attributes --&gt;
+
+&lt;div id="first" id="second"&gt;
+    Content
+&lt;/div&gt;
+
+&lt;!-- Valid --&gt;
+
+&lt;div id="first"&gt;
+    Content
+&lt;/div&gt;</code></pre>
+
+        <h3>Lesson 17: Unique ID Validation</h3>
+
+        <pre><code>&lt;section id="about"&gt;
+    About Content
+&lt;/section&gt;
+
+&lt;section id="contact"&gt;
+    Contact Content
+&lt;/section&gt;</code></pre>
+
+        <p>
+          An ID must be unique within the document.
+        </p>
+
+        <div class="warning">
+          Reusing the same ID on multiple elements can cause problems
+          with CSS, JavaScript, accessibility, and document references.
+        </div>
+
+        <h3>Lesson 18: Boolean Attributes</h3>
+
+        <pre><code>&lt;input type="text" required&gt;
+
+&lt;button disabled&gt;
+    Submit
+&lt;/button&gt;
+
+&lt;video controls&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</code></pre>
+
+        <p>
+          Boolean attributes are enabled by their presence.
+          Writing required="false" still enables the required attribute.
+        </p>
+      </section>
+
+      <!-- ===================================== -->
+      <!-- PART 5: FORM VALIDATION               -->
+      <!-- ===================================== -->
+
+      <section id="forms">
+        <h2>Part 5: HTML Form Validation</h2>
+
+        <h3>Lesson 19: Required Fields</h3>
+
+        <pre><code>&lt;form&gt;
+    &lt;label for="username"&gt;Username:&lt;/label&gt;
+
+    &lt;input
+        type="text"
+        id="username"
+        name="username"
+        required
+    &gt;
+
+    &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+
+        <p>
+          The required attribute prevents submission when a required
+          field is empty, subject to browser validation.
+        </p>
+
+        <h3>Lesson 20: Input Type Validation</h3>
+
+        <pre><code>&lt;input type="email" name="email"&gt;
+
+&lt;input type="url" name="website"&gt;
+
+&lt;input type="number" name="age"&gt;
+
+&lt;input type="date" name="birthday"&gt;
+
+&lt;input type="tel" name="phone"&gt;</code></pre>
+
+        <p>
+          Input types provide suitable controls and browser validation
+          for specific kinds of data.
+        </p>
+
+        <h3>Lesson 21: Min and Max Validation</h3>
+
+        <pre><code>&lt;input
+    type="number"
+    name="age"
+    min="18"
+    max="100"
+&gt;
+
+&lt;input
+    type="date"
+    name="event-date"
+    min="2026-01-01"
+    max="2027-12-31"
+&gt;</code></pre>
+
+        <h3>Lesson 22: Minlength and Maxlength</h3>
+
+        <pre><code>&lt;input
+    type="text"
+    name="username"
+    minlength="3"
+    maxlength="20"
+&gt;
+
+&lt;textarea
+    name="message"
+    minlength="10"
+    maxlength="500"
+&gt;&lt;/textarea&gt;</code></pre>
+
+        <h3>Lesson 23: Pattern Validation</h3>
+
+        <pre><code>&lt;input
+    type="text"
+    name="username"
+    pattern="[A-Za-z0-9]{3,20}"
+    title="Use 3 to 20 letters or numbers"
+    required
+&gt;</code></pre>
+
+        <p>
+          Pattern uses a regular expression to validate the input value.
+        </p>
+
+        <h3>Lesson 24: Step Validation</h3>
+
+        <pre><code>&lt;input
+    type="number"
+    name="price"
+    min="0"
+    max="1000"
+    step="0.01"
+&gt;
+
+&lt;input
+    type="number"
+    name="quantity"
+    min="1"
+    step="1"
+&gt;</code></pre>
+
+        <h3>Lesson 25: Complete Form Validation Example</h3>
+
+        <form action="#" method="get">
+
+          <fieldset>
+            <legend>Registration Form</legend>
+
+            <label for="reg-name">Full Name</label>
+
+            <input type="text" id="reg-name" name="fullname" minlength="3" maxlength="50" required autocomplete="name">
+
+            <label for="reg-email">Email Address</label>
+
+            <input type="email" id="reg-email" name="email" required autocomplete="email">
+
+            <label for="reg-age">Age</label>
+
+            <input type="number" id="reg-age" name="age" min="18" max="100" required>
+
+            <label for="reg-username">Username</label>
+
+            <input type="text" id="reg-username" name="username" pattern="[A-Za-z0-9]{3,20}"
+              title="Use 3 to 20 letters or numbers" required>
+
+            <label for="reg-password">Password</label>
+
+            <input type="password" id="reg-password" name="password" minlength="8" required autocomplete="new-password">
+
+            <label for="reg-country">Country</label>
+
+            <select id="reg-country" name="country" required>
+              <option value="">Select Country</option>
+              <option value="bangladesh">Bangladesh</option>
+              <option value="india">India</option>
+              <option value="nepal">Nepal</option>
+            </select>
+
+            <label for="reg-message">Message</label>
+
+            <textarea id="reg-message" name="message" minlength="10" maxlength="500" rows="5" required></textarea>
+
+            <label>
+              <input type="checkbox" name="terms" required>
+              I agree to the terms and conditions.
+            </label>
+
+            <button type="submit">Register</button>
+          </fieldset>
+
+        </form>
+
+        <div class="warning">
+          Browser-side form validation can be bypassed.
+          Real applications must validate input on the server too.
+          Passwords must never be stored or handled as plain text
+          without appropriate secure backend processing.
+        </div>
+      </section>
+
+      <!-- ===================================== -->
+      <!-- PART 6: ACCESSIBILITY VALIDATION      -->
+      <!-- ===================================== -->
+
+      <section id="accessibility">
+        <h2>Part 6: Accessibility Validation</h2>
+
+        <h3>Lesson 26: Image Alt Validation</h3>
+
+        <pre><code>&lt;img
+    src="images/logo.png"
+    alt="Company Logo"
+&gt;</code></pre>
+
+        <p>
+          Images that convey meaningful information should have
+          appropriate alternative text.
+        </p>
+
+        <pre><code>&lt;!-- Decorative Image --&gt;
+
+&lt;img
+    src="images/decoration.png"
+    alt=""
+&gt;</code></pre>
+
+        <h3>Lesson 27: Form Label Validation</h3>
+
+        <pre><code>&lt;label for="email"&gt;Email Address&lt;/label&gt;
+
+&lt;input
+    type="email"
+    id="email"
+    name="email"
+&gt;</code></pre>
+
+        <p>
+          Labels should be associated with their respective form controls.
+        </p>
+
+        <h3>Lesson 28: Link Accessibility</h3>
+
+        <div class="success">
+          <strong>Good Example</strong>
+
+          <pre><code>&lt;a href="about.html"&gt;
+    Read About Our Company
+&lt;/a&gt;</code></pre>
+        </div>
+
+        <div class="warning">
+          <strong>Weak Example</strong>
+
+          <pre><code>&lt;a href="about.html"&gt;
+    Click Here
+&lt;/a&gt;</code></pre>
+
+          <p>
+            Link text should communicate its purpose and destination
+            clearly, especially when read out of context.
+          </p>
+        </div>
+
+        <h3>Lesson 29: Accessibility and HTML Validation</h3>
+
+        <ul>
+          <li>Use semantic HTML elements.</li>
+          <li>Provide appropriate alternative text.</li>
+          <li>Associate labels with form controls.</li>
+          <li>Use meaningful headings.</li>
+          <li>Provide descriptive link text.</li>
+          <li>Ensure keyboard accessibility.</li>
+          <li>Use ARIA only when necessary and correctly.</li>
+        </ul>
+
+        <div class="note">
+          HTML validation and accessibility evaluation are related
+          but different processes. Valid HTML can still have
+          accessibility problems.
+        </div>
+      </section>
+
+      <!-- ===================================== -->
+      <!-- PART 7: HTML VALIDATORS                -->
+      <!-- ===================================== -->
+
+      <section id="validators">
+        <h2>Part 7: HTML Validation Tools</h2>
+
+        <h3>Lesson 30: W3C HTML Validator</h3>
+
+        <p>
+          The Nu HTML Checker is an online tool for checking HTML
+          syntax and conformance to modern HTML standards.
+        </p>
+
+        <p>
+          <a href="https://validator.w3.org/nu/" target="_blank" rel="noopener noreferrer">
+            Open Nu HTML Checker
+          </a>
+        </p>
+
+        <h3>Lesson 31: Validate HTML by URL</h3>
+
+        <ol>
+          <li>Publish or locally host your HTML page.</li>
+          <li>Open the Nu HTML Checker website.</li>
+          <li>Choose URL input when available.</li>
+          <li>Enter your public webpage address.</li>
+          <li>Run the validator.</li>
+          <li>Review all errors and warnings.</li>
+        </ol>
+
+        <h3>Lesson 32: Validate HTML by File Upload</h3>
+
+        <ol>
+          <li>Open the HTML Validator website.</li>
+          <li>Choose the file upload option.</li>
+          <li>Select your HTML document.</li>
+          <li>Start validation.</li>
+          <li>Read the error messages.</li>
+          <li>Fix the issues and validate again.</li>
+        </ol>
+
+        <h3>Lesson 33: Validate HTML Source Code</h3>
+
+        <ol>
+          <li>Open the validator.</li>
+          <li>Choose the text input option.</li>
+          <li>Paste your HTML source code.</li>
+          <li>Run the validation process.</li>
+          <li>Inspect the results.</li>
+        </ol>
+
+        <h3>Lesson 34: Understanding Validation Errors</h3>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Problem</th>
+              <th>Possible Cause</th>
+              <th>Solution</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Missing end tag</td>
+              <td>Element not closed</td>
+              <td>Close the element properly</td>
+            </tr>
+
+            <tr>
+              <td>Duplicate ID</td>
+              <td>Repeated ID value</td>
+              <td>Use unique IDs</td>
+            </tr>
+
+            <tr>
+              <td>Invalid attribute</td>
+              <td>Wrong attribute for element</td>
+              <td>Check HTML specifications</td>
+            </tr>
+
+            <tr>
+              <td>Incorrect nesting</td>
+              <td>Elements in invalid structure</td>
+              <td>Correct the element hierarchy</td>
+            </tr>
+
+            <tr>
+              <td>Missing alt</td>
+              <td>Image without alternative text</td>
+              <td>Provide suitable alt text</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Lesson 35: Browser Developer Tools</h3>
+
+        <p>
+          Browser Developer Tools help inspect HTML, diagnose
+          rendering problems, and review accessibility issues.
+        </p>
+
+        <ul>
+          <li>Inspect the DOM tree.</li>
+          <li>Review element attributes.</li>
+          <li>Check browser console errors.</li>
+          <li>Inspect network requests.</li>
+          <li>Review accessibility properties.</li>
+        </ul>
+
+        <div class="note">
+          Browser Developer Tools inspect the browser's parsed DOM.
+          They do not replace a standards-based HTML validator.
+        </div>
+      </section>
+
+      <!-- ===================================== -->
+      <!-- PART 8: COMMON VALIDATION ERRORS       -->
+      <!-- ===================================== -->
+
+      <section>
+        <h2>Part 8: Common HTML Validation Errors</h2>
+
+        <h3>Lesson 36: Missing Language Attribute</h3>
+
+        <pre><code>&lt;!-- Recommended --&gt;
+
+&lt;html lang="en"&gt;</code></pre>
+
+        <p>
+          Set the document language to help browsers and assistive
+          technologies interpret the page.
+        </p>
+
+        <h3>Lesson 37: Missing Character Encoding</h3>
+
+        <pre><code>&lt;meta charset="UTF-8"&gt;</code></pre>
+
+        <p>
+          UTF-8 supports a wide range of characters and is the
+          recommended encoding for modern HTML documents.
+        </p>
+
+        <h3>Lesson 38: Invalid Nesting in Forms</h3>
+
+        <div class="warning">
+          Avoid placing one form element inside another form element.
+        </div>
+
+        <pre><code>&lt;!-- Valid --&gt;
+
+&lt;form action="/submit" method="post"&gt;
+    &lt;input type="text" name="username"&gt;
+    &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+
+        <h3>Lesson 39: Invalid Interactive Nesting</h3>
+
+        <pre><code>&lt;!-- Avoid nesting interactive controls --&gt;
+
+&lt;button&gt;
+    &lt;a href="page.html"&gt;Open Page&lt;/a&gt;
+&lt;/button&gt;
+
+&lt;!-- Use one interactive element --&gt;
+
+&lt;a href="page.html"&gt;
+    Open Page
+&lt;/a&gt;</code></pre>
+
+        <h3>Lesson 40: Missing Required Element Attributes</h3>
+
+        <pre><code>&lt;!-- Recommended --&gt;
+
+&lt;a href="about.html"&gt;About&lt;/a&gt;
+
+&lt;img src="photo.jpg" alt="A photograph"&gt;
+
+&lt;label for="name"&gt;Name&lt;/label&gt;
+&lt;input id="name" name="name"&gt;</code></pre>
+
+        <p>
+          Check whether each element has the attributes required
+          for its intended use.
+        </p>
+      </section>
+
+      <!-- ===================================== -->
+      <!-- PART 9: FINAL VALIDATION CHECKLIST     -->
+      <!-- ===================================== -->
+
+      <section>
+        <h2>Part 9: Complete HTML Validation Checklist</h2>
+
+        <h3>Document Structure</h3>
+
+        <label>
+          <input type="checkbox">
+          DOCTYPE declaration is correct
+        </label>
+
+        <label>
+          <input type="checkbox">
+          HTML document structure is complete
+        </label>
+
+        <label>
+          <input type="checkbox">
+          Language attribute is specified
+        </label>
+
+        <label>
+          <input type="checkbox">
+          Character encoding is defined
+        </label>
+
+        <label>
+          <input type="checkbox">
+          Page title is present
+        </label>
+
+        <h3>Syntax and Elements</h3>
+
+        <label>
+          <input type="checkbox">
+          Elements are correctly nested
+        </label>
+
+        <label>
+          <input type="checkbox">
+          Required closing tags are present
+        </label>
+
+        <label>
+          <input type="checkbox">
+          HTML content models are respected
+        </label>
+
+        <label>
+          <input type="checkbox">
+          No duplicate attributes
+        </label>
+
+        <label>
+          <input type="checkbox">
+          IDs are unique
+        </label>
+
+        <h3>Forms and Accessibility</h3>
+
+        <label>
+          <input type="checkbox">
+          Form controls have labels
+        </label>
+
+        <label>
+          <input type="checkbox">
+          Appropriate input types are used
+        </label>
+
+        <label>
+          <input type="checkbox">
+          Required fields are specified correctly
+        </label>
+
+        <label>
+          <input type="checkbox">
+          Images have suitable alternative text
+        </label>
+
+        <label>
+          <input type="checkbox">
+          Links have descriptive text
+        </label>
+
+        <h3>Final Validation</h3>
+
+        <label>
+          <input type="checkbox">
+          HTML source has been checked with a validator
+        </label>
+
+        <label>
+          <input type="checkbox">
+          Validation errors have been fixed
+        </label>
+
+        <label>
+          <input type="checkbox">
+          Browser rendering has been tested
+        </label>
+
+        <label>
+          <input type="checkbox">
+          Accessibility has been reviewed
+        </label>
+      </section>
+
+      <!-- ===================================== -->
+      <!-- PART 10: PRACTICAL PROJECTS            -->
+      <!-- ===================================== -->
+
+      <section id="projects">
+        <h2>Part 10: Practical Projects</h2>
+
+        <article>
+          <h3>Project 01: Valid HTML Portfolio</h3>
+
+          <ul>
+            <li>Create a complete portfolio page.</li>
+            <li>Use semantic HTML5 elements.</li>
+            <li>Organize headings correctly.</li>
+            <li>Add images with suitable alt text.</li>
+            <li>Use valid links and attributes.</li>
+            <li>Run the HTML Validator.</li>
+            <li>Fix all reported errors.</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Project 02: Valid Registration Form</h3>
+
+          <ul>
+            <li>Use appropriate input types.</li>
+            <li>Add required attributes.</li>
+            <li>Apply minlength and maxlength.</li>
+            <li>Use min and max where appropriate.</li>
+            <li>Apply pattern validation.</li>
+            <li>Associate labels with form controls.</li>
+            <li>Test browser validation.</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Project 03: HTML Validation Audit</h3>
+
+          <ul>
+            <li>Review a previously created HTML project.</li>
+            <li>Run a standards-based HTML Validator.</li>
+            <li>Identify syntax errors.</li>
+            <li>Fix invalid nesting.</li>
+            <li>Check attributes and IDs.</li>
+            <li>Review semantic structure.</li>
+            <li>Check accessibility basics.</li>
+            <li>Validate the final source again.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- ===================================== -->
+      <!-- MODULE COMPLETION                     -->
+      <!-- ===================================== -->
+
+      <section>
+        <h2>Module 13 Completed</h2>
+
+        <div class="success">
+          <p><strong>HTML Validation</strong></p>
+
+          <p>
+            You have learned HTML syntax validation, document
+            structure, elements, attributes, form validation,
+            accessibility basics, and validation tools.
+          </p>
+
+          <p>
+            Next Step: Final HTML Mastery Review & Practice
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>HTML5 Complete Mastery | Module 13</p>
+      <p>Created by RaZZ</p>
+    </footer>
+
+  </body>
+
+</html>
