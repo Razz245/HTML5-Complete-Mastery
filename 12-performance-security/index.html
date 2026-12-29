@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML Performance & Security | Complete Mastery</title>
+
+    <meta name="description"
+      content="Learn HTML performance optimization and web security fundamentals with practical examples.">
+
+    <meta name="author" content="RaZZ">
+    <meta name="robots" content="index, follow">
+
+    <!-- Performance: Preconnect to required external origins -->
+    <!-- Use only when the external origin is actually needed -->
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+
+    <!-- Performance: Preload important resources -->
+    <!-- <link rel="preload" href="hero.webp" as="image"> -->
+
+    <!-- Security: CSP meta example (limited compared with HTTP headers) -->
+    <!--
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; img-src 'self' https:; object-src 'none';">
+    -->
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.7;
+        margin: 0;
+        background: #f4f6f9;
+        color: #222;
+      }
+
+      header,
+      footer {
+        background: #172554;
+        color: white;
+        padding: 25px;
+        text-align: center;
+      }
+
+      nav {
+        background: #1e40af;
+        padding: 12px;
+        text-align: center;
+      }
+
+      nav a {
+        color: white;
+        margin: 10px;
+        text-decoration: none;
+      }
+
+      main {
+        max-width: 1000px;
+        margin: auto;
+        padding: 20px;
+      }
+
+      section {
+        background: white;
+        padding: 20px;
+        margin: 20px 0;
+        border-radius: 8px;
+      }
+
+      code,
+      pre {
+        background: #e5e7eb;
+        padding: 5px;
+        border-radius: 4px;
+      }
+
+      pre {
+        padding: 15px;
+        overflow-x: auto;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      .warning {
+        background: #fff7ed;
+        border-left: 5px solid #f97316;
+        padding: 15px;
+      }
+
+      .demo-box {
+        background: #dbeafe;
+        padding: 15px;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <header>
+      <h1>HTML Performance & Security</h1>
+      <p>Complete HTML Mastery — Module 12</p>
+    </header>
+
+    <nav>
+      <a href="#performance">Performance</a>
+      <a href="#security">Security</a>
+      <a href="#projects">Projects</a>
+    </nav>
+
+    <main>
+
+      <!-- ===================================== -->
+      <!-- MODULE 12: HTML PERFORMANCE           -->
+      <!-- ===================================== -->
+
+      <section id="performance">
+        <h2>Part 1: HTML Performance</h2>
+        <p>Learn how to make web pages load faster and use resources efficiently.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 01: Performance Fundamentals</h3>
+
+        <p>Web performance means how quickly and smoothly a web page loads and responds.</p>
+
+        <ul>
+          <li>Fast page loading</li>
+          <li>Efficient resource usage</li>
+          <li>Responsive user interaction</li>
+          <li>Optimized images and files</li>
+        </ul>
+
+        <p>Performance can affect user experience, accessibility, and search visibility.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 02: Reduce HTML File Size</h3>
+
+        <p>Keep HTML simple, organized, and free from unnecessary markup.</p>
+
+        <pre><code>&lt;!-- Avoid unnecessary nested elements --&gt;
+
+&lt;main&gt;
+    &lt;h1&gt;Welcome&lt;/h1&gt;
+    &lt;p&gt;Simple and clean HTML.&lt;/p&gt;
+&lt;/main&gt;</code></pre>
+
+        <p>Production websites may also use HTML minification tools.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 03: Image Performance</h3>
+
+        <p>Large images can slow down page loading.</p>
+
+        <ul>
+          <li>Use appropriately sized images.</li>
+          <li>Choose efficient formats such as WebP or AVIF when supported.</li>
+          <li>Compress images before publishing.</li>
+          <li>Specify width and height to reduce layout shifts.</li>
+        </ul>
+
+        <pre><code>&lt;img
+    src="images/photo.webp"
+    alt="Mountain landscape"
+    width="800"
+    height="500"
+&gt;</code></pre>
+      </section>
+
+      <section>
+        <h3>Lesson 04: Lazy Loading Images</h3>
+
+        <p>Lazy loading allows off-screen images to load when needed.</p>
+
+        <pre><code>&lt;img
+    src="images/gallery.webp"
+    alt="Nature photography"
+    width="800"
+    height="500"
+    loading="lazy"
+&gt;</code></pre>
+
+        <p>Do not lazy-load the main image that is immediately visible and important for initial rendering.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 05: Responsive Images with srcset</h3>
+
+        <p>The browser can choose an image source suitable for the device.</p>
+
+        <pre><code>&lt;img
+    src="images/photo-800.webp"
+    srcset="
+        images/photo-400.webp 400w,
+        images/photo-800.webp 800w,
+        images/photo-1200.webp 1200w
+    "
+    sizes="(max-width: 600px) 100vw, 800px"
+    alt="Responsive landscape"
+    width="800"
+    height="500"
+&gt;</code></pre>
+      </section>
+
+      <section>
+        <h3>Lesson 06: The picture Element</h3>
+
+        <p>The picture element supports different image formats and responsive image sources.</p>
+
+        <pre><code>&lt;picture&gt;
+    &lt;source srcset="images/photo.avif" type="image/avif"&gt;
+    &lt;source srcset="images/photo.webp" type="image/webp"&gt;
+
+    &lt;img
+        src="images/photo.jpg"
+        alt="Beautiful landscape"
+        width="800"
+        height="500"
+    &gt;
+&lt;/picture&gt;</code></pre>
+      </section>
+
+      <section>
+        <h3>Lesson 07: Preload Important Resources</h3>
+
+        <p>Preload tells the browser to fetch an important resource early.</p>
+
+        <pre><code>&lt;link
+    rel="preload"
+    href="images/hero.webp"
+    as="image"
+&gt;</code></pre>
+
+        <p>Use preload carefully. Preloading too many resources can compete for bandwidth.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 08: Preconnect</h3>
+
+        <p>Preconnect helps the browser establish an early connection to an external origin.</p>
+
+        <pre><code>&lt;link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+&gt;</code></pre>
+
+        <p>Only preconnect to origins that your page actually needs.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 09: DNS Prefetch</h3>
+
+        <p>DNS prefetch allows early DNS resolution for a future external resource.</p>
+
+        <pre><code>&lt;link
+    rel="dns-prefetch"
+    href="//example.com"
+&gt;</code></pre>
+
+        <p>It can help when a page will later request resources from that domain.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 10: Script Loading — defer and async</h3>
+
+        <p>These attributes affect how external scripts load and execute.</p>
+
+        <pre><code>&lt;script src="app.js" defer&gt;&lt;/script&gt;
+
+&lt;script src="analytics.js" async&gt;&lt;/script&gt;</code></pre>
+
+        <ul>
+          <li><strong>defer:</strong> Downloads while HTML parses and executes after parsing, in document order.</li>
+          <li><strong>async:</strong> Downloads while HTML parses and executes as soon as ready; order is not
+            guaranteed.</li>
+        </ul>
+
+        <p>These attributes apply to external classic scripts with a src attribute.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 11: Render-Blocking Resources</h3>
+
+        <p>Some resources can delay the browser from rendering page content.</p>
+
+        <ul>
+          <li>Keep critical CSS small and efficient.</li>
+          <li>Load non-critical scripts with defer where appropriate.</li>
+          <li>Avoid unnecessary external resources.</li>
+          <li>Optimize fonts and images.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Lesson 12: Browser Caching Fundamentals</h3>
+
+        <p>Caching allows browsers to reuse previously downloaded resources.</p>
+
+        <p class="warning">
+          HTML alone cannot configure the full browser cache policy.
+          Cache-Control and other caching rules are generally configured through HTTP headers or the server.
+        </p>
+      </section>
+
+      <section>
+        <h3>Lesson 13: Core Web Vitals Introduction</h3>
+
+        <ul>
+          <li><strong>LCP:</strong> Largest Contentful Paint — loading performance.</li>
+          <li><strong>INP:</strong> Interaction to Next Paint — interaction responsiveness.</li>
+          <li><strong>CLS:</strong> Cumulative Layout Shift — visual stability.</li>
+        </ul>
+
+        <p>These metrics help evaluate real-world user experience.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 14: Performance Checklist</h3>
+
+        <ul>
+          <li>Use semantic and clean HTML.</li>
+          <li>Compress images.</li>
+          <li>Use responsive images where appropriate.</li>
+          <li>Lazy-load below-the-fold images.</li>
+          <li>Set image dimensions.</li>
+          <li>Preload only critical resources.</li>
+          <li>Use defer or async for suitable scripts.</li>
+          <li>Reduce unnecessary external requests.</li>
+        </ul>
+      </section>
+
+      <!-- ===================================== -->
+      <!-- MODULE 12: HTML SECURITY              -->
+      <!-- ===================================== -->
+
+      <section id="security">
+        <h2>Part 2: HTML Security</h2>
+        <p>Learn important HTML security practices and understand common web vulnerabilities.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 15: Web Security Fundamentals</h3>
+
+        <p>Web security protects websites, users, and data from malicious activity.</p>
+
+        <ul>
+          <li>Protect user information.</li>
+          <li>Prevent unauthorized access.</li>
+          <li>Reduce common vulnerabilities.</li>
+          <li>Use secure communication.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Lesson 16: Cross-Site Scripting (XSS)</h3>
+
+        <p>XSS happens when untrusted content is treated as executable code in a web page.</p>
+
+        <pre><code>&lt;!-- Never insert untrusted input as executable HTML --&gt;
+
+&lt;!-- Dangerous pattern in JavaScript:
+element.innerHTML = userInput;
+--&gt;</code></pre>
+
+        <p>HTML alone cannot fully prevent XSS. Secure output handling, input validation, and appropriate security
+          controls are required.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 17: Safe HTML Content</h3>
+
+        <p>Use HTML elements to represent trusted content, not to execute user-submitted markup.</p>
+
+        <pre><code>&lt;p&gt;This is trusted page content.&lt;/p&gt;
+
+&lt;!-- User-provided text should be safely encoded
+     by the application before being rendered. --&gt;</code></pre>
+      </section>
+
+      <section>
+        <h3>Lesson 18: HTML Escaping</h3>
+
+        <p>Special characters must be escaped when they are inserted into HTML text or attributes.</p>
+
+        <pre><code>&amp;lt;  represents &lt;
+&amp;gt;  represents &gt;
+&amp;amp; represents &amp;
+&amp;quot; represents "
+&amp;#39;  represents '</code></pre>
+
+        <p>Escaping must be appropriate for the output context. HTML entities alone are not a universal defense for
+          JavaScript, CSS, or URL contexts.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 19: rel noopener noreferrer</h3>
+
+        <p>Use appropriate rel values when opening external websites in a new tab.</p>
+
+        <pre><code>&lt;a
+    href="https://example.com"
+    target="_blank"
+    rel="noopener noreferrer"
+&gt;
+    Visit Example
+&lt;/a&gt;</code></pre>
+
+        <ul>
+          <li><strong>noopener:</strong> Prevents the opened page from accessing the opener window.</li>
+          <li><strong>noreferrer:</strong> Prevents sending the referrer and also implies noopener in modern browsers.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Lesson 20: Secure External Links</h3>
+
+        <pre><code>&lt;a
+    href="https://developer.mozilla.org/"
+    target="_blank"
+    rel="noopener noreferrer"
+&gt;
+    MDN Web Docs
+&lt;/a&gt;</code></pre>
+
+        <p>Check external URLs and make the destination clear to users.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 21: iframe Security</h3>
+
+        <p>Use iframe sandbox restrictions when embedding content that is not fully trusted.</p>
+
+        <pre><code>&lt;iframe
+    src="https://example.com"
+    title="Embedded Example Website"
+    width="600"
+    height="400"
+    loading="lazy"
+    sandbox
+&gt;&lt;/iframe&gt;</code></pre>
+
+        <p>A sandboxed iframe has restrictions. Add individual permissions only when necessary.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 22: iframe Permissions</h3>
+
+        <pre><code>&lt;iframe
+    src="https://example.com"
+    title="Restricted Embedded Content"
+    sandbox="allow-forms"
+    referrerpolicy="no-referrer"
+&gt;&lt;/iframe&gt;</code></pre>
+
+        <p>Avoid granting permissions such as scripts or same-origin unless the application genuinely requires them.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 23: Content Security Policy (CSP)</h3>
+
+        <p>CSP can restrict which sources a browser may load resources from.</p>
+
+        <pre><code>&lt;meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; img-src 'self' https:; object-src 'none';"
+&gt;</code></pre>
+
+        <p class="warning">
+          A CSP meta tag has limitations. A carefully configured HTTP response header is preferred for a production
+          security policy.
+        </p>
+      </section>
+
+      <section>
+        <h3>Lesson 24: Secure Form Design</h3>
+
+        <form action="/submit" method="post">
+          <fieldset>
+            <legend>Example Contact Form</legend>
+
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" autocomplete="name" required>
+
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+
+            <br><br>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+          </fieldset>
+        </form>
+
+        <p>HTML validation improves usability but does not replace server-side validation.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 25: Autocomplete Attributes</h3>
+
+        <pre><code>&lt;input
+    type="text"
+    name="username"
+    autocomplete="username"
+&gt;
+
+&lt;input
+    type="password"
+    name="password"
+    autocomplete="current-password"
+&gt;
+
+&lt;input
+    type="password"
+    name="new-password"
+    autocomplete="new-password"
+&gt;</code></pre>
+
+        <p>Autocomplete values help browsers and password managers understand form fields.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 26: HTTPS Fundamentals</h3>
+
+        <p>HTTPS encrypts communication between the browser and the server.</p>
+
+        <ul>
+          <li>Protect data during transmission.</li>
+          <li>Help verify the server's identity.</li>
+          <li>Reduce the risk of network interception.</li>
+        </ul>
+
+        <p>HTTPS must be configured on the server. HTML cannot enable it by itself.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 27: Mixed Content</h3>
+
+        <p>Mixed content occurs when an HTTPS page loads insecure HTTP resources.</p>
+
+        <pre><code>&lt;!-- Prefer HTTPS resource URLs --&gt;
+
+&lt;img
+    src="https://example.com/image.webp"
+    alt="Example image"
+&gt;</code></pre>
+
+        <p>Ensure external scripts, stylesheets, images, and other resources are loaded securely.</p>
+      </section>
+
+      <section>
+        <h3>Lesson 28: Security Checklist</h3>
+
+        <ul>
+          <li>Use HTTPS.</li>
+          <li>Validate input on the server.</li>
+          <li>Encode untrusted output correctly.</li>
+          <li>Use an appropriate Content Security Policy.</li>
+          <li>Sandbox untrusted iframe content.</li>
+          <li>Use safe external link attributes.</li>
+          <li>Keep software and dependencies updated.</li>
+          <li>Never store passwords or secrets in HTML.</li>
+        </ul>
+      </section>
+
+      <!-- ===================================== -->
+      <!-- PRACTICAL PROJECTS                    -->
+      <!-- ===================================== -->
+
+      <section id="projects">
+        <h2>Part 3: Practical Projects</h2>
+
+        <article>
+          <h3>Project 01: Performance Optimized Page</h3>
+          <ul>
+            <li>Responsive images</li>
+            <li>Lazy loading for below-the-fold images</li>
+            <li>Image dimensions</li>
+            <li>Preload for critical resources</li>
+            <li>Clean and semantic HTML</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Project 02: Secure External Links and iframe</h3>
+          <ul>
+            <li>noopener and noreferrer</li>
+            <li>iframe sandbox</li>
+            <li>referrerpolicy</li>
+            <li>Safe external resource embedding</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Project 03: HTML Performance and Security Audit</h3>
+
+          <label>
+            <input type="checkbox">
+            Images are optimized
+          </label>
+
+          <br>
+
+          <label>
+            <input type="checkbox">
+            Important resources are prioritized
+          </label>
+
+          <br>
+
+          <label>
+            <input type="checkbox">
+            External links use safe rel attributes
+          </label>
+
+          <br>
+
+          <label>
+            <input type="checkbox">
+            Untrusted iframe content is sandboxed
+          </label>
+
+          <br>
+
+          <label>
+            <input type="checkbox">
+            Forms use server-side validation
+          </label>
+
+          <br>
+
+          <label>
+            <input type="checkbox">
+            HTTPS and security headers are configured
+          </label>
+        </article>
+      </section>
+
+      <section>
+        <h2>Module 12 Completed</h2>
+
+        <div class="demo-box">
+          <p>HTML Performance & Security</p>
+          <p>HTML-only learning module with practical examples.</p>
+          <p>Next: Final HTML Mastery Review & Practice</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>HTML5 Complete Mastery | Module 12</p>
+      <p>Created by RaZZ</p>
+    </footer>
+
+  </body>
+
+</html>
